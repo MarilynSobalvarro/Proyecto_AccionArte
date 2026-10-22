@@ -106,6 +106,57 @@ body {
     min-width: 9rem;               
 }
 
+/* -------- Impact Stats -------- */
+.impact-stats {
+    display: flex;
+    padding: var(--gap-l) 10%;
+    justify-content: space-between;
+    align-items: stretch;
+    align-self: stretch;
+
+    gap: 40px;
+    background-color: lightgrey;
+}
+
+.impact-stats__content {
+    display: flex;
+    width: 50%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.impact-stats__cards {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--gap-m);
+}
+
+.impact-stats__card {
+    display: flex;
+    min-width: 0;
+    min-height: 80px;
+    padding: 5px 12px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    border-radius: 24px;
+    border: 1.5px solid black;
+}
+
+.impact-stats__details {
+    text-align: center;
+    border-left: 1px solid black;
+
+    padding-left: 10px;
+
+    p {
+        line-height: 10px;
+    }
+}
+
 /* -------- Mobile -------- */
 
 /* PENDIENTE */
