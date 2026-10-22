@@ -115,6 +115,7 @@ body {
 
 .button__secondary {
     text-decoration: none;
+    background-color: white;
     width: 100%;
     display: flex;
     justify-content: center;
@@ -126,7 +127,6 @@ body {
 
 .button__language-es {
     text-decoration: none;
-    width: 100%;
     display: flex;
     justify-content: center;
     padding: 4px 8px;
@@ -140,7 +140,6 @@ body {
 
 .button__language-en {
     text-decoration: none;
-    width: 100%;
     display: flex;
     justify-content: center;
     padding: 4px 8px;
