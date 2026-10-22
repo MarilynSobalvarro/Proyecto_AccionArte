@@ -66,6 +66,9 @@ p {
 }
 
 /* -------- Universal bg -------- */
+.bg-light {
+    background-color: white;
+}
 .bg-dark {
     background-color: gray;
 }
@@ -108,7 +111,44 @@ body {
     justify-content: center;
     padding: var(--gap-s) var(--gap-l);
     color: white;
+}
 
+.button__secondary {
+    text-decoration: none;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: var(--gap-s) var(--gap-l);
+    
+    border: 1px solid black;
+    color: black;
+}
+
+.button__language-es {
+    text-decoration: none;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 4px 8px;
+
+    border: 1px solid black;
+    border-radius: 16px 0 0 16px;
+    border-right: none;
+    background: #666666;
+    color: white;
+}
+
+.button__language-en {
+    text-decoration: none;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 4px 8px;
+
+    border: 1px solid black;
+    border-radius: 0 16px 16px 0;
+    border-left: none;
+    color: black;
 }
 
 /* -------- Mobile -------- */
