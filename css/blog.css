@@ -1,140 +1,180 @@
+/* Contenedor principal  */
+.main-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: var(--gap-l) 10%;
+    gap: var(--gap-l);
+    width: 100%;
+}
 
+/* título principal */
+.section-title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: var(--gap-s);
+    max-width: 800px;
+}
 
+.section-title h1 {
+    font-family: "PT Sans", sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+}
 
-.encabezado {
+.section-title .description {
+    font-family: "Roboto", sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 165%;
+}
+
+/* Contenedor de la barra lateral y las entradas */
+.grid-content {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+    gap: var(--gap-l);
+}
+
+/* Barra Lateral (Sidebar) */
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-m);
+    background-color: gray; /* tono de gris del diseño */
+    padding: var(--gap-m);
+    width: 280px;
+    min-width: 250px;
+}
+
+.sidebar h3 {
+    font-family: "PT Sans", sans-serif;
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.sidebar input[type="text"] {
+    padding: var(--gap-s);
+    border: 1px solid #ccc;
+    width: 100%;
+    font-family: "Roboto", sans-serif;
+}
+
+.sidebar button {
+    padding: var(--gap-s);
     background-color: #555;
     color: white;
-    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-family: "PT Sans", sans-serif;
+}
+
+.sidebar ul {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.menu-navegacion a {
-    color: white;
-    text-decoration: none;
-    margin: 0 10px;
-    font-size: 14px;
-}
-
-
-.contenedor-principal {
-    max-width: 1100px;
-    margin: 20px auto;
-    padding: 20px;
-    background: white;
-}
-
-.titulo-seccion h1 {
-    text-align: center;
-    font-size: 28px;
-}
-
-.descripcion {
-    text-align: center;
-    color: #666;
-    margin-bottom: 30px;
-}
-
-
-.contenido-grid {
-    display: flex;
-    gap: 20px;
-}
-
-
-.barra-lateral {
-    width: 250px;
-    background-color: #777;
-    color: white;
-    padding: 15px;
-    border-radius: 4px;
-}
-
-.barra-lateral input[type="text"] {
-    width: 100%;
-    padding: 5px;
-    margin-bottom: 10px;
-}
-
-.barra-lateral ul {
+    flex-direction: column;
+    gap: var(--gap-s);
     list-style: none;
     padding: 0;
+    margin: 0;
 }
 
-.barra-lateral ul li {
-    padding: 5px 0;
-    border-bottom: 1px solid #888;
+.sidebar li {
+    font-family: "Roboto", sans-serif;
+    font-size: 0.95rem;
+    cursor: pointer;
 }
 
-
-.grid-entradas {
+/* Entradas */
+.entries-grid {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: var(--gap-l);
     flex: 1;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
 }
 
-
-.tarjeta-blog {
-    border: 1px solid #ccc;
-    padding: 15px;
-    background: #fff;
-    border-radius: 4px;
+/* Tarjeta individual del blog */
+.blog-card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-s);
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: var(--gap-m);
+    width: 48%; 
+    max-width: 400px;
 }
 
-.imagen-tarjeta {
+/* Contenedor de la imagen de la tarjeta */
+.card-image {
     width: 100%;
-    height: 120px;
-    background-color: #ddd;
+    height: 180px;
+    background-color: #e0e0e0; 
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #777;
-    margin-bottom: 10px;
+    overflow: hidden;
 }
 
-.tarjeta-blog h3 {
-    font-size: 16px;
-    margin: 5px 0;
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
-.tarjeta-blog p {
-    font-size: 14px;
-    color: #555;
+.blog-card small {
+    font-family: "Roboto", sans-serif;
+    font-size: 0.85rem;
+    color: #666;
 }
 
-.meta-tarjeta {
-    font-size: 12px;
+.blog-card h3 {
+    font-family: "PT Sans", sans-serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.blog-card p {
+    font-family: "Roboto", sans-serif;
+    font-size: 0.95rem;
+    line-height: 150%;
+}
+
+.card-meta {
+    font-family: "Roboto", sans-serif;
+    font-size: 0.8rem;
     color: #888;
-    margin-top: 10px;
+    border-top: 1px solid #eee;
+    padding-top: var(--gap-s);
+    margin-top: auto;
 }
 
-
-.footer {
-    background-color: #666;
-    color: white;
-    text-align: center;
-    padding: 15px;
-    margin-top: 40px;
-    font-size: 14px;
-}
-
-/* Respinsivo*/
-@media (max-width: 768px) {
-    
-    .contenido-grid {
-        flex-direction: column; 
+/* Diseño Responsivo  */
+@media only screen and (max-width: 768px) {
+    .main-container {
+        padding: var(--gap-m);
     }
 
-    
-    .barra-lateral {
+    .grid-content {
+        flex-direction: column;
+    }
+
+    .sidebar {
         width: 100%;
-        box-sizing: border-box;
     }
 
-    
-    .grid-entradas {
-        grid-template-columns: 1fr;
+    .entries-grid {
+        justify-content: center;
+    }
+
+    .blog-card {
+        width: 100%;
+        max-width: 100%;
     }
 }
