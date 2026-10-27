@@ -60,24 +60,9 @@
 
         <!-- Cards -->
         <div class="team__content-cards">
-            <!-- Card -->
-            <div class="team__card">
-                <div class="team__card-content-top">
-                    <div class="team__card-content-top-picture">
-                        <img src="img/team-picture.png" alt="">
-                    </div>
-                    <div class="team__card-content-top-details">
-                        <a href="#" class="button__linkedin"><img src="svg/Linkedin.svg" alt="LinkedIn"></a>
-                        <h3 class="paragraph-bold">Nombre Apellido</h3>
-                        <p>Rol en fundación</p>
-                    </div>
-                </div>
-                <div class="horizontal-line"></div>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.</p>
-            </div>
 
-            <!-- Card -->
-            <div class="team__card">
+            <!-- Card 01 -->
+            <button commandFor="card-name01" command="show-modal" class="team__card">
                 <div class="team__card-content-top">
                     <div class="team__card-content-top-picture">
                         <img src="img/team-picture.png" alt="">
@@ -90,10 +75,37 @@
                 </div>
                 <div class="horizontal-line"></div>
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.</p>
-            </div>
+            </button>
+            <!-- Card 01 Modal -->
+            <dialog id="card-name01">
+                <div>
+                    <div class="team__card-content-top">
+                        <div class="team__card-content-top-picture">
+                            <img src="img/team-picture.png" alt="">
+                        </div>
+                        <div class="team__card-content-top-details">
+                            <a href="#" class="button__linkedin"><img src="svg/Linkedin.svg" alt="LinkedIn"></a>
+                            <h3 class="paragraph-bold">Nombre Apellido</h3>
+                            <p>Rol en fundación</p>
+                        </div>
+                    </div>
+                    <div class="horizontal-line"></div>
+                    <div class="team__card-content-bottom-modal">
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                        </p>
+                    <button commandFor="card-name01" command="close">Cerrar</button>
+                    </div>
+                </div>
+            </dialog>
 
-            <!-- Card -->
-            <div class="team__card">
+            <!-- Card 02 -->
+            <button commandFor="card-name02" command="show-modal" class="team__card">
                 <div class="team__card-content-top">
                     <div class="team__card-content-top-picture">
                         <img src="img/team-picture.png" alt="">
@@ -106,10 +118,36 @@
                 </div>
                 <div class="horizontal-line"></div>
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.</p>
-            </div>
+            </button>
+            <!-- Card 02 Modal -->
+            <dialog id="card-name02">
+                <div>
+                    <div class="team__card-content-top">
+                        <div class="team__card-content-top-picture">
+                            <img src="img/team-picture.png" alt="">
+                        </div>
+                        <div class="team__card-content-top-details">
+                            <a href="#" class="button__linkedin"><img src="svg/Linkedin.svg" alt="LinkedIn"></a>
+                            <h3 class="paragraph-bold">Nombre Apellido</h3>
+                            <p>Rol en fundación</p>
+                        </div>
+                    </div>
+                    <div class="horizontal-line"></div>
+                    <div class="team__card-content-bottom-modal">
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                        </p>
+                    <button commandFor="card-name02" command="close">Cerrar</button>
+                    </div>
+                </div>
+            </dialog>
 
-            <!-- Card -->
-            <div class="team__card">
+            <!-- Card 03 -->
+            <button commandFor="card-name03" command="show-modal" class="team__card">
                 <div class="team__card-content-top">
                     <div class="team__card-content-top-picture">
                         <img src="img/team-picture.png" alt="">
@@ -122,10 +160,34 @@
                 </div>
                 <div class="horizontal-line"></div>
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.</p>
-            </div>
+            </button>
+            <!-- Card 03 Modal -->
+            <dialog id="card-name03">
+                <div>
+                    <div class="team__card-content-top">
+                        <div class="team__card-content-top-picture">
+                            <img src="img/team-picture.png" alt="">
+                        </div>
+                        <div class="team__card-content-top-details">
+                            <a href="#" class="button__linkedin"><img src="svg/Linkedin.svg" alt="LinkedIn"></a>
+                            <h3 class="paragraph-bold">Nombre Apellido</h3>
+                            <p>Rol en fundación</p>
+                        </div>
+                    </div>
+                    <div class="horizontal-line"></div>
+                    <div class="team__card-content-bottom-modal">
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                        </p>
+                    <button commandFor="card-name03" command="close">Cerrar</button>
+                    </div>
+                </div>
+            </dialog>
 
-            <!-- Card -->
-            <div class="team__card">
+            <!-- Card 04 -->
+            <button commandFor="card-name04" command="show-modal" class="team__card">
                 <div class="team__card-content-top">
                     <div class="team__card-content-top-picture">
                         <img src="img/team-picture.png" alt="">
@@ -138,10 +200,36 @@
                 </div>
                 <div class="horizontal-line"></div>
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.</p>
-            </div>
+            </button>
+            <!-- Card 04 Modal -->
+            <dialog id="card-name04">
+                <div>
+                    <div class="team__card-content-top">
+                        <div class="team__card-content-top-picture">
+                            <img src="img/team-picture.png" alt="">
+                        </div>
+                        <div class="team__card-content-top-details">
+                            <a href="#" class="button__linkedin"><img src="svg/Linkedin.svg" alt="LinkedIn"></a>
+                            <h3 class="paragraph-bold">Nombre Apellido</h3>
+                            <p>Rol en fundación</p>
+                        </div>
+                    </div>
+                    <div class="horizontal-line"></div>
+                    <div class="team__card-content-bottom-modal">
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                        </p>
+                    <button commandFor="card-name04" command="close">Cerrar</button>
+                    </div>
+                </div>
+            </dialog>
 
-            <!-- Card -->
-            <div class="team__card">
+            <!-- Card 05 -->
+            <button commandFor="card-name05" command="show-modal" class="team__card">
                 <div class="team__card-content-top">
                     <div class="team__card-content-top-picture">
                         <img src="img/team-picture.png" alt="">
@@ -154,10 +242,36 @@
                 </div>
                 <div class="horizontal-line"></div>
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.</p>
-            </div>
+            </button>
+            <!-- Card 05 Modal -->
+            <dialog id="card-name05">
+                <div>
+                    <div class="team__card-content-top">
+                        <div class="team__card-content-top-picture">
+                            <img src="img/team-picture.png" alt="">
+                        </div>
+                        <div class="team__card-content-top-details">
+                            <a href="#" class="button__linkedin"><img src="svg/Linkedin.svg" alt="LinkedIn"></a>
+                            <h3 class="paragraph-bold">Nombre Apellido</h3>
+                            <p>Rol en fundación</p>
+                        </div>
+                    </div>
+                    <div class="horizontal-line"></div>
+                    <div class="team__card-content-bottom-modal">
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                        </p>
+                    <button commandFor="card-name05" command="close">Cerrar</button>
+                    </div>
+                </div>
+            </dialog>
 
-            <!-- Card -->
-            <div class="team__card">
+            <!-- Card 06 -->
+            <button commandFor="card-name06" command="show-modal" class="team__card">
                 <div class="team__card-content-top">
                     <div class="team__card-content-top-picture">
                         <img src="img/team-picture.png" alt="">
@@ -170,10 +284,36 @@
                 </div>
                 <div class="horizontal-line"></div>
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.</p>
-            </div>
+            </button>
+            <!-- Card 06 Modal -->
+            <dialog id="card-name06">
+                <div>
+                    <div class="team__card-content-top">
+                        <div class="team__card-content-top-picture">
+                            <img src="img/team-picture.png" alt="">
+                        </div>
+                        <div class="team__card-content-top-details">
+                            <a href="#" class="button__linkedin"><img src="svg/Linkedin.svg" alt="LinkedIn"></a>
+                            <h3 class="paragraph-bold">Nombre Apellido</h3>
+                            <p>Rol en fundación</p>
+                        </div>
+                    </div>
+                    <div class="horizontal-line"></div>
+                    <div class="team__card-content-bottom-modal">
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                        </p>
+                    <button commandFor="card-name06" command="close">Cerrar</button>
+                    </div>
+                </div>
+            </dialog>
 
-            <!-- Card -->
-            <div class="team__card">
+            <!-- Card 07 -->
+            <button commandFor="card-name07" command="show-modal" class="team__card">
                 <div class="team__card-content-top">
                     <div class="team__card-content-top-picture">
                         <img src="img/team-picture.png" alt="">
@@ -186,7 +326,34 @@
                 </div>
                 <div class="horizontal-line"></div>
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.</p>
-            </div>
+            </button>
+            <!-- Card 07 Modal -->
+            <dialog id="card-name07">
+                <div>
+                    <div class="team__card-content-top">
+                        <div class="team__card-content-top-picture">
+                            <img src="img/team-picture.png" alt="">
+                        </div>
+                        <div class="team__card-content-top-details">
+                            <a href="#" class="button__linkedin"><img src="svg/Linkedin.svg" alt="LinkedIn"></a>
+                            <h3 class="paragraph-bold">Nombre Apellido</h3>
+                            <p>Rol en fundación</p>
+                        </div>
+                    </div>
+                    <div class="horizontal-line"></div>
+                    <div class="team__card-content-bottom-modal">
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                        </p>
+                    <button commandFor="card-name07" command="close">Cerrar</button>
+                    </div>
+                </div>
+            </dialog>
+
         </div>
     </section>
 
