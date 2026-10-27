@@ -4,6 +4,14 @@
     --gap-m: 1rem; /* 16px */
     --gap-l: 2rem; /* 32px */
     --gap-xl: 4rem; /* 64px */
+    --rad-s: 0.375rem;
+    --rad-m: 0.75rem;
+    --rad-l: 1.5rem;
+    --line-color: #02B502;
+    --bg-light: white;
+    --bg-mid: #003099;
+    --bg-dark: #001033;
+    --bg-gradient: linear-gradient(90deg, hsl(207.3333deg 100% 85%) 0%, hsl(207.3333deg 0% 100%) 100%);
 }
 
 /* -------- Universal fonts -------- */
@@ -67,7 +75,7 @@ p {
 
 /* -------- Universal bg -------- */
 .bg-dark {
-    background-color: gray;
+    background-color: var(--bg-mid);
 }
 
 /* -------- Universal blocks -------- */
