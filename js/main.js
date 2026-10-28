@@ -4,7 +4,7 @@ const animation = lottie.loadAnimation({
     renderer: 'svg',
     loop: false,
     autoplay: false,
-    path: './animations/menu-animation.json'
+    path: './animations/menu-animation_ES.json'
 });
 
 document.getElementById('menu-animacion').addEventListener('click', function() {
