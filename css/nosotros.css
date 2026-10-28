@@ -123,12 +123,24 @@
 dialog {
     width: 92%;
     max-width: 720px;
+    border-radius: var(--rad-m);
+}
+
+.card-modal {
+    display: flex;
+    padding: var(--gap-m);
+    flex-direction: column;
+    align-items: center;
+    gap: var(--gap-m);
+    background-color: white;
+    border: none;
 }
 
 .team__card-content-bottom-modal {
     display: flex;
     flex-direction: column;
     align-items: center;
+    gap: var(--gap-m);
 }
 
 dialog::backdrop {

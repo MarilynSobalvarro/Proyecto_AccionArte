@@ -113,15 +113,16 @@ body {
     padding: var(--gap-m);
     align-items: center;
     gap: var(--gap-m);
-    width: 25%;
 }
 
 /* -------- Universal elements -------- */
+/* Buttons */
 button {
     border: none;
     background-color: inherit;
 }
 
+/* Button Primary */
 .button__primary {
     display: flex;
     padding: var(--gap-s) var(--gap-l);
@@ -135,6 +136,62 @@ button {
     text-decoration: none;
     color: white;
 }
+
+.button__primary:hover {
+    border: solid hsl(16.1905deg 100% 70%);
+    background: linear-gradient(90deg, hsl(16.1905deg 100% 45%) 23.08%, hsl(357.7674deg 88.4774% 35%) 48.56%);
+}
+
+.button__primary:active {
+    border: solid hsl(16.1905deg 100% 10%);
+    background: linear-gradient(90deg, hsl(16.1905deg 100% 30%) 0%, hsl(357.7674deg 88.4774% 20%) 100%);
+}
+
+.button__primary:focus {
+    outline: 0.25rem solid #FFD500;
+}
+
+.button__primary:disabled {
+    background: hsl(0deg 0% 70%);
+    border: solid hsl(0deg 0% 60%);
+    box-shadow: none;
+}
+
+/* Button Secondary */
+.button__secondary {
+    display: flex;
+    padding: var(--gap-s) var(--gap-l);
+    justify-content: center;
+    align-items: center;
+    gap: var(--gap-s);
+    border: solid black;
+    border-radius: var(--rad-s);
+    background-color: white;
+    box-shadow: 0 0.25rem 0.25rem 0 rgba(0, 0, 0, 0.25);
+    text-decoration: none;
+    color: black;
+}
+
+.button__secondary:hover {
+    background: hsl(0deg 0% 85%);
+}
+
+.button__secondary:active {
+    background: #808080;
+}
+
+.button__secondary:focus {
+    outline: 0.25rem solid #FFD500;
+}
+
+.button__secondary:disabled {
+    background: white;
+    border: solid hsl(0deg 0% 60%);
+    box-shadow: none;
+    color: hsl(0deg 0% 60%);
+}
+
+/* Other Buttons */
 
 .button__linkedin {
     display: flex;
