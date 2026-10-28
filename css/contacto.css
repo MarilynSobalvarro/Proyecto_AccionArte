@@ -1,0 +1,157 @@
+/* ==========================================================
+   AcciónArte - Contacto
+   Solo estilos de esta.
+   ========================================================== */
+
+/* ---------- Layout general ---------- */
+/* body es flex con align-items: center, por eso main necesita width */
+main {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-xl);
+    width: 100%;
+    padding: var(--gap-l) var(--gap-m);
+}
+
+/* ---------- Intro ---------- */
+.contact-intro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--gap-m);
+    max-width: 640px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.contact-intro h1,
+.contact-intro p {
+    margin: 0;
+}
+
+.contact-intro .button__primary {
+    max-width: 300px;
+}
+
+/* ---------- Mapa + formulario ---------- */
+.contact {
+    display: flex;
+    gap: var(--gap-l);
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.contact .block-50-50 {
+    justify-content: flex-start;
+}
+
+.contact__map {
+    width: 100%;
+    aspect-ratio: 1 / 1.05;
+    padding: var(--gap-s);
+}
+
+.contact__map iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* ---------- Formulario ---------- */
+.contact__form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-m);
+    width: 100%;
+}
+
+.contact__form-title {
+    margin: 0;
+    text-align: center;
+}
+
+.contact__row {
+    display: flex;
+    gap: var(--gap-s);
+}
+
+/* Cada campo (input + mensaje de error) es un grupo */
+.contact__group {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact__row .contact__group {
+    flex: 1;
+    min-width: 0;
+}
+
+.contact__form .error {
+    color: #b00020;
+    font-family: "Roboto";
+    font-size: 0.875rem;
+}
+
+.contact__form .error:not(:empty) {
+    margin-top: var(--gap-s);
+}
+
+.contact__form input,
+.contact__form textarea,
+.contact__submit {
+    font-family: "Roboto";
+    font-size: 1rem;
+}
+
+.contact__form input,
+.contact__form textarea {
+    width: 100%;
+    padding: var(--gap-s);
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 0;
+}
+
+.contact__form textarea {
+    resize: vertical;
+}
+
+.contact__form input:focus-visible,
+.contact__form textarea:focus-visible {
+    outline: 2px solid gray;
+    outline-offset: 2px;
+}
+
+.contact__submit {
+    border: 0;
+    cursor: pointer;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* ---------- Mobile (mismo breakpoint que styles.css) ---------- */
+@media only screen and (max-width: 767px) {
+    main {
+        gap: var(--gap-l);
+    }
+
+    .contact {
+        flex-direction: column;
+    }
+
+    .contact__row {
+        flex-direction: column;
+    }
+}

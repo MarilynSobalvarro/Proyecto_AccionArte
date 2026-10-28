@@ -1,0 +1,172 @@
+/* ==========================================================
+   AcciónArte - Participa
+   Solo estilos NO universales de la página.Lo general en 
+   ========================================================== */
+
+:root {
+    --participa-border: #3b3b3b;
+    --participa-placeholder: #efefef;
+    --participa-max-width: 1100px;
+}
+
+/* ---------- Layout general ---------- */
+main {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-xl);
+    width: 100%;
+    padding: var(--gap-l) var(--gap-m) 0;
+}
+
+/* ---------- Intro ---------- */
+.participate-intro {
+    max-width: 640px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.participate-intro h1 {
+    margin-bottom: var(--gap-m);
+}
+
+/* ---------- Bloques Donar / Voluntariar ---------- */
+.participate-option {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--gap-l);
+    align-items: start;
+    width: 100%;
+    max-width: var(--participa-max-width);
+    margin: 0 auto;
+}
+
+.participate-option__media {
+    aspect-ratio: 1 / 0.82;
+    background-color: var(--participa-placeholder);
+    /* Cuadriculado tipo "imagen pendiente" */
+    background-image: repeating-conic-gradient(#e2e2e2 0% 25%, transparent 0% 50%);
+    background-size: 28px 28px;
+    overflow: hidden;
+}
+
+.participate-option__media img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Oculta el ícono de imagen rota mientras el src está vacío */
+.participate-option__media img[src=""] {
+    visibility: hidden;
+}
+
+.participate-option__content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-m);
+}
+
+/* El color de fondo y texto vienen de bg-dark y font-light */
+.participate-option__title {
+    margin: 0;
+    padding: var(--gap-s) var(--gap-m);
+}
+
+.participate-option__content>p,
+.participate-option__content>h3 {
+    margin: 0;
+    padding: 0 var(--gap-m);
+}
+
+.participate-option__list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-m);
+    margin: 0;
+    padding: 0 var(--gap-m);
+    list-style: none;
+    font-family: "Roboto";
+}
+
+.participate-option__buttons {
+    display: flex;
+    gap: var(--gap-m);
+    padding: var(--gap-s) var(--gap-m) 0;
+}
+
+/* button__primary ya trae fondo, color y padding; aquí solo el ancho */
+.participate-option__buttons .button__primary {
+    flex: 1;
+    width: auto;
+}
+
+/* ---------- Preguntas frecuentes ---------- */
+.faq {
+    width: 100%;
+    max-width: 980px;
+    margin: 0 auto;
+}
+
+.faq__title {
+    margin-bottom: var(--gap-m);
+    text-align: center;
+}
+
+.faq__list {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.faq__item {
+    border: 1px solid var(--participa-border);
+}
+
+/* El color vienen de bg-dark y font-light */
+.faq__question {
+    display: block;
+    padding: var(--gap-s) var(--gap-m);
+    font-family: "Roboto";
+    cursor: pointer;
+    list-style: none;
+}
+
+.faq__question::-webkit-details-marker {
+    display: none;
+}
+
+/* Signo +/- antes de la pregunta */
+.faq__question::before {
+    content: "+ ";
+}
+
+.faq__item[open] .faq__question::before {
+    content: "- ";
+}
+
+.faq__answer {
+    margin: 0;
+    padding: var(--gap-m);
+    background-color: white;
+}
+
+/* ---------- Mobile (mismo breakpoint que styles.css) ---------- */
+@media only screen and (max-width: 767px) {
+    main {
+        gap: var(--gap-l);
+    }
+
+    .participate-option {
+        grid-template-columns: 1fr;
+    }
+
+    /* En móvil el texto siempre va primero y la imagen después */
+    .participate-option--donate .participate-option__media {
+        order: 2;
+    }
+
+    .participate-option__buttons {
+        flex-direction: column;
+    }
+}
