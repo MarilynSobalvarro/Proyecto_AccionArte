@@ -4,6 +4,9 @@
     --gap-m: 1rem; /* 16px */
     --gap-l: 2rem; /* 32px */
     --gap-xl: 4rem; /* 64px */
+
+    --navbar-height: 100px;
+    --header-height: calc(var(--gap-l) * 2 + var(--navbar-height));
 }
 
 /* -------- Universal fonts -------- */
@@ -55,6 +58,10 @@ p {
     font-weight: 400;
     line-height: 165%;
     letter-spacing: 0.32px;
+}
+
+a {
+    text-decoration: none;
 }
 
 .font-dark {
@@ -122,31 +129,6 @@ body {
     padding: var(--gap-s) var(--gap-l);
     
     border: 1px solid black;
-    color: black;
-}
-
-.button__language-es {
-    text-decoration: none;
-    display: flex;
-    justify-content: center;
-    padding: 4px 8px;
-
-    border: 1px solid black;
-    border-radius: 16px 0 0 16px;
-    border-right: none;
-    background: #666666;
-    color: white;
-}
-
-.button__language-en {
-    text-decoration: none;
-    display: flex;
-    justify-content: center;
-    padding: 4px 8px;
-
-    border: 1px solid black;
-    border-radius: 0 16px 16px 0;
-    border-left: none;
     color: black;
 }
 

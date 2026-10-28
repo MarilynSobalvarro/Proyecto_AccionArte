@@ -24,8 +24,8 @@
 
 <body>
     
-    <!--------  Header -------->
-    <header class="header bg-dark">
+    <!-- Header -->
+    <header class="header">
         <div class="navbar bg-light">
             <a class="navbar__logo" href="index.html">
                 <img src="/svg/LogoAccionArte.svg" alt="Logo AcciónArte, ir al inicio">
@@ -41,8 +41,8 @@
 
             <div class="navbar__controls">
                 <div class="navbar__language">
-                    <a href="" class="button__language-es">Esp</a>
-                    <a href="" class="button__language-en">Eng</a>
+                    <a href="" class="button__language-es bg-dark font-light">Esp</a>
+                    <a href="" class="button__language-en font-dark">Eng</a>
                 </div>
 
                 <div class="navbar__actions">
@@ -52,13 +52,34 @@
             </div>
         </div>
 
-        <div class="header__content">
-            <h1 class="headline-l">¿Qué es AcciónArte?</h1>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+        <div class="mobile-navbar">
+            <div class="mobile-navbar__bar bg-light">
+                <button class="mobile-navbar__toggle" id="menu-animacion" onclick="menuDropdown()"></button>
+                <a href="" class="mobile-navbar__action button__primary">Donar</a>
+            </div>
+
+            <nav class="mobile-navbar__menu bg-dark" id="menu-content">
+                <a href="index.html" class="font-light">Inicio</a>
+                <a href="nosotros.html" class="font-light">Nosotros</a>
+                <a href="#" class="font-light">Impacto</a>
+                <a href="#" class="font-light">Participa</a>
+                <a href="#" class="font-light">Contacto</a>
+
+                <div class="navbar__language">
+                    <a href="" class="button__language-es bg-light font-dark">Esp</a>
+                    <a href="" class="button__language-en font-light">Eng</a>
+                </div>
+            </nav>
         </div>
     </header>
 
-    <!-------- Hero Banner -------->
+    <!-- About -->
+    <section class="about block-50-50 bg-dark">
+        <h1 class="headline-l">¿Qué es AcciónArte?</h1>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+    </section>
+
+    <!-- Hero Banner -->
     <section class="hero-banner">
         <img class="hero-banner__picture" src="/img/hero-picture.png" alt="Niñas sonriendo durante una actividad de AcciónArte">
 
@@ -72,7 +93,7 @@
         </div>
     </section>
 
-    <!-------- Impact Stats -------->
+    <!-- Impact Stats -->
     <section class="impact-stats bg-dark">
         <div class="impact-stats__content">
             <h2 class="headline-s">Cifras de Impacto</h2>
@@ -114,7 +135,7 @@
         </div>
     </section>
 
-    <!-------- Partners -------->
+    <!-- Partners -->
     <section class="partners">
         <div class="block-50-50">
             <h2 class="headline-s">Aliados</h2>
@@ -141,13 +162,13 @@
         </div>
     </section>
 
-    <!-------- Learn More (CTA) -------->
+    <!-- Learn More (CTA) -->
     <section class="learn-more">
         <h2 class="headline-s">¿Quiéres conocer más?</h2>
         <a class="button_learn-more button__primary" href="">Ver más...</a>
     </section>
     
-    <!-------- Footer -------->
+    <!-- Footer -->
     <footer class="footer bg-dark">
         <div class="footer__content block-50-50">
             <div class="footer__social-media">
@@ -171,5 +192,7 @@
             </div>
         </div>
     </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+    <script src="js/main.js"></script>
 </body>
 </html>

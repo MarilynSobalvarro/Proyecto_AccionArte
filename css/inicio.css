@@ -1,4 +1,4 @@
-/* Anula el gap global del body solo en Inicio */
+/* Anula el gap global del body solo en Inicio (Causa un inconveniente entre la seccion header y Hero banner) */
 body {
     gap: 0;
 }
@@ -6,23 +6,26 @@ body {
 /* -------- Header -------- */
 .header {
     display: flex;
-    padding: var(--gap-l) 1%;
+    padding: var(--gap-l) 0;
     flex-direction: column;
     align-items: center;
-    gap: 48px;
     align-self: stretch;
+
+    position: sticky;
+    top: 0;
+    z-index: 20; 
+    height: var(--header-height);
 }
 
-/* -------- Navbar -------- */
+/* --------  Header - Navbar -------- */
 .navbar {
     display: flex;
     width: 90%;
-    height: 100px;
-    padding: var(--gap-m) 0;
-    justify-content: space-evenly;
+    height: var(--navbar-height);
+    justify-content: space-between;
+    padding: 0 5%;
     align-items: center;
-
-    border-radius: 40px;
+    border-radius: 24px;
     box-shadow: 4px 4px 4px 0 rgba(0, 0, 0, 0.40);
 }
 
@@ -30,38 +33,55 @@ body {
     display: flex;
     align-items: center;
     gap: var(--gap-m);
-
-    a {
-        text-decoration: none;
-    }
 }
 
 .navbar__controls {
     display: flex;
     align-items: center;
-    gap: 1.25rem;
+    gap: var(--gap-m);
 }
 
 .navbar__language {
     display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
+.button__language-es {
+    display: flex;
+    height: 30px;
+    padding: 4px 8px;
+    border: 1px solid black;
+    border-radius: 8px 0 0 8px;
+    border-right: none;
+}
+
+.button__language-en {
+    display: flex;
+    height: 30px;
+    padding: 4px 8px;
+    border: 1px solid black;
+    border-radius: 0 8px 8px 0;
+    border-left: none;
+}
 
 .navbar__actions {
     display: flex;
-    gap: 0.5rem;
+    gap: var(--gap-s);
 }
 
-/* -------- Header content -------- */
-.header__content {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: var(--gap-m);
+.mobile-navbar {
+    display: none;
+}
 
-    p{
-        max-width: 60%;
-    }
+/* -------- About -------- */
+.about {
+    padding: 0 25%;
+    padding-bottom: var(--gap-l);
+    padding-top: var(--header-height);
+    margin-top: calc(-1 * var(--header-height));
+    text-align: center;
+    text-wrap-style: balance;
 }
 
 /* -------- Hero Banner -------- */
@@ -194,4 +214,57 @@ body {
 
 /* -------- Mobile -------- */
 
-/* PENDIENTE */
+@media only screen and (max-width: 767px){
+
+    /* -------- Header -------- */
+
+    .navbar {
+        display: none;
+    }
+
+    .header {
+        height: auto;
+        padding: 0;
+    }
+
+    .about {
+        margin-top: 0;
+        padding: 0 var(--gap-m);
+    }
+
+    .mobile-navbar {
+        display: block;
+        align-self: stretch;
+    }
+
+    .mobile-navbar__bar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center; 
+        padding: var(--gap-m);
+    }
+
+    .mobile-navbar__toggle {
+        width: 7rem;
+        padding: 0;
+        border: none;
+        background: none;
+        cursor: pointer;
+    }
+
+    .mobile-navbar__action {
+        width: auto;
+    }
+
+    .mobile-navbar__menu {
+        display: none; 
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--gap-m);
+        padding: var(--gap-m) var(--gap-l);
+    }
+
+    .mobile-navbar__menu.active {
+        display: flex;
+    }
+}
