@@ -56,13 +56,14 @@
     letter-spacing: 0.32px;
 }
 
-p {
+p, .paragraph {
     font-family: "Roboto";
     font-size: 1rem;
     font-style: normal;
     font-weight: 400;
     line-height: 165%;
     letter-spacing: 0.32px;
+    margin: 0;
 }
 
 .font-dark {
@@ -74,8 +75,16 @@ p {
 }
 
 /* -------- Universal bg -------- */
-.bg-dark {
+.bg-light {
+    background-color: var(--bg-li);
+}
+
+.bg-mid {
     background-color: var(--bg-mid);
+}
+
+.bg-dark {
+    background-color: var(--bg-dark);
 }
 
 /* -------- Universal blocks -------- */
@@ -108,14 +117,28 @@ body {
 }
 
 /* -------- Universal elements -------- */
+button {
+    border: none;
+    background-color: inherit;
+}
+
 .button__primary {
-    text-decoration: none;
-    background-color: gray;
-    width: 100%;
     display: flex;
-    justify-content: center;
     padding: var(--gap-s) var(--gap-l);
+    justify-content: center;
+    align-items: center;
+    gap: var(--gap-s);
+    border: solid #661C00;
+    border-radius: var(--rad-s);
+    background: linear-gradient(90deg, var(--Naranja-base, #FF7542) 0%, var(--Rojo-base, #E50E16) 100%);
+    box-shadow: 0 0.25rem 0.25rem 0 rgba(0, 0, 0, 0.25);
+    text-decoration: none;
     color: white;
+}
+
+.button__linkedin {
+    display: flex;
+    border-radius: 50%;
 }
 
 /* -------- Menu Mobile (hidden) -------- */
