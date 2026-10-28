@@ -5,13 +5,13 @@
     align-items: center;
     padding: 1rem 25%;
     gap: var(--gap-s);
-    border-bottom: solid 2px;
+    background: var(--bg-gradient);
 }
 
 .vertical-line {
     width: 2px;
     height: 20px;
-    background-color: black;
+    background-color: var(--line-color);
 }
 
 /* -------- Mision & Vision -------- */
@@ -82,14 +82,29 @@
     align-items: center;
     gap: var(--gap-m);
     background-color: white;
-    width: 31%;
+    border: none;
     max-width: 350px;
+    border-radius: var(--rad-m);
 }
 
 .team__card-content-top {
     display: flex;
-    gap: var(--gap-m);
+    gap: var(--gap-l);
+    justify-content: space-between;
     align-items: center;
+    width: 100%;
+}
+
+.team__card-content-top-picture {
+    flex: 1;
+}
+
+.team__card-content-top-picture img {
+    height: 100%;
+    width: 100%;
+    max-width: 200px;
+    max-height: 200px;
+    border-radius: var(--rad-m);
 }
 
 .team__card-content-top-details {
@@ -99,9 +114,26 @@
 }
 
 .horizontal-line {
-    height: 1px;
+    height: 2px;
     width: 100%;
-    background-color: black;
+    background-color: var(--line-color);
+}
+
+/* -------- Team Cards Modal -------- */
+dialog {
+    width: 92%;
+    max-width: 720px;
+}
+
+.team__card-content-bottom-modal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+dialog::backdrop {
+    background-color: rgb(88, 113, 255, 0.2);
+    backdrop-filter: blur(2px);
 }
 
 /* -------- Methodologies -------- */
@@ -181,7 +213,7 @@
     .team__card {
         flex-direction: column;
         align-items: center;
-        background-color: white;
+        background-color: var(--bg-light);
         width: 100%;
     }
 
@@ -195,12 +227,6 @@
         display: flex;
         align-items: flex-end;
         flex-direction: column;
-    }
-
-    .horizontal-line {
-        height: 1px;
-        width: 100%;
-        background-color: black;
     }
 
     /* -------- Methodologies -------- */
