@@ -90,6 +90,14 @@ a {
 }
 
 /* -------- Universal bg -------- */
+.bg-light {
+    background-color: var(--bg-li);
+}
+
+.bg-mid {
+    background-color: var(--bg-mid);
+}
+
 .bg-dark {
     background-color: var(--bg-dark);
 }
@@ -170,6 +178,10 @@ button {
     background-color: inherit;
 }
 
+button:active button:focus {
+    outline: none;
+}
+
 /* Button Primary */
 .button__primary {
     display: flex;
@@ -177,7 +189,7 @@ button {
     justify-content: center;
     align-items: center;
     gap: var(--gap-s);
-    border: 1.5px solid #661C00;
+    border: 1px solid #661C00;
     border-radius: var(--rad-s);
     background: linear-gradient(90deg, var(--Naranja-base, #FF7542) 0%, var(--Rojo-base, #E50E16) 100%);
     box-shadow: 0 0.25rem 0.25rem 0 rgba(0, 0, 0, 0.25);
@@ -185,16 +197,16 @@ button {
 }
 
 .button__primary:hover {
-    border: solid hsl(16.1905deg 100% 70%);
+    border: 1px solid hsl(16.1905deg 100% 70%);
     background: linear-gradient(90deg, hsl(16.1905deg 100% 45%) 23.08%, hsl(357.7674deg 88.4774% 35%) 48.56%);
 }
 
 .button__primary:active {
-    border: solid hsl(16.1905deg 100% 10%);
+    border: 1px solid hsl(16.1905deg 100% 10%);
     background: linear-gradient(90deg, hsl(16.1905deg 100% 30%) 0%, hsl(357.7674deg 88.4774% 20%) 100%);
 }
 
-.button__primary:focus {
+a:focus-visible, button:focus-visible {
     outline: 0.25rem solid #FFD500;
 }
 
@@ -211,7 +223,7 @@ button {
     justify-content: center;
     align-items: center;
     gap: var(--gap-s);
-    border: solid black;
+    border: 1px solid black;
     border-radius: var(--rad-s);
     background-color: white;
     box-shadow: 0 0.25rem 0.25rem 0 rgba(0, 0, 0, 0.25);
@@ -227,10 +239,6 @@ button {
     background: #808080;
 }
 
-.button__secondary:focus {
-    outline: 0.25rem solid #FFD500;
-}
-
 .button__secondary:disabled {
     background: white;
     border: solid hsl(0deg 0% 60%);
@@ -241,7 +249,7 @@ button {
 /* Other Buttons */
 
 .button__linkedin {
-        display: flex;
+    display: flex;
     border-radius: 50%;
 }
 
@@ -263,11 +271,13 @@ button {
     justify-content: space-between;
     align-items: center;
     width: 90%;
-    height: var(--navbar-height);
-    padding: 0 5%;
+    min-height: var(--navbar-height);
+    padding: 0.5rem 5%;
     border-radius: var(--rad-l);
     background-color: var(--bg-light);
     box-shadow: 4px 4px 4px 0 rgba(0, 0, 0, 0.40);
+    border: 1px solid rgb(128, 128, 128, 0.25);
+    gap: var(--gap-m);
 }
 
 .navbar__menu {
@@ -278,12 +288,13 @@ button {
 
 .navbar__controls {
     display: flex;
-    align-items: center;
     gap: var(--gap-m);
+    align-items: center;
 }
 
 .navbar__actions {
     display: flex;
+    justify-content: center;
     gap: var(--gap-s);
 }
 
@@ -317,9 +328,8 @@ button {
     display: none;
 }
 
-/* -------- Mobile -------- */
-@media only screen and (max-width: 767px){
-    /* -------- Menu Mobile -------- */
+/* -------- Responsive Nav -------- */
+@media only screen and (max-width: 1150px){
     .navbar {
         display: none;
     }
@@ -388,7 +398,12 @@ button {
         opacity: 1;
         visibility: visible;
     }
+}
 
+
+/* -------- Mobile -------- */
+@media only screen and (max-width: 767px){
+    
     /* -------- Footer CTA -------- */
     .footer__cta {
         width: 100%;
