@@ -1,11 +1,200 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>AcciónArte - Inicio</title>
+
+    <!-------- PT Sans -------->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+    <!-------- Roboto -------->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+    <!-------- Style -------->
+    <link rel="stylesheet" href="/css/modern-normalize.css">
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/inicio.css">
+    <link rel="stylesheet" href="/css/nosotros.css">
 </head>
+
 <body>
     
+    <!-- Header -->
+    <header class="header">
+        <div class="navbar">
+            <a class="navbar__logo" href="index.html">
+                <img src="/svg/LogoAccionArte.svg" alt="Logo AcciónArte, ir al inicio">
+            </a>
+
+            <nav class="navbar__menu">
+                <a href="index.html" class="font-dark">Inicio</a>
+                <a href="nosotros.html" class="font-dark">Nosotros</a>
+                <a href="#" class="font-dark">Impacto</a>
+                <a href="#" class="font-dark">Participa</a>
+                <a href="#" class="font-dark">Contacto</a>
+            </nav>
+
+            <div class="navbar__controls">
+                <div class="navbar__language">
+                    <a href="" class="button__language-es font-light">Esp</a>
+                    <a href="" class="button__language-en font-dark">Eng</a>
+                </div>
+
+                <div class="navbar__actions">
+                    <a href="" class="button__primary">Donar</a>
+                    <a href="" class="button__secondary">Voluntariado</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="mobile-navbar">
+            <div class="mobile-navbar__bar bg-light">
+                <button class="mobile-navbar__toggle" id="menu-animacion" onclick="menuDropdown()"></button>
+                <a href="" class="mobile-navbar__action button__primary">Donar</a>
+            </div>
+
+            <nav class="mobile-navbar__menu" id="menu-content">
+                <a href="index.html" class="font-dark">Inicio</a>
+                <a href="nosotros.html" class="font-dark">Nosotros</a>
+                <a href="#" class="font-dark">Impacto</a>
+                <a href="#" class="font-dark">Participa</a>
+                <a href="#" class="font-dark">Contacto</a>
+
+                <div class="navbar__language">
+                    <a href="" class="button__language-es font-light">Esp</a>
+                    <a href="" class="button__language-en font-dark">Eng</a>
+                </div>
+            </nav>
+
+            <div class="mobile-navbar__overlay"></div>
+        </div>
+    </header>
+
+    <!-- About -->
+    <section class="about block-50-50">
+        <h1 class="headline-l">¿Qué es AcciónArte?</h1>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+    </section>
+
+    <!-- Hero Banner -->
+    <section class="hero-banner">
+        <img class="hero-banner__picture" src="/img/hero-picture.png" alt="Niñas sonriendo durante una actividad de AcciónArte">
+
+        <div class="hero-banner__content font-light">
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. </p>
+    
+            <div class="hero-banner__actions">
+                <a href="" class="button__primary">Donar</a>
+                <a href="" class="button__secondary">Voluntariado</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Stats -->
+    <section class="impact-stats bg-dark">
+        <div class="impact-stats__content">
+            <h2 class="headline-s">Cifras de Impacto</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        </div>
+        
+        <div class="impact-stats__cards">
+            <div class="impact-stats__card">
+                <img class="impact-stats__icon" src="/svg/Stats-icon.svg" alt="">
+                <div class="impact-stats__details">
+                    <p class="impact-stats__number">2,245,341</p>
+                    <p class="impact-stats__label">Lorem ipsum dolor sit</p>
+                </div>
+            </div>
+
+            <div class="impact-stats__card">
+                <img class="impact-stats__icon" src="/svg/Stats-icon.svg" alt="">
+                <div class="impact-stats__details">
+                    <p class="impact-stats__number">46,328</p>
+                    <p class="impact-stats__label">Lorem ipsum dolor sit</p>
+                </div>
+            </div>
+
+            <div class="impact-stats__card">
+                <img class="impact-stats__icon" src="/svg/Stats-icon.svg" alt="">
+                <div class="impact-stats__details">
+                    <p class="impact-stats__number">828,867</p>
+                    <p class="impact-stats__label">Lorem ipsum dolor sit</p>
+                </div>
+            </div>
+
+            <div class="impact-stats__card">
+                <img class="impact-stats__icon" src="/svg/Stats-icon.svg" alt="">
+                <div class="impact-stats__details">
+                    <p class="impact-stats__number">1,926,436</p>
+                    <p class="impact-stats__label">Lorem ipsum dolor sit</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners -->
+    <section class="partners">
+        <div class="block-50-50">
+            <h2 class="headline-s">Aliados</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Omnis optio ducimus, nesciunt distinctio temporibus vel ipsam quo laudantium magni praesentium. Voluptas ducimus ex similique neque necessitatibus rerum quos tempora dolorem.</p>
+        </div>
+        <div class="block-50-50">
+            <ul class="partners-container">
+                <li class="partners__logo"><img src="" alt=""></li>
+                <li class="partners__logo"><img src="" alt=""></li>
+                <li class="partners__logo"><img src="" alt=""></li>
+                <li class="partners__logo"><img src="" alt=""></li>
+                <li class="partners__logo"><img src="" alt=""></li>
+                <li class="partners__logo"><img src="" alt=""></li>
+                <li class="partners__logo"><img src="" alt=""></li>
+                <li class="partners__logo"><img src="" alt=""></li>
+                <li class="partners__logo"><img src="" alt=""></li>
+                <li class="partners__logo"><img src="" alt=""></li>
+                <li class="partners__logo"><img src="" alt=""></li>
+                <li class="partners__logo"><img src="" alt=""></li>
+                <li class="partners__logo"><img src="" alt=""></li>
+                <li class="partners__logo"><img src="" alt=""></li>
+                <li class="partners__logo"><img src="" alt=""></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Learn More (CTA) -->
+    <section class="learn-more">
+        <h2 class="headline-s">¿Quiéres conocer más?</h2>
+        <a class="button_learn-more button__primary" href="">Ver más...</a>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer bg-dark">
+        <div class="footer__content block-50-50">
+            <div class="footer__social-media">
+                <a href="">
+                    <img src="/svg/Instagram.svg" alt="Logo Instagram">
+                </a>
+                <a href="">
+                    <img src="/svg/Instagram.svg" alt="Logo Instagram">
+                </a>
+                <a href="">
+                    <img src="/svg/Instagram.svg" alt="Logo Instagram">
+                </a>
+                <a href="">
+                    <img src="/svg/Instagram.svg" alt="Logo Instagram">
+                </a>
+            </div>
+
+            <div class="footer__copyright">
+                <p>Copyright 2026</p>
+                <p>Acción Arte. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+    <script src="js/main.js"></script>
 </body>
 </html>
