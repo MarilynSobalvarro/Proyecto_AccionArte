@@ -286,6 +286,11 @@ a:focus-visible, button:focus-visible {
     gap: var(--gap-m);
 }
 
+.navbar__menu a {
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
 .navbar__controls {
     display: flex;
     gap: var(--gap-m);
@@ -329,7 +334,7 @@ a:focus-visible, button:focus-visible {
 }
 
 /* -------- Responsive Nav -------- */
-@media only screen and (max-width: 1150px){
+@media only screen and (max-width: 1200px){
     .navbar {
         display: none;
     }
