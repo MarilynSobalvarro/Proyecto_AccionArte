@@ -6,6 +6,7 @@
     padding: 1rem 25%;
     gap: var(--gap-s);
     background: var(--bg-gradient);
+    text-align: center;
 }
 
 .vertical-line {
@@ -20,7 +21,6 @@
     flex-direction: column;
     align-items: center;
     padding: 1rem 25%;
-    gap: var(--gap-s);
 }
 
 .mision {
@@ -102,8 +102,8 @@
 .team__card-content-top-picture img {
     height: 100%;
     width: 100%;
-    max-width: 200px;
-    max-height: 200px;
+    max-width: 8rem;
+    max-height: 8rem;
     border-radius: var(--rad-m);
 }
 
@@ -160,31 +160,32 @@ dialog::backdrop {
     border-bottom: solid 2px;
 }
 
-/* -------- Partners -------- */
-.partners {
+.methodology-card {
     display: flex;
-    padding: var(--gap-m) 10%;
+    padding: var(--gap-s) var(--gap-m);
     justify-content: center;
     align-items: center;
     gap: var(--gap-m);
     align-self: stretch;
-    border-bottom: solid 2px;
+    border-radius: var(--rad-l);
+    border: solid #002066;
 }
 
-.partners-container {
+.methodology-card__icon {
     display: flex;
-    flex-wrap: wrap;
-    justify-content: space-evenly;
-    gap: var(--gap-m);
-    align-items: center;
-    align-self: stretch;
+    width: 20%;
+    justify-content: center;
 }
 
-.partners__logo {
-    width: 65px;
-    height: 65px;
-    list-style-type: none;
-    background-color: gray;
+.methodology-card__details {
+    display: flex;
+    padding: 0 var(--gap-m);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: var(--gap-s);
+    border-left: 0.125rem solid var(--line-color);
+    width: 80%;
 }
 
 /* -------- Mobile -------- */
