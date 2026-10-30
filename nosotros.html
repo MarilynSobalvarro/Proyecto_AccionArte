@@ -26,8 +26,55 @@
 
 <body>
 
-    <header>
-        <!-- Reemplazar por el de Mari -->
+    <!-- Header -->
+    <header class="header">
+        <div class="navbar">
+            <a class="navbar__logo" href="index.html">
+                <img src="/svg/LogoAccionArte.svg" alt="Logo AcciónArte, ir al inicio">
+            </a>
+
+            <nav class="navbar__menu">
+                <a href="index.html" class="font-dark">Inicio</a>
+                <a href="nosotros.html" class="font-dark">Nosotros</a>
+                <a href="#" class="font-dark">Blog</a>
+                <a href="#" class="font-dark">¿Cómo ayudar?</a>
+                <a href="#" class="font-dark">Contacto</a>
+            </nav>
+
+            <div class="navbar__controls">
+                <div class="navbar__language">
+                    <a href="" class="button__language-es font-light">Esp</a>
+                    <a href="" class="button__language-en font-dark">Eng</a>
+                </div>
+
+                <div class="navbar__actions">
+                    <a href="" class="button__primary">Donar</a>
+                    <a href="" class="button__secondary">Voluntariado</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="mobile-navbar">
+            <div class="mobile-navbar__bar bg-light">
+                <button class="mobile-navbar__toggle" id="menu-animacion" onclick="menuDropdown()"></button>
+                <a href="" class="mobile-navbar__action button__primary">Donar</a>
+            </div>
+
+            <nav class="mobile-navbar__menu" id="menu-content">
+                <a href="index.html" class="font-dark">Inicio</a>
+                <a href="nosotros.html" class="font-dark">Nosotros</a>
+                <a href="#" class="font-dark">Blog</a>
+                <a href="#" class="font-dark">Participa</a>
+                <a href="#" class="font-dark">Contacto</a>
+
+                <div class="navbar__language">
+                    <a href="" class="button__language-es font-light">Esp</a>
+                    <a href="" class="button__language-en font-dark">Eng</a>
+                </div>
+            </nav>
+
+            <div class="mobile-navbar__overlay"></div>
+        </div>
     </header>
 
     <!-- History -->
@@ -461,6 +508,7 @@
     <footer>
         <!-- Reemplazar por el de Mari -->
     </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
     <script src="/js/main.js"></script>
 </body>
 </html>

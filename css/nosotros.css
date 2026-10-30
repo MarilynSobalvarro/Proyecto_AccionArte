@@ -3,11 +3,23 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 1rem 25%;
+    padding: var(--header-height) 25% var(--gap-l) 25%;
+    margin-top: calc(-1.1 * var(--header-height));
     gap: var(--gap-s);
     background: var(--bg-gradient);
     text-align: center;
+    /* text-wrap-style: balance; */
 }
+
+/* .about {
+    padding: 0 25%;
+    padding-bottom: var(--gap-l);
+    padding-top: var(--header-height);
+    margin-top: calc(-1 * var(--header-height));
+    text-align: center;
+    text-wrap-style: balance;
+    background: var(--bg-gradient);
+} */
 
 .vertical-line {
     width: 2px;

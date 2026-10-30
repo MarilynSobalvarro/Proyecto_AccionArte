@@ -12,6 +12,8 @@
     --bg-mid: #003099;
     --bg-dark: #001033;
     --bg-gradient: linear-gradient(90deg, hsl(207.3333deg 100% 85%) 0%, hsl(207.3333deg 0% 100%) 100%);
+    --navbar-height: 100px;
+    --header-height: calc(var(--gap-l) * 2 + var(--navbar-height));
 }
 
 /* -------- Universal fonts -------- */
@@ -69,6 +71,10 @@ p, .paragraph {
     line-height: 165%;
     letter-spacing: 0.32px;
     margin: 0;
+}
+
+a {
+    text-decoration: none;
 }
 
 .font-dark {
@@ -172,6 +178,10 @@ button {
     background-color: inherit;
 }
 
+button:active button:focus {
+    outline: none;
+}
+
 /* Button Primary */
 .button__primary {
     display: flex;
@@ -179,25 +189,24 @@ button {
     justify-content: center;
     align-items: center;
     gap: var(--gap-s);
-    border: solid #661C00;
+    border: 1px solid #661C00;
     border-radius: var(--rad-s);
     background: linear-gradient(90deg, var(--Naranja-base, #FF7542) 0%, var(--Rojo-base, #E50E16) 100%);
     box-shadow: 0 0.25rem 0.25rem 0 rgba(0, 0, 0, 0.25);
-    text-decoration: none;
     color: white;
 }
 
 .button__primary:hover {
-    border: solid hsl(16.1905deg 100% 70%);
+    border: 1px solid hsl(16.1905deg 100% 70%);
     background: linear-gradient(90deg, hsl(16.1905deg 100% 45%) 23.08%, hsl(357.7674deg 88.4774% 35%) 48.56%);
 }
 
 .button__primary:active {
-    border: solid hsl(16.1905deg 100% 10%);
+    border: 1px solid hsl(16.1905deg 100% 10%);
     background: linear-gradient(90deg, hsl(16.1905deg 100% 30%) 0%, hsl(357.7674deg 88.4774% 20%) 100%);
 }
 
-.button__primary:focus {
+a:focus-visible, button:focus-visible {
     outline: 0.25rem solid #FFD500;
 }
 
@@ -214,7 +223,7 @@ button {
     justify-content: center;
     align-items: center;
     gap: var(--gap-s);
-    border: solid black;
+    border: 1px solid black;
     border-radius: var(--rad-s);
     background-color: white;
     box-shadow: 0 0.25rem 0.25rem 0 rgba(0, 0, 0, 0.25);
@@ -228,10 +237,6 @@ button {
 
 .button__secondary:active {
     background: #808080;
-}
-
-.button__secondary:focus {
-    outline: 0.25rem solid #FFD500;
 }
 
 .button__secondary:disabled {
@@ -248,47 +253,162 @@ button {
     border-radius: 50%;
 }
 
-/* -------- Menu Mobile (hidden) -------- */
-.mobile-menu {
+/* -------- Header -------- */
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    align-self: stretch;
+    height: var(--header-height);
+    padding: var(--gap-l) 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    min-height: var(--navbar-height);
+    padding: 0.5rem 5%;
+    border-radius: var(--rad-l);
+    background-color: var(--bg-light);
+    box-shadow: 4px 4px 4px 0 rgba(0, 0, 0, 0.40);
+    border: 1px solid rgb(128, 128, 128, 0.25);
+    gap: var(--gap-m);
+}
+
+.navbar__menu {
+    display: flex;
+    align-items: center;
+    gap: var(--gap-m);
+}
+
+.navbar__menu a {
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.navbar__controls {
+    display: flex;
+    gap: var(--gap-m);
+    align-items: center;
+}
+
+.navbar__actions {
+    display: flex;
+    justify-content: center;
+    gap: var(--gap-s);
+}
+
+.navbar__language {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.button__language-es {
+    display: flex;
+    height: 30px;
+    padding: 4px 8px;
+    border: 1px solid black;
+    border-radius: 8px 0 0 8px;
+    border-right: none;
+    background-color: var(--bg-mid);
+}
+
+.button__language-en {
+    display: flex;
+    height: 30px;
+    padding: 4px 8px;
+    border: 1px solid black;
+    border-radius: 0 8px 8px 0;
+    border-left: none;
+    background-color: var(--bg-light);
+}
+
+.mobile-navbar {
     display: none;
 }
 
-#menu-content {
-    display: none;
-}
-
-/* -------- Mobile -------- */
-@media only screen and (max-width: 767px){
-    /* -------- Menu Mobile -------- */
-    .mobile-menu {
-        display: flex;
-        height: 10vh;
-        width: 100vw;
-        background-color: white;
+/* -------- Responsive Nav -------- */
+@media only screen and (max-width: 1200px){
+    .navbar {
+        display: none;
     }
 
-    #menu-content{
+    .header {
+        height: auto;
+        padding: 0;
+    }
+
+    .mobile-navbar {
+        display: block;
+        align-self: stretch;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.50);
+    }
+
+    .mobile-navbar__bar {
         display: flex;
-        overflow: hidden;
+        justify-content: space-between;
+        align-items: center;
+        padding: var(--gap-m);
+        background-color: var(--bg-light);
+    }
+
+    .mobile-navbar__toggle {
+        width: 7rem;
+        padding: 0;
+        background: none;
+        cursor: pointer;
+    }
+
+    .mobile-navbar__action {
+        width: auto;
+    }
+
+    .mobile-navbar__menu {
+        display: flex;
         flex-direction: column;
+        align-items: flex-start;
         gap: var(--gap-m);
-        background-color: gray;
         padding: 0 var(--gap-l);
         overflow: hidden;
         max-height: 0;
+        background-color: #DAEEFF;
         transition: max-height 0.5s ease-out, padding 0.5s ease-out;
     }
 
-    #menu-content.active{
+    .mobile-navbar__menu.active {
         max-height: 500px;
         padding: var(--gap-m) var(--gap-l);
+        border-top: 1px solid rgba(0, 0, 0, 0.50);;
     }
 
-    #menu-animacion {
-        border: none;
-        background-color: transparent;
+    .mobile-navbar__overlay {
+        position: fixed;
+        inset: 0;
+        z-index: -1;
+        background: rgba(0, 0, 0, 0.062);
+        -webkit-backdrop-filter: blur(3px);
+        backdrop-filter: blur(3px);
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.5s ease-out, visibility 0.5s;
     }
 
+    .mobile-navbar__menu.active + .mobile-navbar__overlay {
+        opacity: 1;
+        visibility: visible;
+    }
+}
+
+
+/* -------- Mobile -------- */
+@media only screen and (max-width: 767px){
+    
     /* -------- Footer CTA -------- */
     .footer__cta {
         width: 100%;
