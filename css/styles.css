@@ -14,6 +14,7 @@
     --bg-gradient: linear-gradient(90deg, hsl(207.3333deg 100% 85%) 0%, hsl(207.3333deg 0% 100%) 100%);
     --navbar-height: 100px;
     --header-height: calc(var(--gap-l) * 2 + var(--navbar-height));
+    --inicio-section-space: var(--gap-l)
 }
 
 /* -------- Universal fonts -------- */
@@ -291,6 +292,10 @@ a:focus-visible, button:focus-visible {
     flex-shrink: 0;
 }
 
+.navbar__logo-image {
+    height: 5rem;
+}
+
 .navbar__controls {
     display: flex;
     gap: var(--gap-m);
@@ -391,7 +396,7 @@ a:focus-visible, button:focus-visible {
         position: fixed;
         inset: 0;
         z-index: -1;
-        background: rgba(0, 0, 0, 0.062);
+        background: rgba(0, 0, 0, 0.15);
         -webkit-backdrop-filter: blur(3px);
         backdrop-filter: blur(3px);
         opacity: 0;

@@ -28,15 +28,15 @@
     <header class="header">
         <div class="navbar">
             <a class="navbar__logo" href="index.html">
-                <img src="/svg/LogoAccionArte.svg" alt="Logo AcciónArte, ir al inicio">
+                <img class="navbar__logo-image" src="/svg/AccionArteLogo.svg" alt="Logo AcciónArte, ir al inicio">
             </a>
 
             <nav class="navbar__menu">
                 <a href="index.html" class="font-dark">Inicio</a>
                 <a href="nosotros.html" class="font-dark">Nosotros</a>
-                <a href="#" class="font-dark">Impacto</a>
-                <a href="#" class="font-dark">Participa</a>
-                <a href="#" class="font-dark">Contacto</a>
+                <a href="blog.html" class="font-dark">Blog</a>
+                <a href="#" class="font-dark">¿Cómo ayudar?</a>
+                <a href="contacto.html" class="font-dark">Contacto</a>
             </nav>
 
             <div class="navbar__controls">
@@ -53,7 +53,7 @@
         </div>
 
         <div class="mobile-navbar">
-            <div class="mobile-navbar__bar bg-light">
+            <div class="mobile-navbar__bar">
                 <button class="mobile-navbar__toggle" id="menu-animacion" onclick="menuDropdown()"></button>
                 <a href="" class="mobile-navbar__action button__primary">Donar</a>
             </div>
@@ -61,8 +61,8 @@
             <nav class="mobile-navbar__menu" id="menu-content">
                 <a href="index.html" class="font-dark">Inicio</a>
                 <a href="nosotros.html" class="font-dark">Nosotros</a>
-                <a href="#" class="font-dark">Impacto</a>
-                <a href="#" class="font-dark">Participa</a>
+                <a href="#" class="font-dark">Blog</a>
+                <a href="#" class="font-dark">¿Cómo ayudar?</a>
                 <a href="#" class="font-dark">Contacto</a>
 
                 <div class="navbar__language">
@@ -78,7 +78,9 @@
     <!-- About -->
     <section class="about block-50-50">
         <h1 class="headline-l">¿Qué es AcciónArte?</h1>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+        <p>Somos una organización costarricense que promueve el desarrollo humano y la educación a través del arte y la cultura. Desde 2007, impulsamos programas y experiencias que utilizan el arte como herramienta para estimular el pensamiento crítico, la creatividad, la comunicación y los valores que favorecen la convivencia.</p>
+        <br>
+        <p>Trabajamos con instituciones educativas, empresas y comunidades, convencidos de que el arte tiene el poder de transformar la manera en que aprendemos, nos relacionamos y comprendemos el mundo.</p>
     </section>
 
     <!-- Hero Banner -->
@@ -86,7 +88,7 @@
         <img class="hero-banner__picture" src="/img/hero-picture.png" alt="Niñas sonriendo durante una actividad de AcciónArte">
 
         <div class="hero-banner__content font-light">
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. </p>
+            <p class="subheadline">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. </p>
     
             <div class="hero-banner__actions">
                 <a href="" class="button__primary">Donar</a>
@@ -96,7 +98,7 @@
     </section>
 
     <!-- Impact Stats -->
-    <section class="impact-stats bg-dark">
+    <section class="impact-stats">
         <div class="impact-stats__content">
             <h2 class="headline-s">Cifras de Impacto</h2>
             <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
@@ -104,33 +106,33 @@
         
         <div class="impact-stats__cards">
             <div class="impact-stats__card">
-                <img class="impact-stats__icon" src="/svg/Stats-icon.svg" alt="">
+                <img class="impact-stats__icon" src="/svg/StatsIcon.svg" alt="">
                 <div class="impact-stats__details">
-                    <p class="impact-stats__number">2,245,341</p>
+                    <p class="impact-stats__number subheadline">2,245,341</p>
                     <p class="impact-stats__label">Lorem ipsum dolor sit</p>
                 </div>
             </div>
 
             <div class="impact-stats__card">
-                <img class="impact-stats__icon" src="/svg/Stats-icon.svg" alt="">
+                <img class="impact-stats__icon" src="/svg/StatsIcon.svg" alt="">
                 <div class="impact-stats__details">
-                    <p class="impact-stats__number">46,328</p>
+                    <p class="impact-stats__number subheadline">46,328</p>
                     <p class="impact-stats__label">Lorem ipsum dolor sit</p>
                 </div>
             </div>
 
             <div class="impact-stats__card">
-                <img class="impact-stats__icon" src="/svg/Stats-icon.svg" alt="">
+                <img class="impact-stats__icon" src="/svg/StatsIcon.svg" alt="">
                 <div class="impact-stats__details">
-                    <p class="impact-stats__number">828,867</p>
+                    <p class="impact-stats__number subheadline">828,867</p>
                     <p class="impact-stats__label">Lorem ipsum dolor sit</p>
                 </div>
             </div>
 
             <div class="impact-stats__card">
-                <img class="impact-stats__icon" src="/svg/Stats-icon.svg" alt="">
+                <img class="impact-stats__icon" src="/svg/StatsIcon.svg" alt="">
                 <div class="impact-stats__details">
-                    <p class="impact-stats__number">1,926,436</p>
+                    <p class="impact-stats__number subheadline">1,926,436</p>
                     <p class="impact-stats__label">Lorem ipsum dolor sit</p>
                 </div>
             </div>
@@ -166,31 +168,34 @@
 
     <!-- Learn More (CTA) -->
     <section class="learn-more">
-        <h2 class="headline-s">¿Quiéres conocer más?</h2>
-        <a class="button_learn-more button__primary" href="">Ver más...</a>
+        <h2 class="headline-s">¿Quieres conocer más?</h2>
+        <a class="button__primary" href="nosotros.html">Ver más</a>
     </section>
     
     <!-- Footer -->
     <footer class="footer bg-dark">
-        <div class="footer__content block-50-50">
+        <div class="footer__content">
             <div class="footer__social-media">
-                <a href="">
-                    <img src="/svg/Instagram.svg" alt="Logo Instagram">
+                <a class="footer__icon-bg" href="#">
+                    <img class="footer__icon" src="/svg/FacebookLogo.svg" alt="Facebook de AcciónArte">
                 </a>
-                <a href="">
-                    <img src="/svg/Instagram.svg" alt="Logo Instagram">
+
+                <a class="footer__icon-bg" href="https://www.instagram.com/accionartecr/">
+                    <img class="footer__icon" src="/svg/InstagramLogo.svg" alt="Instagram de AcciónArte">
                 </a>
-                <a href="">
-                    <img src="/svg/Instagram.svg" alt="Logo Instagram">
+                
+                <a class="footer__icon-bg" href="#">
+                    <img class="footer__icon" src="/svg/XLogo.svg" alt="X de AcciónArte (antes Twitter)">
                 </a>
-                <a href="">
-                    <img src="/svg/Instagram.svg" alt="Logo Instagram">
+                
+                <a class="footer__icon-bg" href="#">
+                    <img class="footer__icon" src="/svg/LinkedinLogo.svg" alt="Linkedin de AcciónArte">
                 </a>
             </div>
 
             <div class="footer__copyright">
-                <p>Copyright 2026</p>
-                <p>Acción Arte. Todos los derechos reservados.</p>
+                <p class="font-light">Copyright 2026</p>
+                <p class="font-light">Acción Arte. Todos los derechos reservados.</p>
             </div>
         </div>
     </footer>
