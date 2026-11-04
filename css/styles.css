@@ -25,6 +25,8 @@
     font-weight: 700;
     line-height: normal;
     margin: 0;
+    text-box-trim: trim-both;
+    text-box-edge: cap alphabetic;
 }
 
 .headline-m {
@@ -34,6 +36,8 @@
     font-weight: 700;
     line-height: normal;
     margin: 0;
+    text-box-trim: trim-both;
+    text-box-edge: cap alphabetic;
 }
 
 .headline-s {
@@ -43,6 +47,8 @@
     font-weight: 700;
     line-height: normal;
     margin: 0;
+    text-box-trim: trim-both;
+    text-box-edge: cap alphabetic;
 }
 
 .subheadline {
@@ -52,6 +58,8 @@
     font-weight: 600;
     line-height: normal;
     margin: 0;
+    text-box-trim: trim-both;
+    text-box-edge: cap alphabetic;
 }
 
 .paragraph-bold {
@@ -62,6 +70,8 @@
     line-height: 165%;
     letter-spacing: 0.32px;
     margin: 0;
+    text-box-trim: trim-both;
+    text-box-edge: cap alphabetic;
 }
 
 p, .paragraph {
@@ -72,6 +82,8 @@ p, .paragraph {
     line-height: 165%;
     letter-spacing: 0.32px;
     margin: 0;
+    text-box-trim: trim-both;
+    text-box-edge: cap alphabetic;
 }
 
 a {
@@ -119,11 +131,11 @@ body {
 .block-50-50 {
     display: flex;
     flex-direction: column;
-    flex: 1;
+    flex: 1 0 0;
     justify-content: center;
     align-items: center;
     align-self: stretch;
-    padding: var(--gap-s);
+    padding: var(--gap-m) 0;
     gap: var(--gap-m);
     margin: 0px;
     text-align: center;
@@ -132,21 +144,30 @@ body {
 /* -------- Partners -------- */
 .partners {
     display: flex;
-    padding: var(--gap-m) 10%;
+    padding: var(--gap-l) 10%;
     justify-content: center;
     align-items: center;
-    gap: var(--gap-m);
+    gap: var(--gap-l);
     align-self: stretch;
     border-bottom: solid 2px;
 }
 
-.partners-container {
+.partners__tittle {
     display: flex;
-    flex-wrap: wrap;
-    justify-content: space-evenly;
-    gap: var(--gap-m);
+    flex-direction: column;
+    justify-content: center;
     align-items: center;
-    align-self: stretch;
+    flex: 1 0 0;
+}
+
+.partners__logos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    gap: var(--gap-m) var(--gap-l);
+    flex: 1 0 0;
+    flex-wrap: wrap;
 }
 
 .partners__logo {
@@ -154,6 +175,7 @@ body {
     flex-direction: column;
     justify-content: center;
     width: 5rem;
+    aspect-ratio: 1/1;
 }
 
 /* -------- Footer CTA -------- */
@@ -170,6 +192,53 @@ body {
 
 .footer__cta .button__primary {
     width: 100%;
+}
+
+/* -------- Footer -------- */
+.footer {
+    align-self: stretch;
+    padding: var(--inicio-section-space) 0;
+    text-align: center;
+}
+
+.footer__content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--gap-l);
+}
+
+.footer__social-media {
+    display: flex;
+    align-items: center;
+    gap: var(--gap-m);
+}
+
+.footer__icon-bg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 3rem;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: var(--bg-light);
+}
+
+.footer__icon-bg:hover {
+    transform: scale(1.1);
+}
+
+.footer__icon {
+    width: 1.75rem;
+}
+
+.footer__copyright {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: var(--gap-s);
+    align-self: stretch;
 }
 
 /* -------- Universal elements -------- */
@@ -254,6 +323,10 @@ a:focus-visible, button:focus-visible {
     border-radius: 50%;
 }
 
+.button__linkedin:hover {
+    transform: scale(1.1);
+}
+
 /* -------- Header -------- */
 .header {
     position: sticky;
@@ -290,6 +363,13 @@ a:focus-visible, button:focus-visible {
 .navbar__menu a {
     white-space: nowrap;
     flex-shrink: 0;
+}
+
+.navbar__menu a:hover {
+    white-space: nowrap;
+    flex-shrink: 0;
+    text-shadow: 1px 0 0 currentColor;
+    text-decoration: underline;
 }
 
 .navbar__logo-image {
