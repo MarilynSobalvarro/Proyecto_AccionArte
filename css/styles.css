@@ -363,6 +363,7 @@ a:focus-visible, button:focus-visible {
 .navbar__menu a {
     white-space: nowrap;
     flex-shrink: 0;
+    border-radius: var(--rad-s);
 }
 
 .navbar__menu a:hover {
@@ -372,8 +373,8 @@ a:focus-visible, button:focus-visible {
     text-decoration: underline;
 }
 
-.navbar__logo-image {
-    height: 5rem;
+.navbar__logo {
+    border-radius: var(--rad-s);
 }
 
 .navbar__controls {
@@ -392,6 +393,11 @@ a:focus-visible, button:focus-visible {
     display: flex;
     justify-content: center;
     align-items: center;
+}
+
+.navbar__language a:hover {
+    text-shadow: 1px 0 0 currentColor;
+    text-decoration: underline;
 }
 
 .button__language-es {
@@ -448,6 +454,7 @@ a:focus-visible, button:focus-visible {
         padding: 0;
         background: none;
         cursor: pointer;
+        border-radius: var(--rad-s);
     }
 
     .mobile-navbar__action {
@@ -464,6 +471,17 @@ a:focus-visible, button:focus-visible {
         max-height: 0;
         background-color: #DAEEFF;
         transition: max-height 0.5s ease-out, padding 0.5s ease-out;
+    }
+
+    nav a {
+        border-radius: var(--rad-s);    
+    }
+
+    .mobile-navbar__menu a:hover {
+        white-space: nowrap;
+        flex-shrink: 0;
+        text-shadow: 1px 0 0 currentColor;
+        text-decoration: underline;
     }
 
     .mobile-navbar__menu.active {
@@ -493,9 +511,14 @@ a:focus-visible, button:focus-visible {
 
 /* -------- Mobile -------- */
 @media only screen and (max-width: 767px){
-    
+        /* -------- Partners -------- */
+    .partners {
+        flex-direction: column;
+        padding: var(--gap-l) var(--gap-m);
+    }
+
     /* -------- Footer CTA -------- */
     .footer__cta {
-        width: 100%;
+        padding: var(--gap-m);
     }
 }

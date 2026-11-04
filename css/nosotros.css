@@ -55,6 +55,7 @@
     align-items: center;
     width: 50%;
     padding: var(--gap-m) 0;
+    text-align: left;
 }
 
 .mision .mision-vision__content {
@@ -141,17 +142,16 @@
 dialog {
     width: 92%;
     max-width: 720px;
+    border: 1px solid rgb(128, 128, 128, 0.5);
     border-radius: var(--rad-m);
+    background-color: white;
 }
 
 .card-modal {
     display: flex;
-    padding: var(--gap-m);
     flex-direction: column;
     align-items: center;
     gap: var(--gap-m);
-    background-color: white;
-    border: none;
 }
 
 button.paragraph {
@@ -176,7 +176,7 @@ dialog::backdrop {
 }
 
 /* -------- Methodologies -------- */
-.methodologies {
+.methodology {
     display: flex;
     flex-direction: row-reverse;
     padding: 0 10%;
@@ -233,6 +233,7 @@ dialog::backdrop {
     flex: 1 0 0;
     border-left: 0.125rem solid var(--line-color);
     width: 90%;
+    text-align: center;
 }
 
 .methodology__content-tittle {
@@ -265,70 +266,55 @@ dialog::backdrop {
 
     /* -------- History -------- */
     .history {
-        padding: 1rem;
+        padding: var(--gap-m);
+        padding-top: var(--gap-l);
         margin-top: calc(-0.1 * var(--header-height));
     }
 
     /* -------- Mision & Vision -------- */
     .mision-vision {
-        padding: 1rem;
+        padding: var(--gap-m);
     }
 
-    .mision {
+    .mision, .vision {
         flex-direction: column;
+        gap: 0;
     }
 
-    .vision {
-        flex-direction: column;
+    .mision-vision__tittle {
+        padding: var(--gap-l) 0;
+        width: 100%;
     }
 
     .mision-vision__content{
-        padding: var(--gap-l) var(--gap-s);
+        width: 100%;
+        padding: var(--gap-m) 0;
+        text-align: center;
     }
+
+    .mision .mision-vision__content {
+    text-align: center;
+}
 
     /* -------- Team -------- */
     .team {
         padding: var(--gap-m);
     }
 
-    .team__content-text {
-        max-width: 100%;
-    }
-
-    /* -------- Team Cards -------- */
-    .team__card {
+    .team__cards {
         flex-direction: column;
-        align-items: center;
-        background-color: var(--bg-light);
-        width: 100%;
-    }
-
-    .team__card-content-top {
-        display: flex;
+        justify-content: center;
         gap: var(--gap-m);
-        align-items: center;
-    }
-
-    .team__card-content-top-details {
-        display: flex;
-        align-items: flex-end;
-        flex-direction: column;
     }
 
     /* -------- Methodologies -------- */
-    .methodologies {
+    .methodology {
         flex-direction: column;
-        padding: var(--gap-m);
+        padding: 0 var(--gap-m);
+        gap: var(--gap-m);
     }
 
-    /* -------- Partners -------- */
-    .partners {
-        flex-direction: column;
-        padding: var(--gap-m);
-    }
-
-    .partners-container {
-        padding: 0%;
-        gap: var(--gap-l);
+    .methodology__content {
+        gap: var(--gap-s);
     }
 }
