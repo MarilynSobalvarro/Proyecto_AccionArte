@@ -11,10 +11,13 @@
     --bg-light: white;
     --bg-mid: #003099;
     --bg-dark: #001033;
+    --bg-soft: #E8EBF2;
     --bg-gradient: linear-gradient(90deg, hsl(207.3333deg 100% 85%) 0%, hsl(207.3333deg 0% 100%) 100%);
     --navbar-height: 100px;
     --header-height: calc(var(--gap-l) * 2 + var(--navbar-height));
-    --inicio-section-space: var(--gap-l)
+    --section-space: var(--gap-l);
+    --impact-curve-width: 4.5rem;
+    --impact-wave-height: clamp(2.125rem, 4vw, 3.5rem);
 }
 
 /* -------- Universal fonts -------- */
@@ -292,10 +295,6 @@ a:focus-visible, button:focus-visible {
     flex-shrink: 0;
 }
 
-.navbar__logo-image {
-    height: 5rem;
-}
-
 .navbar__controls {
     display: flex;
     gap: var(--gap-m);
@@ -336,6 +335,40 @@ a:focus-visible, button:focus-visible {
 
 .mobile-navbar {
     display: none;
+}
+
+/* -------- Footer -------- */
+.footer {
+    align-self: stretch;
+    padding: var(--inicio-section-space) 0;
+    text-align: center;
+}
+
+.footer__content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--gap-l);
+}
+
+.footer__social-media {
+    display: flex;
+    align-items: center;
+    gap: var(--gap-m);
+}
+
+.footer__icon-bg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 3rem;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: var(--bg-light);
+}
+
+.footer__icon {
+    width: 1.75rem;
 }
 
 /* -------- Responsive Nav -------- */
