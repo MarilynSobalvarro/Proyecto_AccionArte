@@ -69,6 +69,7 @@
     align-items: center;
     padding: var(--gap-m) 10%;
     gap: var(--gap-m);
+    width: 100%;
 }
 
 .team__tittle {
