@@ -3,15 +3,17 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 1rem 25%;
-    gap: var(--gap-s);
-    border-bottom: solid 2px;
+    padding: var(--header-height) 25% var(--gap-l) 25%;
+    margin-top: calc(-1.1 * var(--header-height));
+    gap: var(--gap-m);
+    background: var(--bg-gradient);
+    text-align: center;
 }
 
 .vertical-line {
     width: 2px;
     height: 20px;
-    background-color: black;
+    background-color: var(--line-color);
 }
 
 /* -------- Mision & Vision -------- */
@@ -19,16 +21,14 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 1rem 25%;
-    gap: var(--gap-s);
+    padding: 2rem 25%;
 }
 
 .mision {
     display: flex;
-    flex-direction: row;
     justify-content: center;
     align-items: center;
-    align-self: stretch;
+    gap: var(--gap-l);
 }
 
 .vision {
@@ -36,18 +36,30 @@
     flex-direction: row-reverse;
     justify-content: center;
     align-items: center;
+    gap: var(--gap-l);
+}
+
+.mision-vision__tittle {
+    display: flex;
+    padding: var(--gap-m) 0;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
     align-self: stretch;
 }
 
 .mision-vision__content{
     display: flex;
-    flex-direction: column;
-    flex: 1;
+    flex: 1 0 0;
     justify-content: center;
     align-items: center;
-    align-self: stretch;
-    padding: var(--gap-s);
-    margin: 0px;
+    width: 50%;
+    padding: var(--gap-m) 0;
+    text-align: left;
+}
+
+.mision .mision-vision__content {
+    text-align: right;
 }
 
 /* -------- Team -------- */
@@ -56,22 +68,23 @@
     flex-direction: column;
     align-items: center;
     padding: var(--gap-m) 10%;
+    gap: var(--gap-m);
 }
 
-.team__content-text {
+.team__tittle {
     display: flex;
     flex-direction: column;
-    align-items: center;
     max-width: 65%;
-    padding: var(--gap-m);
+    padding: var(--gap-m) 0;
 }
 
-.team__content-cards {
+.team__cards {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: space-evenly;
     gap: var(--gap-l);
+    padding: var(--gap-m) 0;
 }
 
 /* -------- Team Cards -------- */
@@ -82,65 +95,170 @@
     align-items: center;
     gap: var(--gap-m);
     background-color: white;
-    width: 31%;
     max-width: 350px;
+    border-radius: var(--rad-m);
 }
 
-.team__card-content-top {
+.team__card-top {
     display: flex;
-    gap: var(--gap-m);
-    align-items: center;
+    justify-content: space-between;
+    align-items: flex-end;
+    width: 100%;
 }
 
-.team__card-content-top-details {
+.team__card-picture {
+    display: flex;
+    max-width: 33%;
+}
+
+.team__card-picture img {
+    width: 100%;
+    border-radius: var(--rad-m);
+}
+
+.team__card-top-info {
     display: flex;
     align-items: flex-end;
     flex-direction: column;
+    justify-content: space-between;
+    flex: 1 0 0;
+    align-self: stretch;
+}
+
+.team__card-top-info-details {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: var(--gap-s);
 }
 
 .horizontal-line {
-    height: 1px;
+    height: 2px;
     width: 100%;
-    background-color: black;
+    background-color: var(--line-color);
+}
+
+/* -------- Team Cards Modal -------- */
+dialog {
+    width: 92%;
+    max-width: 720px;
+    border: 1px solid rgb(128, 128, 128, 0.5);
+    border-radius: var(--rad-m);
+    background-color: white;
+}
+
+.card-modal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--gap-m);
+}
+
+button.paragraph {
+    border-radius: var(--rad-m);
+}
+
+button.paragraph:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.team__card-content-bottom-modal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--gap-m);
+}
+
+dialog::backdrop {
+    background-color: rgb(88, 113, 255, 0.2);
+    backdrop-filter: blur(2px);
 }
 
 /* -------- Methodologies -------- */
-.methodologies {
+.methodology {
     display: flex;
     flex-direction: row-reverse;
-    padding: var(--gap-m) 10%;
+    padding: 0 10%;
+    justify-content: center;
+    align-items: center;
+    gap: var(--gap-l);
+    align-self: stretch;
+}
+
+.methodology__cards {
+    display: flex;
+    padding: var(--gap-m) 0;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: var(--gap-m);
+    flex: 1 0 0;
+}
+
+.methodology__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: var(--gap-m);
+    flex: 1 0 0;
+}
+
+.methodology__card {
+    display: flex;
+    padding: var(--gap-m);
     justify-content: center;
     align-items: center;
     gap: var(--gap-m);
     align-self: stretch;
-    border-bottom: solid 2px;
+    border-radius: var(--rad-l);
+    border: solid #002066;
 }
 
-/* -------- Partners -------- */
-.partners {
+.methodology__card-icon {
     display: flex;
-    padding: var(--gap-m) 10%;
+    width: 10%;
+    justify-content: center;
+    aspect-ratio: 1/1;
+}
+
+.methodology__card-details {
+    display: flex;
+    padding: 0 var(--gap-m);
+    flex-direction: column;
     justify-content: center;
     align-items: center;
-    gap: var(--gap-m);
-    align-self: stretch;
-    border-bottom: solid 2px;
+    gap: var(--gap-s);
+    flex: 1 0 0;
+    border-left: 0.125rem solid var(--line-color);
+    width: 90%;
+    text-align: center;
 }
 
-.partners-container {
+.methodology__content-tittle {
     display: flex;
-    flex-wrap: wrap;
-    justify-content: space-evenly;
-    gap: var(--gap-m);
+    padding: var(--gap-m) 0;
+    justify-content: center;
     align-items: center;
     align-self: stretch;
 }
 
-.partners__logo {
-    width: 65px;
-    height: 65px;
-    list-style-type: none;
-    background-color: gray;
+.methodology__content-body {
+    display: flex;
+    padding: 16px 0;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 32px;
+    align-self: stretch;
+    text-align: center;
+}
+
+/* -------- Responsive Nav -------- */
+@media only screen and (max-width: 1200px){
+    .history {
+        margin-top: calc(-1 * var(--header-height));
+    }
 }
 
 /* -------- Mobile -------- */
@@ -148,75 +266,55 @@
 
     /* -------- History -------- */
     .history {
-        padding: 1rem;
+        padding: var(--gap-m);
+        padding-top: var(--gap-l);
+        margin-top: calc(-0.1 * var(--header-height));
     }
 
     /* -------- Mision & Vision -------- */
     .mision-vision {
-        padding: 1rem;
+        padding: var(--gap-m);
     }
 
-    .mision {
+    .mision, .vision {
         flex-direction: column;
+        gap: 0;
     }
 
-    .vision {
-        flex-direction: column;
+    .mision-vision__tittle {
+        padding: var(--gap-l) 0;
+        width: 100%;
     }
 
     .mision-vision__content{
-        padding: var(--gap-l) var(--gap-s);
+        width: 100%;
+        padding: var(--gap-m) 0;
+        text-align: center;
     }
+
+    .mision .mision-vision__content {
+    text-align: center;
+}
 
     /* -------- Team -------- */
     .team {
         padding: var(--gap-m);
     }
 
-    .team__content-text {
-        max-width: 100%;
-    }
-
-    /* -------- Team Cards -------- */
-    .team__card {
+    .team__cards {
         flex-direction: column;
-        align-items: center;
-        background-color: white;
-        width: 100%;
-    }
-
-    .team__card-content-top {
-        display: flex;
+        justify-content: center;
         gap: var(--gap-m);
-        align-items: center;
-    }
-
-    .team__card-content-top-details {
-        display: flex;
-        align-items: flex-end;
-        flex-direction: column;
-    }
-
-    .horizontal-line {
-        height: 1px;
-        width: 100%;
-        background-color: black;
     }
 
     /* -------- Methodologies -------- */
-    .methodologies {
+    .methodology {
         flex-direction: column;
-        padding: var(--gap-m);
+        padding: 0 var(--gap-m);
+        gap: var(--gap-m);
     }
 
-    /* -------- Partners -------- */
-    .partners {
-        flex-direction: column;
-        padding: var(--gap-m);
-    }
-
-    .partners-container {
-        padding: 0%;
-        gap: var(--gap-l);
+    .methodology__content {
+        gap: var(--gap-s);
     }
 }
