@@ -5,17 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AcciónArte - Nosotros</title>
 
-    <!-------- PT Sans -------->
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/svg/AcionArteIcon.svg">
+
+    <!-- PT Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
 
-    <!-------- Roboto -------->
+    <!-- Roboto -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     
-    <!-------- Style -------->
+    <!-- Style -->
     <link rel="stylesheet" href="/css/modern-normalize.css">
     <link rel="stylesheet" href="/css/styles.css">
     <link rel="stylesheet" href="/css/nosotros.css">
@@ -23,222 +26,542 @@
 
 <body>
 
-    <header>
-        <!-- Reemplazar por el de Mari -->
+    <!-- Header -->
+    <header class="header">
+        <div class="navbar">
+            <a class="navbar__logo" href="index.html">
+                <img src="/svg/AccionArteLogo.svg" alt="Logo AcciónArte, ir al inicio">
+            </a>
+
+            <nav class="navbar__menu">
+                <a href="index.html" class="font-dark">Inicio</a>
+                <a href="nosotros.html" class="font-dark">Nosotros</a>
+                <a href="#" class="font-dark">Blog</a>
+                <a href="#" class="font-dark">¿Cómo ayudar?</a>
+                <a href="#" class="font-dark">Contacto</a>
+            </nav>
+
+            <div class="navbar__controls">
+                <div class="navbar__language">
+                    <a href="" class="button__language-es font-light">Esp</a>
+                    <a href="" class="button__language-en font-dark">Eng</a>
+                </div>
+
+                <div class="navbar__actions">
+                    <a href="" class="button__primary">Donar</a>
+                    <a href="" class="button__secondary">Voluntariado</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="mobile-navbar">
+            <div class="mobile-navbar__bar bg-light">
+                <button class="mobile-navbar__toggle" id="menu-animacion" onclick="menuDropdown()"></button>
+                <a href="" class="mobile-navbar__action button__primary">Donar</a>
+            </div>
+
+            <nav class="mobile-navbar__menu" id="menu-content">
+                <a href="index.html" class="font-dark">Inicio</a>
+                <a href="nosotros.html" class="font-dark">Nosotros</a>
+                <a href="#" class="font-dark">Blog</a>
+                <a href="#" class="font-dark">¿Cómo ayudar?</a>
+                <a href="#" class="font-dark">Contacto</a>
+
+                <div class="navbar__language">
+                    <a href="" class="button__language-es font-light">Esp</a>
+                    <a href="" class="button__language-en font-dark">Eng</a>
+                </div>
+            </nav>
+
+            <div class="mobile-navbar__overlay"></div>
+        </div>
     </header>
 
-    <!-------- History -------->
+    <!-- History -->
     <section class="history">
         <h1 class="headline-l">Historia</h1>
-        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quas ea eos illum doloremque explicabo cupiditate asperiores ipsum magnam dolorum. Itaque facilis et distinctio. Alias provident sunt, rem consectetur officia voluptatibus!</p>
+        <p>AcciónArte nació en 2007 por iniciativa de un grupo de costarricenses vinculados al arte y la educación, con el propósito de impulsar el desarrollo social y el bienestar a través de la cultura.</p>
         <div class="vertical-line"></div>
-        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sed ipsum voluptas deserunt in. Autem nobis recusandae expedita et, ullam molestiae vitae delectus non sequi cumque ad cupiditate minus voluptatibus illum.</p>
-        <div class="vertical-line"></div>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus hic sed nisi. Nulla error, accusamus sed magnam officiis nobis molestias laudantium hic a maiores quas. Molestias et laudantium itaque error!</p>
+        <p>Desde entonces, hemos ampliado nuestro alcance más allá de las aulas, desarrollando proyectos junto a organizaciones públicas y privadas, nacionales e internacionales, para generar un impacto positivo en centros educativos, empresas y comunidades, además de contribuir a políticas públicas vinculadas al tema.</p>
     </section>
 
-    <!-------- Mision & Vision -------->
+    <!-- Mision & Vision -->
     <section class="mision-vision">
-        <!-------- Mision -------->
+        <!-- Mision -->
         <div class="mision">
-            <h2 class="mision-vision__content bg-dark headline-s font-light">Misión</h2>
-            <p class="mision-vision__content">Promover programas y actividades que desarrollen capacidades cognitivas, el pensamiento crítico, el desarrollo de valores y competencias personales, a partir del análisis, la interpretación y la apreciación de las artes y otras manifestaciones culturales.</p>
+            <h2 class="mision-vision__tittle bg-mid headline-s font-light drop-shadow">Misión</h2>
+            <p class="mision-vision__content">Promover programas y actividades que estimulen el desarrollo de capacidades cognitivas, el pensamiento crítico, los valores y las competencias personales mediante el análisis, la interpretación y la apreciación del arte y otras manifestaciones culturales.</p>
         </div>
-        <!-------- Vision -------->
+        <!-- Vision -->
         <div class="vision">
-            <h2 class="mision-vision__content bg-dark headline-s font-light">Visión</h2>
-            <p class="mision-vision__content">Ser una organización consolidada y reconocida por sus programas y actividades vinculadas al arte, la cultura y la educación.</p>
+            <h2 class="mision-vision__tittle bg-mid headline-s font-light drop-shadow">Visión</h2>
+            <p class="mision-vision__content">Ser una organización consolidada y reconocida por su contribución al desarrollo personal, cultural y educativo de la sociedad, mediante programas y actividades que promuevan el conocimiento y la apreciación del arte y la cultura.</p>
         </div>
     </section>
 
-    <!-------- Team -------->
-    <section class="team bg-dark">
-        <div class="team__content-text">
+    <!-- Team -->
+    <section class="team bg-mid">
+        <div class="team__tittle">
             <h2 class="headline-s font-light">Equipo humano</h2>
-            <p class="font-light">Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere necessitatibus delectus id tempora quae optio illo nobis, iste eum reprehenderit aliquam quas modi fuga, maiores voluptate, aliquid quasi? Qui, sapiente!</p>
         </div>
 
         <!-- Cards -->
-        <div class="team__content-cards">
-            <!-- Card -->
-            <div class="team__card">
-                <div class="team__card-content-top">
-                    <div class="team__card-content-top-picture">
-                        <img src="img/team-picture.png" alt="">
+        <div class="team__cards">
+
+            <!-- Card Arturo -->
+            <div class="team__card drop-shadow">
+                <div class="team__card-top">
+                    <div class="team__card-picture">
+                        <img src="img/team/ArturoPardo.webp" alt="Arturo Pardo">
                     </div>
-                    <div class="team__card-content-top-details">
-                        <a href="#" class="button__linkedin"><img src="svg/Linkedin.svg" alt="LinkedIn"></a>
-                        <h3 class="paragraph-bold">Nombre Apellido</h3>
-                        <p>Rol en fundación</p>
+                    <div class="team__card-top-info">
+                        <a href="https://www.linkedin.com/in/arturopardovargas/" target="_blank" class="button__linkedin"><img src="svg/Linkedin.svg" alt="LinkedIn"></a>
+                        <div class="team__card-top-info-details">
+                            <h3 class="paragraph-bold">Arturo Pardo</h3>
+                            <p>Rol en fundación</p>
+                        </div>
                     </div>
                 </div>
                 <div class="horizontal-line"></div>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.</p>
+                <button commandFor="card-arturo" command="show-modal" class="paragraph">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                </button>
+            </div>
+            <!-- Card Arturo Modal -->
+            <dialog id="card-arturo" class="drop-shadow">
+                <div class="card-modal">
+                    <div class="team__card-top">
+                        <div class="team__card-picture">
+                            <img src="img/team/ArturoPardo.webp" alt="Arturo Pardo">
+                        </div>
+                        <div class="team__card-top-info">
+                            <a href="https://www.linkedin.com/in/arturopardovargas/" target="_blank" class="button__linkedin"><img src="svg/Linkedin.svg" alt="LinkedIn"></a>
+                            <div class="team__card-top-info-details">
+                                <h3 class="paragraph-bold">Arturo Pardo</h3>
+                                <p>Rol en fundación</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="horizontal-line"></div>
+                    <div class="team__card-content-bottom-modal">
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                        </p>
+                    <button commandFor="card-arturo" command="close" class="button__primary">Cerrar</button>
+                    </div>
+                </div>
+            </dialog>
+
+            <!-- Card Eunice -->
+            <div class="team__card drop-shadow">
+                <div class="team__card-top">
+                    <div class="team__card-picture">
+                        <img src="img/team/EuniceBaez.webp" alt="Eunice Baez">
+                    </div>
+                    <div class="team__card-top-info">
+                        <a href="https://www.linkedin.com/in/eunicebaezsanchez/" target="_blank" class="button__linkedin"><img src="svg/Linkedin.svg" alt="LinkedIn"></a>
+                        <div class="team__card-top-info-details">
+                            <h3 class="paragraph-bold">Eunice Baez</h3>
+                            <p>Rol en fundación</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="horizontal-line"></div>
+                <button commandFor="card-eunice" command="show-modal" class="paragraph">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                </button>
+            </div>
+            <!-- Card Eunice Modal -->
+            <dialog id="card-eunice" class="drop-shadow">
+                <div class="card-modal">
+                    <div class="team__card-top">
+                        <div class="team__card-picture">
+                            <img src="img/team/EuniceBaez.webp" alt="Eunice Baez">
+                        </div>
+                        <div class="team__card-top-info">
+                            <a href="https://www.linkedin.com/in/eunicebaezsanchez/" target="_blank" class="button__linkedin"><img src="svg/Linkedin.svg" alt="LinkedIn"></a>
+                            <div class="team__card-top-info-details">
+                                <h3 class="paragraph-bold">Eunice Baez</h3>
+                                <p>Rol en fundación</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="horizontal-line"></div>
+                    <div class="team__card-content-bottom-modal">
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                        </p>
+                    <button commandFor="card-eunice" command="close" class="button__primary">Cerrar</button>
+                    </div>
+                </div>
+            </dialog>
+
+            <!-- Card Jody -->
+            <div class="team__card drop-shadow">
+                <div class="team__card-top">
+                    <div class="team__card-picture">
+                        <img src="img/team/JodySteiger.webp" alt="Jody Steiger">
+                    </div>
+                    <div class="team__card-top-info">
+                        <a href="https://www.linkedin.com/in/jody-steiger-42070631/" target="_blank" class="button__linkedin"><img src="svg/Linkedin.svg" alt="LinkedIn"></a>
+                        <div class="team__card-top-info-details">
+                            <h3 class="paragraph-bold">Jody Steiger</h3>
+                            <p>Rol en fundación</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="horizontal-line"></div>
+                <button commandFor="card-jody" command="show-modal" class="paragraph">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                </button>
+            </div>
+            <!-- Card Jody Modal -->
+            <dialog id="card-jody" class="drop-shadow">
+                <div class="card-modal">
+                    <div class="team__card-top">
+                        <div class="team__card-picture">
+                            <img src="img/team/JodySteiger.webp" alt="Jody Steiger">
+                        </div>
+                        <div class="team__card-top-info">
+                            <a href="https://www.linkedin.com/in/jody-steiger-42070631/" target="_blank" class="button__linkedin"><img src="svg/Linkedin.svg" alt="LinkedIn"></a>
+                            <div class="team__card-top-info-details">
+                                <h3 class="paragraph-bold">Jody Steiger</h3>
+                                <p>Rol en fundación</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="horizontal-line"></div>
+                    <div class="team__card-content-bottom-modal">
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                        </p>
+                    <button commandFor="card-jody" command="close" class="button__primary">Cerrar</button>
+                    </div>
+                </div>
+            </dialog>
+
+            <!-- Card Karina -->
+            <div class="team__card drop-shadow">
+                <div class="team__card-top">
+                    <div class="team__card-picture">
+                        <img src="img/team/KarinaSalguero.webp" alt="Karina Salguero">
+                    </div>
+                    <div class="team__card-top-info">
+                        <a href="#" class="button__linkedin"><img src="svg/Linkedin.svg" alt="LinkedIn"></a>
+                        <div class="team__card-top-info-details">
+                            <h3 class="paragraph-bold">Karina Salguero</h3>
+                            <p>Rol en fundación</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="horizontal-line"></div>
+                <button commandFor="card-karina" command="show-modal" class="paragraph">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                </button>
+            </div>
+            <!-- Card Karina Modal -->
+            <dialog id="card-karina" class="drop-shadow">
+                <div class="card-modal">
+                    <div class="team__card-top">
+                        <div class="team__card-picture">
+                            <img src="img/team/KarinaSalguero.webp" alt="Karina Salguero">
+                        </div>
+                        <div class="team__card-top-info">
+                            <a href="#" class="button__linkedin"><img src="svg/Linkedin.svg" alt="LinkedIn"></a>
+                            <div class="team__card-top-info-details">
+                                <h3 class="paragraph-bold">Karina Salguero</h3>
+                                <p>Rol en fundación</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="horizontal-line"></div>
+                    <div class="team__card-content-bottom-modal">
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                        </p>
+                    <button commandFor="card-karina" command="close" class="button__primary">Cerrar</button>
+                    </div>
+                </div>
+            </dialog>
+
+            <!-- Card Kattia -->
+            <div class="team__card drop-shadow">
+                <div class="team__card-top">
+                    <div class="team__card-picture">
+                        <img src="img/team/KattiaRivera.webp" alt="Kattia Rivera">
+                    </div>
+                    <div class="team__card-top-info">
+                        <a href="#" class="button__linkedin"><img src="svg/Linkedin.svg" alt="LinkedIn"></a>
+                        <div class="team__card-top-info-details">
+                            <h3 class="paragraph-bold">Kattia Rivera</h3>
+                            <p>Rol en fundación</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="horizontal-line"></div>
+                <button commandFor="card-kattia" command="show-modal" class="paragraph">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                </button>
+            </div>
+            <!-- Card Kattia Modal -->
+            <dialog id="card-kattia" class="drop-shadow">
+                <div class="card-modal">
+                    <div class="team__card-top">
+                        <div class="team__card-picture">
+                            <img src="img/team/KattiaRivera.webp" alt="Kattia Rivera">
+                        </div>
+                        <div class="team__card-top-info">
+                            <a href="#" class="button__linkedin"><img src="svg/Linkedin.svg" alt="LinkedIn"></a>
+                            <div class="team__card-top-info-details">
+                                <h3 class="paragraph-bold">Kattia Rivera</h3>
+                                <p>Rol en fundación</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="horizontal-line"></div>
+                    <div class="team__card-content-bottom-modal">
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                        </p>
+                    <button commandFor="card-kattia" command="close" class="button__primary">Cerrar</button>
+                    </div>
+                </div>
+            </dialog>
+
+            <!-- Card Lil -->
+            <div class="team__card drop-shadow">
+                <div class="team__card-top">
+                    <div class="team__card-picture">
+                        <img src="img/team/LilApestegui.webp" alt="Lil Marie Apéstegui">
+                    </div>
+                    <div class="team__card-top-info">
+                        <a href="https://www.linkedin.com/in/lilapestegui/" target="_blank" class="button__linkedin"><img src="svg/Linkedin.svg" alt="LinkedIn"></a>
+                        <div class="team__card-top-info-details">
+                            <h3 class="paragraph-bold">Lil Marie Apéstegui</h3>
+                            <p>Rol en fundación</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="horizontal-line"></div>
+                <button commandFor="card-lil" command="show-modal" class="paragraph">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                </button>
+            </div>
+            <!-- Card Lil Modal -->
+            <dialog id="card-lil" class="drop-shadow">
+                <div class="card-modal">
+                    <div class="team__card-top">
+                        <div class="team__card-picture">
+                            <img src="img/team/LilApestegui.webp" alt="Lil Marie Apéstegui">
+                        </div>
+                        <div class="team__card-top-info">
+                            <a href="https://www.linkedin.com/in/lilapestegui/" target="_blank" class="button__linkedin"><img src="svg/Linkedin.svg" alt="LinkedIn"></a>
+                            <div class="team__card-top-info-details">
+                                <h3 class="paragraph-bold">Lil Marie Apéstegui</h3>
+                                <p>Rol en fundación</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="horizontal-line"></div>
+                    <div class="team__card-content-bottom-modal">
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                        </p>
+                    <button commandFor="card-lil" command="close" class="button__primary">Cerrar</button>
+                    </div>
+                </div>
+            </dialog>
+
+            <!-- Card Lingie -->
+            <div class="team__card drop-shadow">
+                <div class="team__card-top">
+                    <div class="team__card-picture">
+                        <img src="img/team/LingieGranados.webp" alt="Lingie Granados Acon">
+                    </div>
+                    <div class="team__card-top-info">
+                        <a href="https://www.linkedin.com/in/lingie-granados-acon-27682a60/" target="_blank" class="button__linkedin"><img src="svg/Linkedin.svg" alt="LinkedIn"></a>
+                        <div class="team__card-top-info-details">
+                            <h3 class="paragraph-bold">Lingie Granados Acon</h3>
+                            <p>Rol en fundación</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="horizontal-line"></div>
+                <button commandFor="card-lingie" command="show-modal" class="paragraph">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                </button>
+            </div>
+            <!-- Card Lingie Modal -->
+            <dialog id="card-lingie" class="drop-shadow">
+                <div class="card-modal">
+                    <div class="team__card-top">
+                        <div class="team__card-picture">
+                            <img src="img/team/LingieGranados.webp" alt="Lingie Granados Acon">
+                        </div>
+                        <div class="team__card-top-info">
+                            <a href="https://www.linkedin.com/in/lingie-granados-acon-27682a60/" target="_blank" class="button__linkedin"><img src="svg/Linkedin.svg" alt="LinkedIn"></a>
+                            <div class="team__card-top-info-details">
+                                <h3 class="paragraph-bold">Lingie Granados Acon</h3>
+                                <p>Rol en fundación</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="horizontal-line"></div>
+                    <div class="team__card-content-bottom-modal">
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.
+                        </p>
+                    <button commandFor="card-lingie" command="close" class="button__primary">Cerrar</button>
+                    </div>
+                </div>
+            </dialog>
+
+        </div>
+    </section>
+
+    <!-- Metodologies -->
+    <section class="methodology">
+        <div class="methodology__content">
+            <div class="methodology__content-tittle">
+                <h2 class="headline-s">Nuestra metodología</h2>
+            </div>
+            <div class="methodology__content-body">
+                <p>En AccionArte utilizamos el arte como herramienta para estimular el aprendizaje, el pensamiento crítico y el desarrollo de habilidades para la vida. Nuestra metodología parte de la observación y el diálogo sobre obras artísticas, mediante experiencias que invitan a interpretar, cuestionar, escuchar y compartir diferentes puntos de vista.</p>
+                <p>Este enfoque fortalece capacidades como la observación, el análisis, la comunicación y el vocabulario, al tiempo que promueve valores como el respeto, la tolerancia y la escucha activa.</p>
+            </div>
+        </div>
+
+        <div class="methodology__cards">
+
+            <!-- Methodology Card -->
+            <div class="methodology__card">
+                <div class="methodology__card-icon">
+                    <img src="svg/MagGlass.svg" alt="Lupa">
+                </div>
+                <div class="methodology__card-details">
+                    <h3 class="headline-s font-mid">Observación</h3>
+                    <p class="font-mid">Aprender a mirar con atención y descubrir detalles.</p>
+                </div>
             </div>
 
-            <!-- Card -->
-            <div class="team__card">
-                <div class="team__card-content-top">
-                    <div class="team__card-content-top-picture">
-                        <img src="img/team-picture.png" alt="">
-                    </div>
-                    <div class="team__card-content-top-details">
-                        <a href="#" class="button__linkedin"><img src="svg/Linkedin.svg" alt="LinkedIn"></a>
-                        <h3 class="paragraph-bold">Nombre Apellido</h3>
-                        <p>Rol en fundación</p>
-                    </div>
+            <!-- Methodology Card -->
+            <div class="methodology__card">
+                <div class="methodology__card-icon">
+                    <img src="svg/Think.svg" alt="Cerebro">
                 </div>
-                <div class="horizontal-line"></div>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.</p>
+                <div class="methodology__card-details">
+                    <h3 class="headline-s font-mid">Pensamiento crítico</h3>
+                    <p class="font-mid">Analizar, interpretar y construir ideas propias.</p>
+                </div>
             </div>
 
-            <!-- Card -->
-            <div class="team__card">
-                <div class="team__card-content-top">
-                    <div class="team__card-content-top-picture">
-                        <img src="img/team-picture.png" alt="">
-                    </div>
-                    <div class="team__card-content-top-details">
-                        <a href="#" class="button__linkedin"><img src="svg/Linkedin.svg" alt="LinkedIn"></a>
-                        <h3 class="paragraph-bold">Nombre Apellido</h3>
-                        <p>Rol en fundación</p>
-                    </div>
+            <!-- Methodology Card -->
+            <div class="methodology__card">
+                <div class="methodology__card-icon">
+                    <img src="svg/Communicate.svg" alt="Burbuja de dialogo">
                 </div>
-                <div class="horizontal-line"></div>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.</p>
+                <div class="methodology__card-details">
+                    <h3 class="headline-s font-mid">Comunicación</h3>
+                    <p class="font-mid">Ampliar el vocabulario y expresar ideas con claridad.</p>
+                </div>
             </div>
 
-            <!-- Card -->
-            <div class="team__card">
-                <div class="team__card-content-top">
-                    <div class="team__card-content-top-picture">
-                        <img src="img/team-picture.png" alt="">
-                    </div>
-                    <div class="team__card-content-top-details">
-                        <a href="#" class="button__linkedin"><img src="svg/Linkedin.svg" alt="LinkedIn"></a>
-                        <h3 class="paragraph-bold">Nombre Apellido</h3>
-                        <p>Rol en fundación</p>
-                    </div>
+            <!-- Methodology Card -->
+            <div class="methodology__card">
+                <div class="methodology__card-icon">
+                    <img src="svg/Listen.svg" alt="Oreja">
                 </div>
-                <div class="horizontal-line"></div>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.</p>
-            </div>
-
-            <!-- Card -->
-            <div class="team__card">
-                <div class="team__card-content-top">
-                    <div class="team__card-content-top-picture">
-                        <img src="img/team-picture.png" alt="">
-                    </div>
-                    <div class="team__card-content-top-details">
-                        <a href="#" class="button__linkedin"><img src="svg/Linkedin.svg" alt="LinkedIn"></a>
-                        <h3 class="paragraph-bold">Nombre Apellido</h3>
-                        <p>Rol en fundación</p>
-                    </div>
+                <div class="methodology__card-details">
+                    <h3 class="headline-s font-mid">Escucha activa</h3>
+                    <p class="font-mid">Comprender y respetar diferentes perspectivas.</p>
                 </div>
-                <div class="horizontal-line"></div>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.</p>
-            </div>
-
-            <!-- Card -->
-            <div class="team__card">
-                <div class="team__card-content-top">
-                    <div class="team__card-content-top-picture">
-                        <img src="img/team-picture.png" alt="">
-                    </div>
-                    <div class="team__card-content-top-details">
-                        <a href="#" class="button__linkedin"><img src="svg/Linkedin.svg" alt="LinkedIn"></a>
-                        <h3 class="paragraph-bold">Nombre Apellido</h3>
-                        <p>Rol en fundación</p>
-                    </div>
-                </div>
-                <div class="horizontal-line"></div>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.</p>
-            </div>
-
-            <!-- Card -->
-            <div class="team__card">
-                <div class="team__card-content-top">
-                    <div class="team__card-content-top-picture">
-                        <img src="img/team-picture.png" alt="">
-                    </div>
-                    <div class="team__card-content-top-details">
-                        <a href="#" class="button__linkedin"><img src="svg/Linkedin.svg" alt="LinkedIn"></a>
-                        <h3 class="paragraph-bold">Nombre Apellido</h3>
-                        <p>Rol en fundación</p>
-                    </div>
-                </div>
-                <div class="horizontal-line"></div>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.</p>
-            </div>
-
-            <!-- Card -->
-            <div class="team__card">
-                <div class="team__card-content-top">
-                    <div class="team__card-content-top-picture">
-                        <img src="img/team-picture.png" alt="">
-                    </div>
-                    <div class="team__card-content-top-details">
-                        <a href="#" class="button__linkedin"><img src="svg/Linkedin.svg" alt="LinkedIn"></a>
-                        <h3 class="paragraph-bold">Nombre Apellido</h3>
-                        <p>Rol en fundación</p>
-                    </div>
-                </div>
-                <div class="horizontal-line"></div>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, impedit provident est laborum officia tempore.</p>
             </div>
         </div>
     </section>
 
-    <!-------- Metodologies -------->
-    <section class="methodologies">
-        <div class="block-50-50">
-            <h2 class="headline-s">Metodologias</h2>
-        </div>
-        <div class="block-50-50">
-            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ea officiis voluptatem totam, facilis odio amet? Corrupti, perferendis. Provident veritatis incidunt consequatur in, nobis a quos corrupti aliquid quia, illum omnis!</p>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum veniam porro cumque aut quod vero vel aliquam! Earum iusto a eum molestias omnis, similique explicabo reprehenderit repellat asperiores tempora nisi.</p>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores iusto error ducimus veniam in suscipit accusamus culpa dolorum explicabo dignissimos! Doloribus aliquam repellat ex eligendi, quasi quis quia quas nulla.</p>
-        </div>
-    </section>
-
-    <!-------- Partners -------->
+    <!-- Partners -->
     <section class="partners">
-        <div class="block-50-50">
+        <div class="partners__tittle">
             <h2 class="headline-s">Aliados</h2>
-            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Omnis optio ducimus, nesciunt distinctio temporibus vel ipsam quo laudantium magni praesentium. Voluptas ducimus ex similique neque necessitatibus rerum quos tempora dolorem.</p>
         </div>
-        <div class="block-50-50">
-            <ul class="partners-container">
-                <li class="partners__logo"><img src="" alt=""></li>
-                <li class="partners__logo"><img src="" alt=""></li>
-                <li class="partners__logo"><img src="" alt=""></li>
-                <li class="partners__logo"><img src="" alt=""></li>
-                <li class="partners__logo"><img src="" alt=""></li>
-                <li class="partners__logo"><img src="" alt=""></li>
-                <li class="partners__logo"><img src="" alt=""></li>
-                <li class="partners__logo"><img src="" alt=""></li>
-                <li class="partners__logo"><img src="" alt=""></li>
-                <li class="partners__logo"><img src="" alt=""></li>
-                <li class="partners__logo"><img src="" alt=""></li>
-                <li class="partners__logo"><img src="" alt=""></li>
-                <li class="partners__logo"><img src="" alt=""></li>
-                <li class="partners__logo"><img src="" alt=""></li>
-                <li class="partners__logo"><img src="" alt=""></li>
-            </ul>
+        <div class="partners__logos">
+            <div class="partners__logo"><img src="img/partners/MCJ.webp" alt="Ministerio de Cultura y Juventud"></div>
+            <div class="partners__logo"><img src="img/partners/MEP.webp" alt="Ministerio de Educación Pública"></div>
+            <div class="partners__logo"><img src="img/partners/TN.webp" alt="Teatro Nacional"></div>
+            <div class="partners__logo"><img src="img/partners/MADC.webp" alt="Museo de Arte y Diseño Contemporáneo"></div>
+            <div class="partners__logo"><img src="img/partners/MAC.webp" alt="Museo de Arte Costarricense"></div>
+            <div class="partners__logo"><img src="img/partners/MI.webp" alt="Museo Punta Islita"></div>
+            <div class="partners__logo"><img src="img/partners/MBC.webp" alt="Museos del Banco Central"></div>
+            <div class="partners__logo"><img src="img/partners/GN.webp" alt="Galería Nacional"></div>
+            <div class="partners__logo"><img src="img/partners/MN.webp" alt="Museo Nacional"></div>
+            <div class="partners__logo"><img src="img/partners/MHCJS.webp" alt="Museo Histórico Juan Santamaría"></div>
+            <div class="partners__logo"><img src="img/partners/CCHJFF.webp" alt="Centro Histórico Cultural José Figueres Ferrer"></div>
+            <div class="partners__logo"><img src="img/partners/ULCIV.webp" alt="Universidad Veritas"></div>
+            <div class="partners__logo"><img src="img/partners/ACR.webp" alt="Amigos de Costa Rica"></div>
         </div>
     </section>
 
-    <!-------- Footer CTA -------->
+    <!-- Footer CTA -->
     <section class="footer__cta">
         <h2 class="headline-s">¿Quiéres participar?</h2>
         <a href="" class="button__primary">Ver más...</a>
     </section>
 
-    <!-------- Footer -------->
-    <footer>
-        <!-- Reemplazar por el de Mari -->
+    <!-- Footer -->
+    <footer class="footer bg-dark">
+        <div class="footer__content">
+            <div class="footer__social-media">
+                <a class="footer__icon-bg" href="#">
+                    <img class="footer__icon" src="/svg/FacebookLogo.svg" alt="Facebook de AcciónArte">
+                </a>
+
+                <a class="footer__icon-bg" href="https://www.instagram.com/accionartecr/">
+                    <img class="footer__icon" src="/svg/InstagramLogo.svg" alt="Instagram de AcciónArte">
+                </a>
+                
+                <a class="footer__icon-bg" href="#">
+                    <img class="footer__icon" src="/svg/XLogo.svg" alt="X de AcciónArte (antes Twitter)">
+                </a>
+                
+                <a class="footer__icon-bg" href="#">
+                    <img class="footer__icon" src="/svg/LinkedinLogo.svg" alt="Linkedin de AcciónArte">
+                </a>
+            </div>
+
+            <div class="footer__copyright">
+                <p class="font-light">Copyright 2026</p>
+                <p class="font-light">Acción Arte. Todos los derechos reservados.</p>
+            </div>
+        </div>
     </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+    <script src="/js/main.js"></script>
 </body>
-<script src="/js/main.js"></script>
 </html>
