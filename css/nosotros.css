@@ -10,6 +10,24 @@
     text-align: center;
 }
 
+.history__title {
+    display: flex;
+    padding: var(--gap-m) 0;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    align-self: stretch;
+}
+
+.history__content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: var(--gap-s);
+    align-self: stretch;
+}
+
 .vertical-line {
     width: 2px;
     height: 20px;
@@ -21,7 +39,7 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 2rem 25%;
+    padding: 2rem 20%;
 }
 
 .mision {
@@ -46,6 +64,7 @@
     align-items: center;
     width: 50%;
     align-self: stretch;
+    gap: var(--gap-s);
 }
 
 .mision-vision__content{
@@ -54,12 +73,8 @@
     justify-content: center;
     align-items: center;
     width: 50%;
-    padding: var(--gap-m) 0;
+    padding: var(--gap-m);
     text-align: left;
-}
-
-.mision .mision-vision__content {
-    text-align: right;
 }
 
 /* -------- Team -------- */
@@ -180,11 +195,12 @@ dialog::backdrop {
 .methodology {
     display: flex;
     flex-direction: row-reverse;
-    padding: 0 10%;
+    padding: var(--gap-m) 10% var(--gap-l);
     justify-content: center;
     align-items: center;
     gap: var(--gap-l);
     align-self: stretch;
+    border-bottom: solid 2px;
 }
 
 .methodology__cards {
@@ -311,7 +327,6 @@ dialog::backdrop {
     /* -------- Methodologies -------- */
     .methodology {
         flex-direction: column;
-        padding: 0 var(--gap-m);
         gap: var(--gap-m);
     }
 
