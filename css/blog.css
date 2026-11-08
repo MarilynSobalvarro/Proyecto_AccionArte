@@ -1,180 +1,155 @@
-/* Contenedor principal  */
-.main-container {
+.main {
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: var(--gap-l) 10%;
-    gap: var(--gap-l);
-    width: 100%;
-}
-
-/* título principal */
-.section-title {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    gap: var(--gap-s);
-    max-width: 800px;
-}
-
-.section-title h1 {
-    font-family: "PT Sans", sans-serif;
-    font-size: 2.5rem;
-    font-weight: 700;
-}
-
-.section-title .description {
-    font-family: "Roboto", sans-serif;
-    font-size: 1rem;
-    font-weight: 400;
-    line-height: 165%;
-}
-
-/* Contenedor de la barra lateral y las entradas */
-.grid-content {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: flex-start;
-    width: 100%;
-    gap: var(--gap-l);
-}
-
-/* Barra Lateral (Sidebar) */
-.sidebar {
-    display: flex;
-    flex-direction: column;
+    padding: var(--header-height) 25% var(--gap-l) 25%;
+    margin-top: calc(-1.1 * var(--header-height));
     gap: var(--gap-m);
-    background-color: gray; /* tono de gris del diseño */
-    padding: var(--gap-m);
-    width: 280px;
-    min-width: 250px;
+    background: var(--bg-gradient);
+    text-align: center;
 }
 
-.sidebar h3 {
-    font-family: "PT Sans", sans-serif;
-    font-size: 1.25rem;
-    font-weight: 700;
-}
-
-.sidebar input[type="text"] {
-    padding: var(--gap-s);
-    border: 1px solid #ccc;
-    width: 100%;
-    font-family: "Roboto", sans-serif;
-}
-
-.sidebar button {
-    padding: var(--gap-s);
-    background-color: #555;
-    color: white;
-    border: none;
-    cursor: pointer;
-    font-family: "PT Sans", sans-serif;
-}
-
-.sidebar ul {
+.main__title {
     display: flex;
-    flex-direction: column;
-    gap: var(--gap-s);
-    list-style: none;
-    padding: 0;
-    margin: 0;
-}
-
-.sidebar li {
-    font-family: "Roboto", sans-serif;
-    font-size: 0.95rem;
-    cursor: pointer;
-}
-
-/* Entradas */
-.entries-grid {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    gap: var(--gap-l);
-    flex: 1;
-}
-
-/* Tarjeta individual del blog */
-.blog-card {
-    display: flex;
-    flex-direction: column;
-    gap: var(--gap-s);
-    background-color: white;
-    border: 1px solid #ddd;
-    padding: var(--gap-m);
-    width: 48%; 
-    max-width: 400px;
-}
-
-/* Contenedor de la imagen de la tarjeta */
-.card-image {
-    width: 100%;
-    height: 180px;
-    background-color: #e0e0e0; 
-    display: flex;
-    align-items: center;
+    padding: var(--gap-m) 0;
     justify-content: center;
-    overflow: hidden;
+    align-items: center;
+    align-self: stretch;
 }
 
-.card-image img {
+.main__content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-self: stretch;
+}
+
+.blog {
+    display: flex;
+    padding: var(--gap-l) 10%;
+    align-items: flex-start;
+    gap: var(--gap-l);
+    align-self: stretch;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.50);
+}
+
+.blog__search {
+    display: flex;
+    min-width: 25%;
+    flex-direction: column;
+    align-items: flex-start;
+    align-self: stretch;
+}
+
+.blog__search img {
+    width: 100%;
+}
+
+.blog__search-container {
+    display: flex;
+    padding: var(--gap-xl) var(--gap-l);
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--gap-l);
+    flex: 1 1 0;
+    align-self: stretch;
+    background: var(--azul-azul-30-v-2, #003099);
+}
+
+.search__form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--gap-l);
+    align-self: stretch;
+}
+
+.search__form input {
+    display: flex;
+    padding: var(--gap-m);
+    align-items: center;
+    align-self: stretch;
+    border-radius: var(--rad-s);
+    background: white;
+}
+
+.horizontal-line {
+    height: 2px;
+    width: 100%;
+    background-color: var(--line-color);
+}
+
+.category-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--gap-m);
+}
+
+.blog__card-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    align-content: flex-start;
+    gap: var(--gap-l);
+    flex: 2 0 0;
+    flex-wrap: wrap;
+}
+
+.blog__card {
+    display: flex;
+    max-width: 48%;
+    min-width: 300px;
+    padding: var(--gap-m);
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--gap-s);
+    border-radius: var(--rad-s);
+    border: 1px solid black;
+    background: #DAEEFF;
+}
+
+.blog__card-container img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    align-self: stretch;
+    aspect-ratio: 16/9;
 }
 
-.blog-card small {
-    font-family: "Roboto", sans-serif;
-    font-size: 0.85rem;
-    color: #666;
+.date-author {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--gap-s);
 }
 
-.blog-card h3 {
-    font-family: "PT Sans", sans-serif;
-    font-size: 1.2rem;
-    font-weight: 700;
+
+
+/* -------- Responsive Nav -------- */
+@media only screen and (max-width: 1200px){
+    .history {
+        margin-top: calc(-1 * var(--header-height));
+    }
 }
 
-.blog-card p {
-    font-family: "Roboto", sans-serif;
-    font-size: 0.95rem;
-    line-height: 150%;
-}
+/* -------- Mobile -------- */
+@media only screen and (max-width: 767px){
 
-.card-meta {
-    font-family: "Roboto", sans-serif;
-    font-size: 0.8rem;
-    color: #888;
-    border-top: 1px solid #eee;
-    padding-top: var(--gap-s);
-    margin-top: auto;
-}
-
-/* Diseño Responsivo  */
-@media only screen and (max-width: 768px) {
-    .main-container {
+    /* -------- History -------- */
+    .main {
         padding: var(--gap-m);
+        padding-top: var(--gap-l);
+        margin-top: calc(-0.1 * var(--header-height));
     }
 
-    .grid-content {
+    .blog {
+        padding: var(--gap-l) var(--gap-m);
+        align-self: stretch;
         flex-direction: column;
+        border-bottom: 2px solid rgba(0, 0, 0, 0.50);
     }
 
-    .sidebar {
-        width: 100%;
-    }
-
-    .entries-grid {
-        justify-content: center;
-    }
-
-    .blog-card {
-        width: 100%;
+    .blog__card {
         max-width: 100%;
     }
 }
+
