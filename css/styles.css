@@ -187,6 +187,7 @@ body {
     justify-content: center;
     gap: var(--gap-m);
     width: 100%;
+    margin: 0 auto;
     max-width: 500px;
 }
 
