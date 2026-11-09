@@ -75,13 +75,12 @@
         </div>
     </header>
 
-    <!-- History -->
+    <!-- Cover -->
     <main class="cover">
         <div class="cover-content">
             <h1 class="headline-l">Lorem ipsum dolor sit amet</h1>
             <p>Categoría</p>
         </div>
-        
     </main>
 
     <!-- Blog -->
@@ -101,27 +100,21 @@
         </div>
         <!-- Carrousel -->
         <div class="blog__carousel">
-            <div class="contenedor">
+            <div class="carousel-container">
                 <div class="slideshow">
                     <div class="slideshow__slides">
                         <img src="/img/hero-picture.png" alt="" class="slide activa">
                         <img src="/img/hero-picture.png" alt="" class="slide">
                         <img src="/img/hero-picture.png" alt="" class="slide">
                     </div>
-                    <button class="slideshow__boton slideshow__boton--anterior" id="btnAnterior" aria-label="Anterior">&#10094</button>
-                    <button class="slideshow__boton slideshow__boton--siguiente" id="btnSiguiente" aria-label="Siguiente">&#10095</button>
-                    <div class="slideshow__indicadores" id="indicadores"></div>
+                    <button class="slideshow-button slideshow-button--prev" id="btnPrev" aria-label="Anterior"><img src="svg/ArrowLeft.svg" alt="Flecha Izquierda"></button>
+                    <button class="slideshow-button slideshow-button--next" id="btnNext" aria-label="Siguiente"><img src="svg/ArrowRight.svg" alt="Flecha Derecha"></button>
+                    <div class="slideshow__indicator" id="indicator"></div>
                 </div>
-                <p class="contador" id="contador">Imagen 1 de 3</p>
+                <p class="count" id="counter">Imagen 1 de 3</p>
             </div>
         </div>
     </section>
-
-
-
-
-
-
 
     <!-- Footer -->
     <footer class="footer bg-dark">

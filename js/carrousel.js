@@ -1,29 +1,29 @@
 document.addEventListener('DOMContentLoaded', function(){
     const slides = document.querySelectorAll('.slide');
-    const btnAnterior = document.getElementById('btnAnterior');
-    const btnSiguiente = document.getElementById('btnSiguiente');
-    const indicadores = document.getElementById('indicadores');
-    const contador = document.getElementById('contador');
+    const btnPrev = document.getElementById('btnPrev');
+    const btnNext = document.getElementById('btnNext');
+    const indicator = document.getElementById('indicator');
+    const counter = document.getElementById('counter');
 
     let indiceActual = 0;
 
     slides.forEach(function(slide, indice){
-        const punto = document.createElement('button');
-        punto.classList.add('punto');
-        punto.setAttribute('arial-label', 'Ir a la imagen' + (indice + 1));
+        const dot = document.createElement('button');
+        dot.classList.add('dot');
+        dot.setAttribute('arial-label', 'Ir a la imagen' + (indice + 1));
 
         if (indice === 0) {
-            punto.classList.add('activo');
+            dot.classList.add('active');
         }
 
-        punto.addEventListener('click', function(){
+        dot.addEventListener('click', function(){
             irAlSlide(indice);
         });
 
-        indicadores.appendChild(punto);
+        indicator.appendChild(dot);
     });
 
-    const puntos = document.querySelectorAll('.punto');
+    const dots = document.querySelectorAll('.dot');
 
     function irAlSlide(nuevoIndice){
         if (nuevoIndice >= slides.length) {
@@ -35,25 +35,25 @@ document.addEventListener('DOMContentLoaded', function(){
         }
 
         slides.forEach(function(slide){
-            slide.classList.remove('activa');
+            slide.classList.remove('active');
         });
 
-        slides[indiceActual].classList.add('activa');
+        slides[indiceActual].classList.add('active');
 
-        puntos.forEach(function(punto){
-            punto.classList.remove('activo');
+        dots.forEach(function(dot){
+            dot.classList.remove('active');
         });
 
-        puntos[indiceActual].classList.add('activo')
+        dots[indiceActual].classList.add('active')
 
-        contador.textContent = 'Imagen ' + (indiceActual + 1) + ' de ' + slides.length;
+        counter.textContent = 'Imagen ' + (indiceActual + 1) + ' de ' + slides.length;
     }
 
-    btnSiguiente.addEventListener('click', function(){
+    btnNext.addEventListener('click', function(){
         irAlSlide(indiceActual + 1);
     });
 
-    btnAnterior.addEventListener('click', function(){
+    btnPrev.addEventListener('click', function(){
         irAlSlide(indiceActual - 1);
     });
 

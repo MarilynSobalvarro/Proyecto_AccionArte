@@ -9,6 +9,8 @@
     height: 430px;
     justify-content: space-between;
     align-self: stretch;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.00) 70%, white 100%), url("/img/hero-picture.png") 50% / cover no-repeat;
+
 }
 
 .cover-content {
@@ -52,22 +54,17 @@
 .blog__carousel {
     display: flex;
     height: 405px;
-    padding: 10px;
+    padding: var(--gap-m);
     justify-content: space-between;
     align-items: center;
     align-self: stretch;
     aspect-ratio: 16/9;
 }
 
-.contenedor {
+.carousel-container {
     width: 100%;
-    max-width: 850px;
+    max-width: 720px;
     text-align: center;
-}
-
-.contenedor h1 {
-    margin-bottom: 20px;
-    color: #333;
 }
 
 .slideshow {
@@ -75,8 +72,8 @@
     width: 100%;
     height: 400px;            
     overflow: hidden;         
-    background-color: #ccc;
-    border-radius: 8px;
+    background-color: transparent;
+    border-radius: var(--rad-m);
 }
 
 .slideshow__slides {
@@ -96,68 +93,67 @@
     transition: opacity 0.5s ease;  
 }
 
-.slide.activa {
+.slide.active {
     opacity: 1;
 }
 
-.slideshow__boton {
-    position: absolute;       
-    top: 50%;                 
+.slideshow-button {
+    position: absolute;
+    top: 50%;
     transform: translateY(-50%);
-    background-color: rgba(0, 0, 0, 0.5);  
-    color: white;
-    border: none;
-    font-size: 24px;
-    padding: 12px 18px;
     cursor: pointer;
-    border-radius: 4px;
-    z-index: 10;             
+    z-index: 1;
     transition: background-color 0.3s;
+    opacity: 50%;
+    display: flex;
+    justify-content: center;
+    border-radius: 50%;
+    aspect-ratio: 1/1;
+    background-color: black;
 }
 
-.slideshow__boton:hover {
-    background-color: rgba(0, 0, 0, 0.8);
+.slideshow-button:hover {
+    opacity: 100%;
 }
 
-.slideshow__boton--anterior {
+.slideshow-button--prev {
     left: 10px;
 }
 
-.slideshow__boton--siguiente {
+.slideshow-button--next {
     right: 10px;
 }
 
-.slideshow__indicadores {
+.slideshow__indicator {
     position: absolute;
-    bottom: 15px;             
+    bottom: 1rem;
     left: 50%;
-    transform: translateX(-50%);  
+    transform: translateX(-50%);
     display: flex;
-    gap: 8px;                 
-    z-index: 10;
+    gap: var(--gap-s);
+    z-index: 1;
 }
 
-.punto {
+.dot {
     width: 12px;
     height: 12px;
     border-radius: 50%;
-    background-color: rgba(255, 255, 255, 0.5);
+    background-color: var(--line-color);
+    opacity: 50%;
     border: none;
     cursor: pointer;
     transition: background-color 0.3s;
 }
 
-.punto.activo {
-    background-color: #ffffff;
+.dot.active {
+    opacity: 100%;
     transform: scale(1.2);
 }
 
-.punto:hover {
-    background-color: rgba(255, 255, 255, 0.8);
+.dot:hover {
+    transform: scale(1.2);
 }
 
-.contador {
-    margin-top: 15px;
-    font-size: 14px;
-    color: #666;
+.count {
+    margin-top: 1rem;
 }
