@@ -149,7 +149,7 @@ body {
     align-items: center;
     gap: var(--gap-l);
     align-self: stretch;
-    border-bottom: solid 2px;
+    border-bottom: solid 2px rgba(0, 0, 0, 0.50);
 }
 
 .partners__tittle {
