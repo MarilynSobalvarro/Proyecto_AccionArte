@@ -106,7 +106,12 @@
     gap: var(--gap-s);
     border-radius: var(--rad-s);
     border: 1px solid black;
-    background: #DAEEFF;
+    background: linear-gradient(180deg, #DAEEFF 0%, white 100%);
+    color: black;
+}
+
+.blog__card:hover {
+    transform: scale(102%);
 }
 
 .blog__card-container img {
@@ -122,12 +127,10 @@
     gap: var(--gap-s);
 }
 
-
-
 /* -------- Responsive Nav -------- */
 @media only screen and (max-width: 1200px){
-    .history {
-        margin-top: calc(-1 * var(--header-height));
+    .main {
+        margin-top: calc(-0.9 * var(--header-height));
     }
 }
 
@@ -152,4 +155,3 @@
         max-width: 100%;
     }
 }
-
