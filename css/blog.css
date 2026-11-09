@@ -86,6 +86,14 @@
     gap: var(--gap-m);
 }
 
+.category-container a {
+    border-radius: var(--gap-s);
+}
+
+.category-container a:hover {
+    text-decoration: underline;
+}
+
 .blog__card-container {
     display: flex;
     justify-content: center;
