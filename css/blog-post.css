@@ -29,7 +29,7 @@
     padding: var(--gap-m) 25%;
     flex-direction: column;
     align-items: center;
-    gap: var(--gap-m);
+    gap: var(--gap-l);
     align-self: stretch;
 }
 
@@ -156,4 +156,25 @@
 
 .count {
     margin-top: 1rem;
+}
+
+/* -------- Responsive Nav -------- */
+@media only screen and (max-width: 1200px){
+    .cover {
+        margin-top: calc(-0.1 * var(--header-height));
+    }
+}
+
+/* -------- Mobile -------- */
+@media only screen and (max-width: 767px){
+
+    /* -------- History -------- */
+    .main {
+        padding: var(--gap-m);
+        padding-top: var(--gap-l);
+    }
+
+    .blog {
+        padding: var(--gap-l) var(--gap-m);
+    }
 }
