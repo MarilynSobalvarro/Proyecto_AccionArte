@@ -6,17 +6,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AcciónArte - Contacto</title>
 
-    <!-------- PT Sans y Roboto -------->
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/svg/AcionArteIcon.svg">
+
+    <!-- PT Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
 
-    <!-------- Style -------->
+    <!-- Roboto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+    <!-- Style -->
     <link rel="stylesheet" href="/css/modern-normalize.css">
     <link rel="stylesheet" href="/css/styles.css">
-    <link rel="stylesheet" href="/css/contacto.css"> 
+    <link rel="stylesheet" href="/css/contacto.css">
 </head>
 
 <body>
@@ -33,7 +39,7 @@
                 <a href="nosotros.html" class="font-dark">Nosotros</a>
                 <a href="blog.html" class="font-dark">Blog</a>
                 <a href="como-ayudar.html" class="font-dark">¿Cómo ayudar?</a>
-                <a href="contacto.html" class="font-dark">Contacto</a>
+                <a href="#" class="font-dark">Contacto</a>
             </nav>
 
             <div class="navbar__controls">
@@ -60,7 +66,7 @@
                 <a href="nosotros.html" class="font-dark">Nosotros</a>
                 <a href="blog.html" class="font-dark">Blog</a>
                 <a href="como-ayudar.html" class="font-dark">¿Cómo ayudar?</a>
-                <a href="contacto.html" class="font-dark">Contacto</a>
+                <a href="#" class="font-dark">Contacto</a>
 
                 <div class="navbar__language">
                     <a href="" class="button__language-es font-light">Esp</a>
@@ -73,55 +79,52 @@
     </header>
 
     <main>
-
-        <!-------- Intro -------->
-        <section class="contact-intro">
-            <h1 class="headline-l">Conversemos</h1>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+        <!-- Intro -->
+        <section class="contact__intro">
+            <div class="contact__intro-container">
+                <h1 class="headline-l contact__tittle">Conversemos</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
                 dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
                 ex ea commodo consequat.</p>
-            <a href="#" class="button__primary">WhatsApp</a>
-        </section>
-
-        <!-------- Mapa y form -------->
-        <section class="contact">
-
-            <!-------- Mapa -------->
-            <div class="block-50-50">
-                <div class="contact__map bg-dark">
-                    <iframe src="https://www.google.com/maps?q=Costa+Rica&output=embed" </iframe><!-------- reemplazar con la ubi que corresponde -------->
-                        title="Mapa de ubicación de AcciónArte en Costa Rica" loading="lazy"
-                        referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                <div class="contact__cta">
+                    <a href="#" class="button__secondary"><img src="/svg/WhatsAppLogo.svg" alt="">WhatsApp</a>
                 </div>
             </div>
-
-            <!-------- Formulario -------->
-            <div class="block-50-50">
-                <form class="contact__form" action="#" method="post">
-                    <h2 class="contact__form-title paragraph-bold">Conversemos</h2>
-
-                    <div class="contact__row">
-                        <label class="sr-only" for="nombre">Nombre</label>
-                        <input type="text" id="nombre" name="nombre" placeholder="Nombre" autocomplete="given-name"
-                            required>
-
-                        <label class="sr-only" for="apellidos">Apellidos</label>
-                        <input type="text" id="apellidos" name="apellidos" placeholder="Apellidos"
-                            autocomplete="family-name" required>
-                    </div>
-
-                    <label class="sr-only" for="email">e-mail</label>
-                    <input type="email" id="email" name="email" placeholder="e-mail" autocomplete="email" required>
-
-                    <label class="sr-only" for="comentario">Comentario</label>
-                    <textarea id="comentario" name="comentario" rows="4" placeholder="Comentario" required></textarea>
-
-                    <button type="submit" class="button__primary contact__submit">Enviar</button>
-                </form>
-            </div>
-
         </section>
 
+        <!-- Mapa y form -->
+        <section class="map-form">
+
+            <!-- Mapa -->
+            <div class="map__container">
+                <!-- reemplazar con la ubi que corresponde -->
+                <iframe class="map" src="https://www.google.com/maps?q=Costa+Rica&output=embed" title="Mapa de ubicación de AcciónArte en Costa Rica" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            </div>
+
+            <!-- Formulario -->
+            <form action="#" method="post">
+                <h2 class="form__title headline-s">Conversemos</h2>
+
+                <div class="form__sender">
+                    <label class="sr-only" for="nombre">Nombre</label>
+                    <input class="form__text" type="text" id="nombre" name="nombre" placeholder="Nombre" autocomplete="given-name" required>
+                    <label class="sr-only" for="apellidos">Apellidos</label>
+                    <input class="form__text" type="text" id="apellidos" name="apellidos" placeholder="Apellidos" autocomplete="family-name" required>
+                </div>
+
+                <div class="form__email">
+                    <label class="sr-only" for="email">e-mail</label>
+                    <input class="form__text" type="email" id="email" name="email" placeholder="e-mail" autocomplete="email" required>
+                </div>
+
+                <div class="form__comment">
+                    <label class="sr-only" for="comentario">Comentario</label>
+                    <textarea class="form__text" id="comentario" name="comentario" rows="4" placeholder="Comentario" required></textarea>
+                </div>
+                
+                <button type="submit" class="button__primary contact__submit">Enviar</button>
+            </form>
+        </section>
     </main>
 
     <!-- Footer -->
@@ -135,11 +138,11 @@
                 <a class="footer__icon-bg" href="https://www.instagram.com/accionartecr/">
                     <img class="footer__icon" src="/svg/InstagramLogo.svg" alt="Instagram de AcciónArte">
                 </a>
-
+                
                 <a class="footer__icon-bg" href="#">
                     <img class="footer__icon" src="/svg/XLogo.svg" alt="X de AcciónArte (antes Twitter)">
                 </a>
-
+                
                 <a class="footer__icon-bg" href="#">
                     <img class="footer__icon" src="/svg/LinkedinLogo.svg" alt="Linkedin de AcciónArte">
                 </a>
