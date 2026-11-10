@@ -1,0 +1,219 @@
+body {
+    gap: 0;
+}
+
+:root {
+    --faq-border: black;
+    --section-space: var(--gap-l);
+}
+
+/* ---------- Layout general ---------- */
+main {
+    display: flex;
+    flex-direction: column;
+    align-self: stretch;
+    gap: var(--gap-m);
+    padding-bottom: var(--gap-m) ;
+}
+
+/* ---------- Intro ---------- */
+.participate-intro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--gap-m);
+    padding: var(--header-height) 28% var(--section-space);
+    margin-top: calc(-1 * var(--header-height));
+    background: var(--bg-gradient);
+    text-align: center;
+}
+
+.participate-intro h1 {
+    padding: var(--gap-m) 0;
+}
+
+/* ---------- Bloques Donar / Voluntariar ---------- */
+.participate-options {
+    display: flex;
+    flex-direction: column;
+    gap: var(--section-space);
+    padding: var(--section-space) 10%;
+}
+
+.participate-option {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: var(--section-space);
+}
+
+.participate-option__media {
+    position: relative;
+    min-height: 15rem;
+    overflow: hidden;
+}
+
+.participate-option__media img {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Oculta el ícono de imagen rota mientras el src está vacío */
+.participate-option__media img[src=""] {
+    visibility: hidden;
+}
+
+.participate-option__content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-s);
+    padding-bottom: var(--gap-m);
+}
+
+/* El color de fondo y texto vienen de bg-dark y font-light */
+.participate-option__title {
+    margin: 0;
+    padding: var(--gap-m);
+    box-shadow: 4px 4px 4px 0 rgba(0, 0, 0, 0.40);
+}
+
+.participate-option__content>p,
+.participate-option__content>h3 {
+    padding: 0 var(--gap-m);
+}
+
+.participate-option__title+p {
+    padding-top: var(--gap-m);
+}
+
+.participate-option__list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-l);
+    margin: 0;
+    padding: var(--gap-l) var(--gap-m);
+    list-style: none;
+    font-family: "Roboto";
+    line-height: 1.25;
+}
+
+.participate-option__buttons {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+    gap: var(--gap-m);
+    padding: 0 var(--gap-m);
+}
+
+/* button__primary ya trae fondo, color y padding; aquí solo el ancho */
+.participate-option__buttons .button__primary,
+.participate-option__buttons .button__secondary  {
+    flex: 0 1 16rem;
+    width: 16rem;
+    max-width: 100%;
+}
+
+/* ---------- Preguntas frecuentes ---------- */
+.faq {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-m);
+    padding: 0 10% var(--section-space);
+}
+
+.faq__title {
+    text-align: center;
+}
+
+/* .faq__list {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+} */
+
+.faq__item {
+    border: 1px solid var(--faq-border);
+}
+
+/* El color vienen de bg-dark y font-light */
+.faq__question {
+    display: block;
+    padding: var(--gap-s) var(--gap-m);
+    background: linear-gradient(90deg, #003099 0%, #00184D 100%);
+    color: var(--bg-light);
+    font-family: "Roboto";
+    cursor: pointer;
+    list-style: none;
+}
+
+.faq__question::-webkit-details-marker {
+    display: none;
+}
+
+/* Signo +/- antes de la pregunta */
+.faq__question::before {
+    content: "+ ";
+}
+
+.faq__item[open] .faq__question::before {
+    content: "- ";
+}
+
+.faq__answer {
+    padding: var(--gap-l) 20% var(--gap-m);
+    background-color: var(--bg-light);
+}
+
+/* ---------- Mobile ---------- */
+@media only screen and (max-width: 1200px) {
+    .participate-intro {
+        margin-top: 0;
+        padding-top: var(--gap-l);
+    }
+
+    .participate-option {
+        grid-template-columns: 1fr;
+        max-width: 40rem;
+        margin-inline: auto;
+    }
+
+    /* El texto siempre va primero y la imagen después */
+    .participate-option__media {
+        aspect-ratio: 4 / 3;
+        min-height: 0;
+        order: -1;
+    }
+}
+
+@media only screen and (max-width: 767px) {
+    .participate-intro {
+        padding-inline: var(--gap-m);
+    }
+
+    .participate-options,
+    .faq {
+        padding-inline: var(--gap-m);
+    }
+
+    .participate-option__buttons .button__primary,
+    .participate-option__buttons .button__secondary {
+        width: 100%;
+        padding-inline: var(--gap-s);
+    }
+
+    .participate-option {
+        gap: var(--gap-m);
+    }
+
+    .participate-option__list {
+        gap: var(--gap-s);
+    }
+
+    .faq__answer {
+        padding-inline: var(--gap-m);
+    }
+}

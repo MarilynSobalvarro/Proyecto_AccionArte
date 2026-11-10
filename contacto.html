@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AcciónArte - Contacto</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/svg/AcionArteIcon.svg">
+
+    <!-- PT Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+    <!-- Roboto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+    <!-- Style -->
+    <link rel="stylesheet" href="/css/modern-normalize.css">
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/contacto.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="navbar">
+            <a class="navbar__logo" href="index.html">
+                <img src="/svg/AccionArteLogo.svg" alt="Logo AcciónArte, ir al inicio">
+            </a>
+
+            <nav class="navbar__menu">
+                <a href="index.html" class="font-dark">Inicio</a>
+                <a href="nosotros.html" class="font-dark">Nosotros</a>
+                <a href="blog.html" class="font-dark">Blog</a>
+                <a href="como-ayudar.html" class="font-dark">¿Cómo ayudar?</a>
+                <a href="#" class="font-dark">Contacto</a>
+            </nav>
+
+            <div class="navbar__controls">
+                <div class="navbar__language">
+                    <a href="" class="button__language-es font-light">Esp</a>
+                    <a href="" class="button__language-en font-dark">Eng</a>
+                </div>
+
+                <div class="navbar__actions">
+                    <a href="" class="button__primary">Donar</a>
+                    <a href="" class="button__secondary">Voluntariado</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="mobile-navbar">
+            <div class="mobile-navbar__bar bg-light">
+                <button class="mobile-navbar__toggle" id="menu-animacion" onclick="menuDropdown()"></button>
+                <a href="" class="mobile-navbar__action button__primary">Donar</a>
+            </div>
+
+            <nav class="mobile-navbar__menu" id="menu-content">
+                <a href="index.html" class="font-dark">Inicio</a>
+                <a href="nosotros.html" class="font-dark">Nosotros</a>
+                <a href="blog.html" class="font-dark">Blog</a>
+                <a href="como-ayudar.html" class="font-dark">¿Cómo ayudar?</a>
+                <a href="#" class="font-dark">Contacto</a>
+
+                <div class="navbar__language">
+                    <a href="" class="button__language-es font-light">Esp</a>
+                    <a href="" class="button__language-en font-dark">Eng</a>
+                </div>
+            </nav>
+
+            <div class="mobile-navbar__overlay"></div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Intro -->
+        <section class="contact__intro">
+            <div class="contact__intro-container">
+                <h1 class="headline-l contact__tittle">Conversemos</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+                ex ea commodo consequat.</p>
+                <div class="contact__cta">
+                    <a href="#" class="button__secondary"><img src="/svg/WhatsAppLogo.svg" alt="">WhatsApp</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mapa y form -->
+        <section class="map-form">
+
+            <!-- Mapa -->
+            <div class="map__container">
+                <!-- reemplazar con la ubi que corresponde -->
+                <iframe class="map" src="https://www.google.com/maps?q=Costa+Rica&output=embed" title="Mapa de ubicación de AcciónArte en Costa Rica" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            </div>
+
+            <!-- Formulario -->
+            <form action="#" method="post">
+                <h2 class="form__title headline-s">Conversemos</h2>
+
+                <div class="form__sender">
+                    <label class="sr-only" for="nombre">Nombre</label>
+                    <input class="form__text" type="text" id="nombre" name="nombre" placeholder="Nombre" autocomplete="given-name" required>
+                    <label class="sr-only" for="apellidos">Apellidos</label>
+                    <input class="form__text" type="text" id="apellidos" name="apellidos" placeholder="Apellidos" autocomplete="family-name" required>
+                </div>
+
+                <div class="form__email">
+                    <label class="sr-only" for="email">e-mail</label>
+                    <input class="form__text" type="email" id="email" name="email" placeholder="e-mail" autocomplete="email" required>
+                </div>
+
+                <div class="form__comment">
+                    <label class="sr-only" for="comentario">Comentario</label>
+                    <textarea class="form__text" id="comentario" name="comentario" rows="4" placeholder="Comentario" required></textarea>
+                </div>
+                
+                <button type="submit" class="button__primary contact__submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark">
+        <div class="footer__content">
+            <div class="footer__social-media">
+                <a class="footer__icon-bg" href="#">
+                    <img class="footer__icon" src="/svg/FacebookLogo.svg" alt="Facebook de AcciónArte">
+                </a>
+
+                <a class="footer__icon-bg" href="https://www.instagram.com/accionartecr/">
+                    <img class="footer__icon" src="/svg/InstagramLogo.svg" alt="Instagram de AcciónArte">
+                </a>
+                
+                <a class="footer__icon-bg" href="#">
+                    <img class="footer__icon" src="/svg/XLogo.svg" alt="X de AcciónArte (antes Twitter)">
+                </a>
+                
+                <a class="footer__icon-bg" href="#">
+                    <img class="footer__icon" src="/svg/LinkedinLogo.svg" alt="Linkedin de AcciónArte">
+                </a>
+            </div>
+
+            <div class="footer__copyright">
+                <p class="font-light">Copyright 2026</p>
+                <p class="font-light">Acción Arte. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+    <script src="/js/main.js"></script>
+</body>
+
+</html>
+
