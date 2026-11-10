@@ -1,55 +1,61 @@
-/* ==========================================================
-   AcciónArte - Participa
-   Solo estilos NO universales de la página.Lo general en 
-   ========================================================== */
+body {
+    gap: 0;
+}
 
 :root {
-    --participa-border: #3b3b3b;
-    --participa-placeholder: #efefef;
-    --participa-max-width: 1100px;
+    --faq-border: black;
+    --section-space: var(--gap-l);
 }
 
 /* ---------- Layout general ---------- */
 main {
     display: flex;
     flex-direction: column;
-    gap: var(--gap-xl);
-    width: 100%;
-    padding: var(--gap-l) var(--gap-m) 0;
+    align-self: stretch;
+    gap: var(--gap-m);
+    padding-bottom: var(--gap-m) ;
 }
 
 /* ---------- Intro ---------- */
 .participate-intro {
-    max-width: 640px;
-    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--gap-m);
+    padding: var(--header-height) 28% var(--section-space);
+    margin-top: calc(-1 * var(--header-height));
+    background: var(--bg-gradient);
     text-align: center;
 }
 
 .participate-intro h1 {
-    margin-bottom: var(--gap-m);
+    padding: var(--gap-m) 0;
 }
 
 /* ---------- Bloques Donar / Voluntariar ---------- */
+.participate-options {
+    display: flex;
+    flex-direction: column;
+    gap: var(--section-space);
+    padding: var(--section-space) 10%;
+}
+
 .participate-option {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: var(--gap-l);
-    align-items: start;
-    width: 100%;
-    max-width: var(--participa-max-width);
-    margin: 0 auto;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: var(--section-space);
 }
 
 .participate-option__media {
-    aspect-ratio: 1 / 0.82;
-    background-color: var(--participa-placeholder);
-    /* Cuadriculado tipo "imagen pendiente" */
-    background-image: repeating-conic-gradient(#e2e2e2 0% 25%, transparent 0% 50%);
-    background-size: 28px 28px;
+    position: relative;
+    min-height: 15rem;
     overflow: hidden;
 }
 
 .participate-option__media img {
+    position: absolute;
+    inset: 0;
     display: block;
     width: 100%;
     height: 100%;
@@ -64,69 +70,81 @@ main {
 .participate-option__content {
     display: flex;
     flex-direction: column;
-    gap: var(--gap-m);
+    gap: var(--gap-s);
+    padding-bottom: var(--gap-m);
 }
 
 /* El color de fondo y texto vienen de bg-dark y font-light */
 .participate-option__title {
     margin: 0;
-    padding: var(--gap-s) var(--gap-m);
+    padding: var(--gap-m);
+    box-shadow: 4px 4px 4px 0 rgba(0, 0, 0, 0.40);
 }
 
 .participate-option__content>p,
 .participate-option__content>h3 {
-    margin: 0;
     padding: 0 var(--gap-m);
+}
+
+.participate-option__title+p {
+    padding-top: var(--gap-m);
 }
 
 .participate-option__list {
     display: flex;
     flex-direction: column;
-    gap: var(--gap-m);
+    gap: var(--gap-l);
     margin: 0;
-    padding: 0 var(--gap-m);
+    padding: var(--gap-l) var(--gap-m);
     list-style: none;
     font-family: "Roboto";
+    line-height: 1.25;
 }
 
 .participate-option__buttons {
-    display: flex;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
     gap: var(--gap-m);
-    padding: var(--gap-s) var(--gap-m) 0;
+    padding: 0 var(--gap-m);
 }
 
 /* button__primary ya trae fondo, color y padding; aquí solo el ancho */
-.participate-option__buttons .button__primary {
-    flex: 1;
-    width: auto;
+.participate-option__buttons .button__primary,
+.participate-option__buttons .button__secondary  {
+    flex: 0 1 16rem;
+    width: 16rem;
+    max-width: 100%;
 }
 
 /* ---------- Preguntas frecuentes ---------- */
 .faq {
-    width: 100%;
-    max-width: 980px;
-    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-m);
+    padding: 0 10% var(--section-space);
 }
 
 .faq__title {
-    margin-bottom: var(--gap-m);
     text-align: center;
 }
 
-.faq__list {
+/* .faq__list {
     display: flex;
     flex-direction: column;
     gap: 2px;
-}
+} */
 
 .faq__item {
-    border: 1px solid var(--participa-border);
+    border: 1px solid var(--faq-border);
 }
 
 /* El color vienen de bg-dark y font-light */
 .faq__question {
     display: block;
     padding: var(--gap-s) var(--gap-m);
+    background: linear-gradient(90deg, #003099 0%, #00184D 100%);
+    color: var(--bg-light);
     font-family: "Roboto";
     cursor: pointer;
     list-style: none;
@@ -146,27 +164,56 @@ main {
 }
 
 .faq__answer {
-    margin: 0;
-    padding: var(--gap-m);
-    background-color: white;
+    padding: var(--gap-l) 20% var(--gap-m);
+    background-color: var(--bg-light);
 }
 
-/* ---------- Mobile (mismo breakpoint que styles.css) ---------- */
-@media only screen and (max-width: 767px) {
-    main {
-        gap: var(--gap-l);
+/* ---------- Mobile ---------- */
+@media only screen and (max-width: 1200px) {
+    .participate-intro {
+        margin-top: 0;
+        padding-top: var(--gap-l);
     }
 
     .participate-option {
         grid-template-columns: 1fr;
+        max-width: 40rem;
+        margin-inline: auto;
     }
 
-    /* En móvil el texto siempre va primero y la imagen después */
-    .participate-option--donate .participate-option__media {
-        order: 2;
+    /* El texto siempre va primero y la imagen después */
+    .participate-option__media {
+        aspect-ratio: 4 / 3;
+        min-height: 0;
+        order: -1;
+    }
+}
+
+@media only screen and (max-width: 767px) {
+    .participate-intro {
+        padding-inline: var(--gap-m);
     }
 
-    .participate-option__buttons {
-        flex-direction: column;
+    .participate-options,
+    .faq {
+        padding-inline: var(--gap-m);
+    }
+
+    .participate-option__buttons .button__primary,
+    .participate-option__buttons .button__secondary {
+        width: 100%;
+        padding-inline: var(--gap-s);
+    }
+
+    .participate-option {
+        gap: var(--gap-m);
+    }
+
+    .participate-option__list {
+        gap: var(--gap-s);
+    }
+
+    .faq__answer {
+        padding-inline: var(--gap-m);
     }
 }
