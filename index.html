@@ -29,7 +29,7 @@
     <!-- Header -->
     <header class="header">
         <div class="navbar">
-            <a href="index.html">
+            <a class="navbar__logo" href="index.html">
                 <img src="/svg/AccionArteLogo.svg" alt="Logo AcciónArte, ir al inicio">
             </a>
 
@@ -37,39 +37,39 @@
                 <a href="index.html" class="font-dark">Inicio</a>
                 <a href="nosotros.html" class="font-dark">Nosotros</a>
                 <a href="blog.html" class="font-dark">Blog</a>
-                <a href="como-ayudar" class="font-dark">¿Cómo ayudar?</a>
+                <a href="como-ayudar.html" class="font-dark">¿Cómo ayudar?</a>
                 <a href="contacto.html" class="font-dark">Contacto</a>
             </nav>
 
             <div class="navbar__controls">
                 <div class="navbar__language">
-                    <a href="#" class="button__language-es font-light">Esp</a>
-                    <a href="#" class="button__language-en font-dark">Eng</a>
+                    <a href="" class="button__language-es font-light">Esp</a>
+                    <a href="" class="button__language-en font-dark">Eng</a>
                 </div>
 
                 <div class="navbar__actions">
-                    <a href="#" class="button__primary">Donar</a>
-                    <a href="#" class="button__secondary">Voluntariado</a>
+                    <a href="" class="button__primary">Donar</a>
+                    <a href="" class="button__secondary">Voluntariado</a>
                 </div>
             </div>
         </div>
 
         <div class="mobile-navbar">
-            <div class="mobile-navbar__bar">
-                <button class="mobile-navbar__toggle" id="menu-animacion" onclick="menuDropdown()" type="button" aria-label="Abrir menú" aria-controls="menu-content"></button>
-                <a href="#" class="mobile-navbar__action button__primary">Donar</a>
+            <div class="mobile-navbar__bar bg-light">
+                <button class="mobile-navbar__toggle" id="menu-animacion" onclick="menuDropdown()"></button>
+                <a href="" class="mobile-navbar__action button__primary">Donar</a>
             </div>
 
             <nav class="mobile-navbar__menu" id="menu-content">
                 <a href="index.html" class="font-dark">Inicio</a>
                 <a href="nosotros.html" class="font-dark">Nosotros</a>
                 <a href="blog.html" class="font-dark">Blog</a>
-                <a href="como-ayudar" class="font-dark">¿Cómo ayudar?</a>
+                <a href="como-ayudar.html" class="font-dark">¿Cómo ayudar?</a>
                 <a href="contacto.html" class="font-dark">Contacto</a>
 
                 <div class="navbar__language">
-                    <a href="#" class="button__language-es font-light">Esp</a>
-                    <a href="#" class="button__language-en font-dark">Eng</a>
+                    <a href="" class="button__language-es font-light">Esp</a>
+                    <a href="" class="button__language-en font-dark">Eng</a>
                 </div>
             </nav>
 
@@ -78,10 +78,12 @@
     </header>
 
     <!-- About -->
-    <section class="about block-50-50">
+    <section class="about">
         <h1 class="headline-l">¿Qué es AcciónArte?</h1>
-        <p>Somos una organización costarricense que promueve el desarrollo humano y la educación a través del arte y la cultura. Desde 2007, impulsamos programas y experiencias que utilizan el arte como herramienta para estimular el pensamiento crítico, la creatividad, la comunicación y los valores que favorecen la convivencia.</p>
-        <p>Trabajamos con instituciones educativas, empresas y comunidades, convencidos de que el arte tiene el poder de transformar la manera en que aprendemos, nos relacionamos y comprendemos el mundo.</p>
+        <div class="about__content">
+            <p>Somos una organización costarricense que promueve el desarrollo humano y la educación a través del arte y la cultura. Desde 2007, impulsamos programas y experiencias que utilizan el arte como herramienta para estimular el pensamiento crítico, la creatividad, la comunicación y los valores que favorecen la convivencia.</p>
+            <p>Trabajamos con instituciones educativas, empresas y comunidades, convencidos de que el arte tiene el poder de transformar la manera en que aprendemos, nos relacionamos y comprendemos el mundo.</p>
+        </div>
     </section>
 
     <!-- Hero Banner -->
@@ -142,25 +144,23 @@
 
     <!-- Partners -->
     <section class="partners">
-        <div class="block-50-50">
+        <div class="partners__tittle">
             <h2 class="headline-s">Aliados</h2>
         </div>
-        <div class="block-50-50">
-            <div class="partners-container">
-                <div class="partners__logo"><img src="img/partners/MCJ.webp" alt="Ministerio de Cultura y Juventud"></div>
-                <div class="partners__logo"><img src="img/partners/MEP.webp" alt="Ministerio de Educación Pública"></div>
-                <div class="partners__logo"><img src="img/partners/TN.webp" alt="Teatro Nacional"></div>
-                <div class="partners__logo"><img src="img/partners/MADC.webp" alt="Museo de Arte y Diseño Contemporáneo"></div>
-                <div class="partners__logo"><img src="img/partners/MAC.webp" alt="Museo de Arte Costarricense"></div>
-                <div class="partners__logo"><img src="img/partners/MI.webp" alt="Museo Punta Islita"></div>
-                <div class="partners__logo"><img src="img/partners/MBC.webp" alt="Museos del Banco Central"></div>
-                <div class="partners__logo"><img src="img/partners/GN.webp" alt="Galería Nacional"></div>
-                <div class="partners__logo"><img src="img/partners/MN.webp" alt="Museo Nacional"></div>
-                <div class="partners__logo"><img src="img/partners/MHCJS.webp" alt="Museo Histórico Juan Santamaría"></div>
-                <div class="partners__logo"><img src="img/partners/CCHJFF.webp" alt="Centro Histórico Cultural José Figueres Ferrer"></div>
-                <div class="partners__logo"><img src="img/partners/ULCIV.webp" alt="Universidad Veritas"></div>
-                <div class="partners__logo"><img src="img/partners/ACR.webp" alt="Amigos de Costa Rica"></div>
-            </div>
+        <div class="partners__logos">
+            <div class="partners__logo"><img src="img/partners/MCJ.webp" alt="Ministerio de Cultura y Juventud" title="Ministerio de Cultura y Juventud"></div>
+            <div class="partners__logo"><img src="img/partners/MEP.webp" alt="Ministerio de Educación Pública" title="Ministerio de Educación Pública"></div>
+            <div class="partners__logo"><img src="img/partners/TN.webp" alt="Teatro Nacional" title="Teatro Nacional"></div>
+            <div class="partners__logo"><img src="img/partners/MADC.webp" alt="Museo de Arte y Diseño Contemporáneo" title="Museo de Arte y Diseño Contemporáneo"></div>
+            <div class="partners__logo"><img src="img/partners/MAC.webp" alt="Museo de Arte Costarricense" title="Museo de Arte Costarricense"></div>
+            <div class="partners__logo"><img src="img/partners/MI.webp" alt="Museo Punta Islita" title="Museo Punta Islita"></div>
+            <div class="partners__logo"><img src="img/partners/MBC.webp" alt="Museos del Banco Central" title="Museos del Banco Central"></div>
+            <div class="partners__logo"><img src="img/partners/GN.webp" alt="Galería Nacional" title="Galería Nacional"></div>
+            <div class="partners__logo"><img src="img/partners/MN.webp" alt="Museo Nacional" title="Museo Nacional"></div>
+            <div class="partners__logo"><img src="img/partners/MHCJS.webp" alt="Museo Histórico Juan Santamaría" title="Museo Histórico Juan Santamaría"></div>
+            <div class="partners__logo"><img src="img/partners/CCHJFF.webp" alt="Centro Histórico Cultural José Figueres Ferrer" title="Centro Histórico Cultural José Figueres Ferrer"></div>
+            <div class="partners__logo"><img src="img/partners/ULCIV.webp" alt="Universidad Veritas" title="Universidad Veritas"></div>
+            <div class="partners__logo"><img src="img/partners/ACR.webp" alt="Amigos de Costa Rica" title="Amigos de Costa Rica"></div>
         </div>
     </section>
 
@@ -174,30 +174,30 @@
     <footer class="footer bg-dark">
         <div class="footer__content">
             <div class="footer__social-media">
-                <a class="footer__icon-bg" href="https://www.facebook.com/AsociacionAccionArte/" target="_blank">
+                <a class="footer__icon-bg" href="#">
                     <img class="footer__icon" src="/svg/FacebookLogo.svg" alt="Facebook de AcciónArte">
                 </a>
 
-                <a class="footer__icon-bg" href="https://www.instagram.com/accionartecr/" target="_blank">
+                <a class="footer__icon-bg" href="https://www.instagram.com/accionartecr/">
                     <img class="footer__icon" src="/svg/InstagramLogo.svg" alt="Instagram de AcciónArte">
                 </a>
                 
-                <a class="footer__icon-bg" href="#" target="_blank">
+                <a class="footer__icon-bg" href="#">
                     <img class="footer__icon" src="/svg/XLogo.svg" alt="X de AcciónArte (antes Twitter)">
                 </a>
                 
-                <a class="footer__icon-bg" href="https://www.linkedin.com/company/asociacion-accionarte/" target="_blank">
+                <a class="footer__icon-bg" href="#">
                     <img class="footer__icon" src="/svg/LinkedinLogo.svg" alt="Linkedin de AcciónArte">
                 </a>
             </div>
 
-            <div class="font-light">
-                <p>Copyright 2026</p>
-                <p>Acción Arte. Todos los derechos reservados.</p>
+            <div class="footer__copyright">
+                <p class="font-light">Copyright 2026</p>
+                <p class="font-light">Acción Arte. Todos los derechos reservados.</p>
             </div>
         </div>
     </footer>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
-    <script src="js/main.js"></script>
+    <script src="/js/main.js"></script>
 </body>
 </html>

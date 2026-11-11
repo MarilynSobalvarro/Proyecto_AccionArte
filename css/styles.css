@@ -131,19 +131,6 @@ body {
     gap: var(--gap-m);
 }
 
-.block-50-50 {
-    display: flex;
-    flex-direction: column;
-    flex: 1 0 0;
-    justify-content: center;
-    align-items: center;
-    align-self: stretch;
-    padding: var(--gap-m) 0;
-    gap: var(--gap-m);
-    margin: 0px;
-    text-align: center;
-}
-
 /* -------- Partners -------- */
 .partners {
     display: flex;
@@ -201,7 +188,7 @@ body {
 /* -------- Footer -------- */
 .footer {
     align-self: stretch;
-    padding: var(--inicio-section-space) 0;
+    padding: var(--gap-l) 10%;
     text-align: center;
 }
 
@@ -428,40 +415,6 @@ a:focus-visible, button:focus-visible {
     display: none;
 }
 
-/* -------- Footer -------- */
-.footer {
-    align-self: stretch;
-    padding: var(--inicio-section-space) 0;
-    text-align: center;
-}
-
-.footer__content {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: var(--gap-l);
-}
-
-.footer__social-media {
-    display: flex;
-    align-items: center;
-    gap: var(--gap-m);
-}
-
-.footer__icon-bg {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 3rem;
-    aspect-ratio: 1;
-    border-radius: 50%;
-    background: var(--bg-light);
-}
-
-.footer__icon {
-    width: 1.75rem;
-}
-
 /* -------- Responsive Nav -------- */
 @media only screen and (max-width: 1200px){
     .navbar {
@@ -545,7 +498,6 @@ a:focus-visible, button:focus-visible {
         visibility: visible;
     }
 }
-
 
 /* -------- Mobile -------- */
 @media only screen and (max-width: 767px){
