@@ -24,7 +24,7 @@
     <!-- Header -->
     <header class="header">
         <div class="navbar">
-            <a href="index.html">
+            <a class="navbar__logo" href="index.html">
                 <img src="/svg/AccionArteLogo.svg" alt="Logo AcciónArte, ir al inicio">
             </a>
 
@@ -38,21 +38,21 @@
 
             <div class="navbar__controls">
                 <div class="navbar__language">
-                    <a href="#" class="button__language-es font-light">Esp</a>
-                    <a href="#" class="button__language-en font-dark">Eng</a>
+                    <a href="" class="button__language-es font-light">Esp</a>
+                    <a href="" class="button__language-en font-dark">Eng</a>
                 </div>
 
                 <div class="navbar__actions">
-                    <a href="#" class="button__primary">Donar</a>
-                    <a href="#" class="button__secondary">Voluntariado</a>
+                    <a href="#donar" class="button__primary">Donar</a>
+                    <a href="#voluntariar" class="button__secondary">Voluntariado</a>
                 </div>
             </div>
         </div>
 
         <div class="mobile-navbar">
-            <div class="mobile-navbar__bar">
-                <button class="mobile-navbar__toggle" id="menu-animacion" onclick="menuDropdown()" type="button" aria-label="Abrir menú" aria-controls="menu-content"></button>
-                <a href="#" class="mobile-navbar__action button__primary">Donar</a>
+            <div class="mobile-navbar__bar bg-light">
+                <button class="mobile-navbar__toggle" id="menu-animacion" onclick="menuDropdown()"></button>
+                <a href="#donar" class="mobile-navbar__action button__primary">Donar</a>
             </div>
 
             <nav class="mobile-navbar__menu" id="menu-content">
@@ -63,8 +63,8 @@
                 <a href="contacto.html" class="font-dark">Contacto</a>
 
                 <div class="navbar__language">
-                    <a href="#" class="button__language-es font-light">Esp</a>
-                    <a href="#" class="button__language-en font-dark">Eng</a>
+                    <a href="" class="button__language-es font-light">Esp</a>
+                    <a href="" class="button__language-en font-dark">Eng</a>
                 </div>
             </nav>
 
@@ -91,7 +91,7 @@
                 <div class="participate-option__media">
                     <img src="/img/como-ayudar__test01.png" alt="">
                 </div>
-                <div class="participate-option__content">
+                <div class="participate-option__content" id="donar">
                     <h2 class="participate-option__title bg-mid headline-s font-light">Donar</h2>
                     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
                         et dolore magna aliqua.</p>
@@ -102,7 +102,7 @@
                         <li>Métodos de donación TBD</li>
                     </ul>
                     <div class="participate-option__buttons">
-                        <a href="#" class="button__primary">Contáctanos</a>
+                        <a href="contacto.html" class="button__primary">Contáctanos</a>
                         <a href="#" class="button__secondary">
                             <img class="button__icon" src="/svg/WhatsAppLogo.svg" alt="">
                             WhatsApp
@@ -113,7 +113,7 @@
     
             <!-------- Voluntariar -------->
             <section class="participate-option participate-option--volunteer">
-                <div class="participate-option__content">
+                <div class="participate-option__content" id="voluntariar">
                     <h2 class="participate-option__title bg-mid headline-s font-light">Voluntariar</h2>
                     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
                         et dolore magna aliqua.</p>
@@ -124,7 +124,7 @@
                         <li>Métodos de Voluntariado TBD</li>
                     </ul>
                     <div class="participate-option__buttons">
-                        <a href="#" class="button__primary">Contáctanos</a>
+                        <a href="contacto.html" class="button__primary">Contáctanos</a>
                         <a href="#" class="button__secondary">
                             <img class="button__icon" src="/svg/WhatsAppLogo.svg" alt="">
                             WhatsApp
@@ -142,7 +142,7 @@
         <section class="faq">
             <h2 class="faq__title headline-s">Preguntas frecuentes</h2>
             <div class="faq__list">
-                <details class="faq__item" open>
+                <details class="faq__item">
                     <summary class="faq__question">¿Pregunta?</summary>
                     <p class="faq__answer">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
                         tempor incididunt ut labore et dolore</p>
@@ -168,7 +168,7 @@
         <!-------- Footer CTA -------->
         <section class="footer__cta">
             <h2 class="headline-s">¿Tienes otra idea?</h2>
-            <a href="#" class="button__primary">Contáctanos</a>
+            <a href="contacto.html" class="button__primary">Contáctanos</a>
         </section>
 
     </main>
@@ -202,5 +202,6 @@
     </footer>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
     <script src="/js/main.js"></script>
+    <script src="/js/como-ayudar.js"></script>
 </body>
 </html>

@@ -30,6 +30,11 @@ main {
 
 .participate-intro h1 {
     padding: var(--gap-m) 0;
+    max-width: 720px;
+}
+
+.participate-intro p {
+    max-width: 720px;
 }
 
 /* ---------- Bloques Donar / Voluntariar ---------- */
