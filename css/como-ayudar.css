@@ -43,7 +43,6 @@ main {
 .participate-option {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    align-items: stretch;
     gap: var(--section-space);
 }
 
@@ -56,16 +55,15 @@ main {
 .participate-option__media img {
     position: absolute;
     inset: 0;
-    display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
 }
 
 /* Oculta el ícono de imagen rota mientras el src está vacío */
-.participate-option__media img[src=""] {
+/* .participate-option__media img[src=""] {
     visibility: hidden;
-}
+} */
 
 .participate-option__content {
     display: flex;
@@ -74,9 +72,7 @@ main {
     padding-bottom: var(--gap-m);
 }
 
-/* El color de fondo y texto vienen de bg-dark y font-light */
 .participate-option__title {
-    margin: 0;
     padding: var(--gap-m);
     box-shadow: 4px 4px 4px 0 rgba(0, 0, 0, 0.40);
 }
@@ -98,7 +94,6 @@ main {
     padding: var(--gap-l) var(--gap-m);
     list-style: none;
     font-family: "Roboto";
-    line-height: 1.25;
 }
 
 .participate-option__buttons {
@@ -109,12 +104,9 @@ main {
     padding: 0 var(--gap-m);
 }
 
-/* button__primary ya trae fondo, color y padding; aquí solo el ancho */
 .participate-option__buttons .button__primary,
 .participate-option__buttons .button__secondary  {
-    flex: 0 1 16rem;
-    width: 16rem;
-    max-width: 100%;
+    width: 100%;
 }
 
 /* ---------- Preguntas frecuentes ---------- */
@@ -129,19 +121,12 @@ main {
     text-align: center;
 }
 
-/* .faq__list {
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
-} */
-
 .faq__item {
     border: 1px solid var(--faq-border);
 }
 
 /* El color vienen de bg-dark y font-light */
 .faq__question {
-    display: block;
     padding: var(--gap-s) var(--gap-m);
     background: linear-gradient(90deg, #003099 0%, #00184D 100%);
     color: var(--bg-light);
