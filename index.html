@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AcciónArte - Inicio</title>
 
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/svg/AcionArteIcon.svg">
+
     <!-------- PT Sans -------->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,7 +22,6 @@
     <link rel="stylesheet" href="/css/modern-normalize.css">
     <link rel="stylesheet" href="/css/styles.css">
     <link rel="stylesheet" href="/css/inicio.css">
-    <link rel="stylesheet" href="/css/nosotros.css">
 </head>
 
 <body>
@@ -27,47 +29,47 @@
     <!-- Header -->
     <header class="header">
         <div class="navbar">
-            <a class="navbar__logo" href="index.html">
+            <a href="index.html">
                 <img src="/svg/AccionArteLogo.svg" alt="Logo AcciónArte, ir al inicio">
             </a>
 
             <nav class="navbar__menu">
                 <a href="index.html" class="font-dark">Inicio</a>
                 <a href="nosotros.html" class="font-dark">Nosotros</a>
-                <a href="#" class="font-dark">Blog</a>
-                <a href="#" class="font-dark">¿Cómo ayudar?</a>
-                <a href="#" class="font-dark">Contacto</a>
+                <a href="blog.html" class="font-dark">Blog</a>
+                <a href="como-ayudar" class="font-dark">¿Cómo ayudar?</a>
+                <a href="contacto.html" class="font-dark">Contacto</a>
             </nav>
 
             <div class="navbar__controls">
                 <div class="navbar__language">
-                    <a href="" class="button__language-es font-light">Esp</a>
-                    <a href="" class="button__language-en font-dark">Eng</a>
+                    <a href="#" class="button__language-es font-light">Esp</a>
+                    <a href="#" class="button__language-en font-dark">Eng</a>
                 </div>
 
                 <div class="navbar__actions">
-                    <a href="" class="button__primary">Donar</a>
-                    <a href="" class="button__secondary">Voluntariado</a>
+                    <a href="#" class="button__primary">Donar</a>
+                    <a href="#" class="button__secondary">Voluntariado</a>
                 </div>
             </div>
         </div>
 
         <div class="mobile-navbar">
             <div class="mobile-navbar__bar">
-                <button class="mobile-navbar__toggle" id="menu-animacion" onclick="menuDropdown()"></button>
-                <a href="" class="mobile-navbar__action button__primary">Donar</a>
+                <button class="mobile-navbar__toggle" id="menu-animacion" onclick="menuDropdown()" type="button" aria-label="Abrir menú" aria-controls="menu-content"></button>
+                <a href="#" class="mobile-navbar__action button__primary">Donar</a>
             </div>
 
             <nav class="mobile-navbar__menu" id="menu-content">
                 <a href="index.html" class="font-dark">Inicio</a>
                 <a href="nosotros.html" class="font-dark">Nosotros</a>
-                <a href="#" class="font-dark">Blog</a>
-                <a href="#" class="font-dark">¿Cómo ayudar?</a>
-                <a href="#" class="font-dark">Contacto</a>
+                <a href="blog.html" class="font-dark">Blog</a>
+                <a href="como-ayudar" class="font-dark">¿Cómo ayudar?</a>
+                <a href="contacto.html" class="font-dark">Contacto</a>
 
                 <div class="navbar__language">
-                    <a href="" class="button__language-es font-light">Esp</a>
-                    <a href="" class="button__language-en font-dark">Eng</a>
+                    <a href="#" class="button__language-es font-light">Esp</a>
+                    <a href="#" class="button__language-en font-dark">Eng</a>
                 </div>
             </nav>
 
@@ -79,7 +81,6 @@
     <section class="about block-50-50">
         <h1 class="headline-l">¿Qué es AcciónArte?</h1>
         <p>Somos una organización costarricense que promueve el desarrollo humano y la educación a través del arte y la cultura. Desde 2007, impulsamos programas y experiencias que utilizan el arte como herramienta para estimular el pensamiento crítico, la creatividad, la comunicación y los valores que favorecen la convivencia.</p>
-        <br>
         <p>Trabajamos con instituciones educativas, empresas y comunidades, convencidos de que el arte tiene el poder de transformar la manera en que aprendemos, nos relacionamos y comprendemos el mundo.</p>
     </section>
 
@@ -91,8 +92,8 @@
             <p class="subheadline">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. </p>
     
             <div class="hero-banner__actions">
-                <a href="" class="button__primary">Donar</a>
-                <a href="" class="button__secondary">Voluntariado</a>
+                <a href="#" class="button__primary">Donar</a>
+                <a href="#" class="button__secondary">Voluntariado</a>
             </div>
         </div>
     </section>
@@ -108,7 +109,7 @@
             <div class="impact-stats__card">
                 <img class="impact-stats__icon" src="/svg/StatsIcon.svg" alt="">
                 <div class="impact-stats__details">
-                    <p class="impact-stats__number subheadline">2,245,341</p>
+                    <p class="subheadline">2,245,341</p>
                     <p class="impact-stats__label">Lorem ipsum dolor sit</p>
                 </div>
             </div>
@@ -116,7 +117,7 @@
             <div class="impact-stats__card">
                 <img class="impact-stats__icon" src="/svg/StatsIcon.svg" alt="">
                 <div class="impact-stats__details">
-                    <p class="impact-stats__number subheadline">46,328</p>
+                    <p class="subheadline">46,328</p>
                     <p class="impact-stats__label">Lorem ipsum dolor sit</p>
                 </div>
             </div>
@@ -124,7 +125,7 @@
             <div class="impact-stats__card">
                 <img class="impact-stats__icon" src="/svg/StatsIcon.svg" alt="">
                 <div class="impact-stats__details">
-                    <p class="impact-stats__number subheadline">828,867</p>
+                    <p class="subheadline">828,867</p>
                     <p class="impact-stats__label">Lorem ipsum dolor sit</p>
                 </div>
             </div>
@@ -132,7 +133,7 @@
             <div class="impact-stats__card">
                 <img class="impact-stats__icon" src="/svg/StatsIcon.svg" alt="">
                 <div class="impact-stats__details">
-                    <p class="impact-stats__number subheadline">1,926,436</p>
+                    <p class="subheadline">1,926,436</p>
                     <p class="impact-stats__label">Lorem ipsum dolor sit</p>
                 </div>
             </div>
@@ -143,26 +144,23 @@
     <section class="partners">
         <div class="block-50-50">
             <h2 class="headline-s">Aliados</h2>
-            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Omnis optio ducimus, nesciunt distinctio temporibus vel ipsam quo laudantium magni praesentium. Voluptas ducimus ex similique neque necessitatibus rerum quos tempora dolorem.</p>
         </div>
         <div class="block-50-50">
-            <ul class="partners-container">
-                <li class="partners__logo"><img src="" alt=""></li>
-                <li class="partners__logo"><img src="" alt=""></li>
-                <li class="partners__logo"><img src="" alt=""></li>
-                <li class="partners__logo"><img src="" alt=""></li>
-                <li class="partners__logo"><img src="" alt=""></li>
-                <li class="partners__logo"><img src="" alt=""></li>
-                <li class="partners__logo"><img src="" alt=""></li>
-                <li class="partners__logo"><img src="" alt=""></li>
-                <li class="partners__logo"><img src="" alt=""></li>
-                <li class="partners__logo"><img src="" alt=""></li>
-                <li class="partners__logo"><img src="" alt=""></li>
-                <li class="partners__logo"><img src="" alt=""></li>
-                <li class="partners__logo"><img src="" alt=""></li>
-                <li class="partners__logo"><img src="" alt=""></li>
-                <li class="partners__logo"><img src="" alt=""></li>
-            </ul>
+            <div class="partners-container">
+                <div class="partners__logo"><img src="img/partners/MCJ.webp" alt="Ministerio de Cultura y Juventud"></div>
+                <div class="partners__logo"><img src="img/partners/MEP.webp" alt="Ministerio de Educación Pública"></div>
+                <div class="partners__logo"><img src="img/partners/TN.webp" alt="Teatro Nacional"></div>
+                <div class="partners__logo"><img src="img/partners/MADC.webp" alt="Museo de Arte y Diseño Contemporáneo"></div>
+                <div class="partners__logo"><img src="img/partners/MAC.webp" alt="Museo de Arte Costarricense"></div>
+                <div class="partners__logo"><img src="img/partners/MI.webp" alt="Museo Punta Islita"></div>
+                <div class="partners__logo"><img src="img/partners/MBC.webp" alt="Museos del Banco Central"></div>
+                <div class="partners__logo"><img src="img/partners/GN.webp" alt="Galería Nacional"></div>
+                <div class="partners__logo"><img src="img/partners/MN.webp" alt="Museo Nacional"></div>
+                <div class="partners__logo"><img src="img/partners/MHCJS.webp" alt="Museo Histórico Juan Santamaría"></div>
+                <div class="partners__logo"><img src="img/partners/CCHJFF.webp" alt="Centro Histórico Cultural José Figueres Ferrer"></div>
+                <div class="partners__logo"><img src="img/partners/ULCIV.webp" alt="Universidad Veritas"></div>
+                <div class="partners__logo"><img src="img/partners/ACR.webp" alt="Amigos de Costa Rica"></div>
+            </div>
         </div>
     </section>
 
