@@ -7,15 +7,22 @@ const animation = lottie.loadAnimation({
     path: './animations/menu-animation_ES.json'
 });
 
+const logoMobile = document.getElementById('logo-mobile');
+const btnDonar = document.getElementById('btn-donar');
+
 document.getElementById('menu-animacion').addEventListener('click', function() {
     let currentFrame = animation.currentFrame;
     if (currentFrame <= 0) {
         animation.setDirection(1);
         animation.play();
+        logoMobile.classList.add('hidden');
+        btnDonar.classList.remove('hidden');
     } 
     else {
         animation.setDirection(-1);
         animation.play();
+        logoMobile.classList.remove('hidden');
+        btnDonar.classList.add('hidden');
     }
 });
 

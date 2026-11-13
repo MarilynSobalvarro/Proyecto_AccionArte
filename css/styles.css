@@ -438,14 +438,28 @@ a:focus-visible, button:focus-visible {
         align-items: center;
         padding: var(--gap-m);
         background-color: var(--bg-light);
+        position: relative;
     }
 
     .mobile-navbar__toggle {
-        width: 7rem;
+        width: 8.5rem;
         padding: 0;
         background: none;
         cursor: pointer;
         border-radius: var(--rad-s);
+    }
+
+    .fade-element {
+        position: absolute;
+        right: 2rem;
+        opacity: 1;
+        visibility: visible;
+        transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+
+    .fade-element.hidden {
+        opacity: 0;
+        visibility: hidden;
     }
 
     .mobile-navbar__action {
