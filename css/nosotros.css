@@ -191,85 +191,7 @@ dialog::backdrop {
     backdrop-filter: blur(2px);
 }
 
-/* -------- Methodologies -------- */
-.methodology {
-    display: flex;
-    flex-direction: row-reverse;
-    padding: var(--gap-m) 10% var(--gap-l);
-    justify-content: center;
-    align-items: center;
-    gap: var(--gap-l);
-    align-self: stretch;
-    border-bottom: solid 2px rgba(0, 0, 0, 0.50);
-}
 
-.methodology__cards {
-    display: flex;
-    padding: var(--gap-m) 0;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: var(--gap-m);
-    flex: 1 0 0;
-}
-
-.methodology__content {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: var(--gap-m);
-    flex: 1 0 0;
-}
-
-.methodology__card {
-    display: flex;
-    padding: var(--gap-m);
-    justify-content: center;
-    align-items: center;
-    gap: var(--gap-m);
-    align-self: stretch;
-    border-radius: var(--rad-l);
-    border: solid #002066;
-}
-
-.methodology__card-icon {
-    display: flex;
-    width: 10%;
-    justify-content: center;
-    aspect-ratio: 1/1;
-}
-
-.methodology__card-details {
-    display: flex;
-    padding: 0 var(--gap-m);
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: var(--gap-s);
-    flex: 1 0 0;
-    border-left: 0.125rem solid var(--line-color);
-    width: 90%;
-    text-align: center;
-}
-
-.methodology__content-tittle {
-    display: flex;
-    padding: var(--gap-m) 0;
-    justify-content: center;
-    align-items: center;
-    align-self: stretch;
-}
-
-.methodology__content-body {
-    display: flex;
-    padding: 16px 0;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 32px;
-    align-self: stretch;
-    text-align: center;
-}
 
 /* -------- Responsive Nav -------- */
 @media only screen and (max-width: 1200px){
@@ -324,13 +246,5 @@ dialog::backdrop {
         gap: var(--gap-m);
     }
 
-    /* -------- Methodologies -------- */
-    .methodology {
-        flex-direction: column;
-        gap: var(--gap-m);
-    }
-
-    .methodology__content {
-        gap: var(--gap-s);
-    }
+    
 }
