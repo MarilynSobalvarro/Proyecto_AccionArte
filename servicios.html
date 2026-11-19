@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AcciónArte - Servicios</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/svg/AcionArteIcon.svg">
+
+    <!-------- Fonts -------->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <!-------- Style -------->
+    <link rel="stylesheet" href="/css/modern-normalize.css">
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/servicios.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="navbar">
+            <a class="navbar__logo" href="index.html">
+                <img src="/svg/AccionArteLogo.svg" alt="Logo AcciónArte, ir al inicio">
+            </a>
+
+            <nav class="navbar__menu">
+                <a href="index.html" class="font-dark">Inicio</a>
+                <a href="nosotros.html" class="font-dark">Nosotros</a>
+                <a href="blog.html" class="font-dark">Blog</a>
+                <a href="como-ayudar.html" class="font-dark">¿Cómo ayudar?</a>
+                <a href="servicios.html" class="font-dark">Servicios</a>
+                <a href="contacto.html" class="font-dark">Contacto</a>
+            </nav>
+
+            <div class="navbar__controls">
+                <div class="navbar__language">
+                    <a href="" class="button__language-es font-light">Esp</a>
+                    <a href="" class="button__language-en font-dark">Eng</a>
+                </div>
+
+                <div class="navbar__actions">
+                    <a href="#donar" class="button__primary">Donar</a>
+                    <a href="#voluntariar" class="button__secondary">Voluntariado</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="mobile-navbar">
+            <div class="mobile-navbar__bar bg-light">
+                <button class="mobile-navbar__toggle" id="menu-animacion" onclick="menuDropdown()"></button>
+                <a href="#donar" class="mobile-navbar__action button__primary">Donar</a>
+            </div>
+
+            <nav class="mobile-navbar__menu" id="menu-content">
+                <a href="index.html" class="font-dark">Inicio</a>
+                <a href="nosotros.html" class="font-dark">Nosotros</a>
+                <a href="blog.html" class="font-dark">Blog</a>
+                <a href="como-ayudar.html" class="font-dark">¿Cómo ayudar?</a>
+                <a href="contacto.html" class="font-dark">Contacto</a>
+
+                <div class="navbar__language">
+                    <a href="" class="button__language-es font-light">Esp</a>
+                    <a href="" class="button__language-en font-dark">Eng</a>
+                </div>
+            </nav>
+
+            <div class="mobile-navbar__overlay"></div>
+        </div>
+    </header>
+
+    <main>
+
+    <!-------- Audience -------->
+    <section class="audience">
+        <h1 class="headline-l">¿A quiénes nos dirigimos?</h1>
+        <p class="audience__content">En AcciónArte creemos que el arte tiene el poder de enriquecer la vida de personas de todas las edades y contextos. Por eso, desarrollamos experiencias y programas adaptados a las necesidades de distintas poblaciones y organizaciones.</p>
+
+        <div class="audience__cards">
+            <article class="audience__card">
+                <h2 class="subheadline">Estudiantes y comunidades educativas:</h2>
+                <p>Promovemos el pensamiento crítico, la creatividad, la comunicación y la apreciación artística mediante experiencias que complementan los procesos de aprendizaje.</p>
+            </article>
+
+            <article class="audience__card audience__card--outline">
+                <h2 class="subheadline">Personas adultas mayores:</h2>
+                <p>Creamos espacios de encuentro, diálogo y estimulación cognitiva a través del arte, que favorecen la socialización, el intercambio de recuerdos y el bienestar emocional.</p>
+            </article>
+
+            <article class="audience__card">
+                <h2 class="subheadline">Empresas y equipos de trabajo:</h2>
+                <p>Ofrecemos talleres y experiencias que fortalecen la comunicación, el trabajo en equipo, la creatividad y otras habilidades esenciales para el desarrollo profesional.</p>
+            </article>
+
+            <article class="audience__card audience__card--outline">
+                <h2 class="subheadline">Instituciones públicas y privadas:</h2>
+                <p>Colaboramos en el diseño de proyectos culturales y educativos a medida, alineados con sus objetivos de desarrollo social, de responsabilidad social y de bienestar colectivo.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-------- Services -------->
+    <section class="services">
+        <h2 class="headline-l">Servicios</h2>
+
+        <div class="services__list">
+            <article class="service">
+                <div class="service__media">
+                    
+                </div>
+                <div class="service__content">
+                    <h3 class="service__title bg-mid headline-s font-light drop-shadow">Piensa en Arte</h3>
+                    <p class="service__text">Programa educativo que estimula el pensamiento crítico, el desarrollo de habilidades blandas y la apreciación artística mediante conversaciones grupales sobre obras de arte. Se desarrolla en escuelas, museos y otros espacios educativos y comunitarios.</p>
+                </div>
+            </article>
+
+            <article class="service">
+                <div class="service__media service__media--right">
+
+                </div>
+                <div class="service__content">
+                    <h3 class="service__title bg-mid headline-s font-light drop-shadow">Convivencias Culturales</h3>
+                    <p class="service__text">Programa dirigido a personas adultas mayores que promueve el intercambio de experiencias y recuerdos mediante visitas guiadas a museos y espacios culturales. También ofrece actividades en centros de atención y residencias para personas mayores, utilizando reproducciones de obras de arte para acercar la experiencia a quienes tienen dificultades de movilidad.</p>
+                </div>
+            </article>
+
+            <article class="service">
+                <div class="service__media">
+                
+                </div>
+                <div class="service__content">
+                    <h3 class="service__title bg-mid headline-s font-light drop-shadow">Programa de Pensamiento Visual</h3>
+                    <p class="service__text">Espacio de aprendizaje para personas de todas las edades que utiliza la observación y el diálogo sobre obras de arte para fortalecer habilidades esenciales para la vida, como la comunicación, la escucha activa, el pensamiento crítico y el trabajo en equipo.</p>
+                </div>
+            </article>
+
+            <article class="service">
+                <div class="service__media service__media--right">
+                
+                </div>
+                <div class="service__content">
+                    <h3 class="service__title bg-mid headline-s font-light drop-shadow">Conversaciones en Inglés</h3>
+                    <p class="service__text">Programa que utiliza el arte como punto de partida para practicar el inglés como segunda lengua. A través de conversaciones y ejercicios de observación e interpretación de obras, los participantes desarrollan mayor fluidez, espontaneidad y confianza para expresarse oralmente.</p>
+                </div>
+            </article>
+
+            <article class="service">
+                <div class="service__media">
+                
+                </div>
+                <div class="service__content">
+                    <h3 class="service__title bg-mid headline-s font-light drop-shadow">Museos para Llevar</h3>
+                    <p class="service__text">Iniciativa que acerca la experiencia de los museos a escuelas y otros grupos que no pueden visitarlos presencialmente. Mediante videos interactivos y la metodología de Piensa en Arte, fomenta la observación, el diálogo y la apreciación artística desde distintos espacios.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-------- Footer CTA -------->
+    <section class="footer__cta">
+        <h2 class="headline-s">¿Quieres conocer más?</h2>
+        <a href="contacto.html" class="button__primary">Contáctanos</a>
+    </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark">
+        <div class="footer__content">
+            <div class="footer__social-media">
+                <a class="footer__icon-bg" href="#">
+                    <img class="footer__icon" src="/svg/FacebookLogo.svg" alt="Facebook de AcciónArte">
+                </a>
+
+                <a class="footer__icon-bg" href="https://www.instagram.com/accionartecr/">
+                    <img class="footer__icon" src="/svg/InstagramLogo.svg" alt="Instagram de AcciónArte">
+                </a>
+
+                <a class="footer__icon-bg" href="#">
+                    <img class="footer__icon" src="/svg/XLogo.svg" alt="X de AcciónArte (antes Twitter)">
+                </a>
+
+                <a class="footer__icon-bg" href="#">
+                    <img class="footer__icon" src="/svg/LinkedinLogo.svg" alt="Linkedin de AcciónArte">
+                </a>
+            </div>
+
+            <div class="footer__copyright">
+                <p class="font-light">Copyright 2026</p>
+                <p class="font-light">Acción Arte. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+    <script src="/js/main.js"></script>
+    <script src="/js/como-ayudar.js"></script>
+</body>
+</html>
