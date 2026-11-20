@@ -1,0 +1,162 @@
+:root {
+    --bg-placeholder: #C4C4C4;
+}
+
+body {
+    gap: 0;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-self: stretch;
+}
+
+/* -------- Audience -------- */
+.audience {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--gap-m);
+    padding: var(--header-height) 20% var(--section-space);
+    margin-top: calc(-1 * var(--header-height));
+    background: var(--bg-gradient);
+    text-align: center;
+}
+
+.audience h1 {
+    padding: var(--gap-m) 0;
+}
+
+.audience__content {
+    max-width: 45rem;
+}
+
+.audience__cards {
+    display: flex;
+    flex-direction: column;
+    align-self: stretch;
+    gap: var(--gap-m);
+    margin-top: var(--gap-m);
+}
+
+.audience__card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--gap-l);
+    padding: var(--gap-m) 12.5%;
+    border: 2px solid var(--bg-mid);
+    border-radius: var(--rad-l);
+    background-color: var(--bg-mid);
+    color: var(--bg-light);
+}
+
+.audience__card--outline {
+    background-color: var(--bg-light);
+    color: var(--bg-mid);
+}
+
+/* -------- Services -------- */
+.services {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--section-space);
+    padding: var(--section-space) 10%;
+    border-bottom: solid 2px rgba(0, 0, 0, 0.50);
+}
+
+.services__list {
+    display: flex;
+    flex-direction: column;
+    align-self: stretch;
+    gap: var(--section-space);
+}
+
+.service {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--section-space);
+}
+
+.service__media {
+    position: relative;
+    min-height: 15rem;
+    overflow: hidden;
+    background-color: var(--bg-placeholder);
+}
+
+.service__media--right {
+    order: 1;
+}
+
+.service__image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.service__content {
+    display: flex;
+    flex-direction: column;
+}
+
+.service__title {
+    padding: var(--gap-m);
+}
+
+.service__text {
+    margin-block: auto;
+    padding-inline: var(--gap-m);
+}
+
+/* -------- Footer CTA -------- */
+/* El body no tiene gap en esta página, se compensa con padding */
+.footer__cta {
+    padding-block: var(--section-space);
+}
+
+/* -------- Responsive -------- */
+@media only screen and (max-width: 1200px) {
+    .audience {
+        margin-top: 0;
+        padding-top: var(--gap-l);
+    }
+
+    .service {
+        grid-template-columns: 1fr;
+        max-width: 40rem;
+        margin-inline: auto;
+    }
+
+    .service__media {
+        aspect-ratio: 4 / 3;
+        min-height: 0;
+    }
+
+    .service__media--right {
+        order: 0;
+    }
+
+    .service__text {
+        padding-block: var(--gap-m);
+    }
+}
+
+@media only screen and (max-width: 767px) {
+    .audience,
+    .services {
+        padding-inline: var(--gap-m);
+    }
+
+    .audience__card {
+        padding-inline: var(--gap-m);
+    }
+
+    .service {
+        gap: var(--gap-m);
+    }
+}
