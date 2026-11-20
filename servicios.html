@@ -30,10 +30,10 @@
 
             <nav class="navbar__menu">
                 <a href="index.html" class="font-dark">Inicio</a>
+                <a href="servicios.html" class="font-dark">Servicios</a>
                 <a href="nosotros.html" class="font-dark">Nosotros</a>
                 <a href="blog.html" class="font-dark">Blog</a>
                 <a href="como-ayudar.html" class="font-dark">¿Cómo ayudar?</a>
-                <a href="servicios.html" class="font-dark">Servicios</a>
                 <a href="contacto.html" class="font-dark">Contacto</a>
             </nav>
 
@@ -44,8 +44,8 @@
                 </div>
 
                 <div class="navbar__actions">
-                    <a href="#donar" class="button__primary">Donar</a>
-                    <a href="#voluntariar" class="button__secondary">Voluntariado</a>
+                    <a href="como-ayudar.html#donar" class="button__primary">Donar</a>
+                    <a href="como-ayudar.html#voluntariar" class="button__secondary">Voluntariado</a>
                 </div>
             </div>
         </div>
@@ -53,11 +53,15 @@
         <div class="mobile-navbar">
             <div class="mobile-navbar__bar bg-light">
                 <button class="mobile-navbar__toggle" id="menu-animacion" onclick="menuDropdown()"></button>
-                <a href="#donar" class="mobile-navbar__action button__primary">Donar</a>
+                <a class="navbar__logo fade-element" href="index.html" id="logo-mobile">
+                    <img src="/svg/AccionArteLogo.svg" alt="Logo AcciónArte, ir al inicio">
+                </a>
+                <a href="como-ayudar.html#donar" class="mobile-navbar__action button__primary fade-element hidden" id="btn-donar">Donar</a>
             </div>
 
             <nav class="mobile-navbar__menu" id="menu-content">
                 <a href="index.html" class="font-dark">Inicio</a>
+                <a href="servicios.html" class="font-dark">Servicios</a>
                 <a href="nosotros.html" class="font-dark">Nosotros</a>
                 <a href="blog.html" class="font-dark">Blog</a>
                 <a href="como-ayudar.html" class="font-dark">¿Cómo ayudar?</a>
