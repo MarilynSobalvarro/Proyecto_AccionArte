@@ -1,8 +1,3 @@
-/* Anula el gap global del body solo en Inicio (Causa un inconveniente entre la seccion header y Hero banner) */
-body {
-    gap: 0;
-}
-
 /* -------- About -------- */
 .about {
     display: flex;
@@ -118,7 +113,8 @@ body {
 .impact-stats__cards {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: var(--gap-m);
+    gap: var(--gap-l);
+    padding: var(--gap-l) 0;
 }
 
 .impact-stats__card {
@@ -158,7 +154,7 @@ body {
 .methodology {
     display: flex;
     flex-direction: row-reverse;
-    padding: var(--gap-m) 10% var(--gap-l);
+    padding: var(--gap-l) 10%;
     justify-content: center;
     align-items: center;
     gap: var(--gap-l);
@@ -283,7 +279,8 @@ body {
         width: 100%;
         max-width: calc(48rem + 2 * var(--gap-m));
         margin-inline: auto;
-        padding: var(--gap-m);
+        padding: var(--gap-l) var(--gap-m);
+        gap: var(--gap-m);
     }
 }
 
@@ -311,6 +308,7 @@ body {
     .methodology {
         flex-direction: column;
         gap: var(--gap-m);
+        padding: var(--gap-m);
     }
 
     .methodology__content {

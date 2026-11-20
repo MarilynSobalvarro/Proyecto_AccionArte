@@ -82,7 +82,7 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: var(--gap-m) 10%;
+    padding: var(--gap-l) 10%;
     gap: var(--gap-m);
     width: 100%;
 }

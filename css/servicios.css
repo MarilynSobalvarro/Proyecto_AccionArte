@@ -2,10 +2,6 @@
     --bg-placeholder: #C4C4C4;
 }
 
-body {
-    gap: 0;
-}
-
 main {
     display: flex;
     flex-direction: column;
@@ -17,8 +13,8 @@ main {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: var(--gap-m);
     padding: var(--header-height) 20% var(--section-space);
+    gap: var(--gap-l);
     margin-top: calc(-1 * var(--header-height));
     background: var(--bg-gradient);
     text-align: center;
@@ -111,12 +107,6 @@ main {
 .service__text {
     margin-block: auto;
     padding-inline: var(--gap-m);
-}
-
-/* -------- Footer CTA -------- */
-/* El body no tiene gap en esta página, se compensa con padding */
-.footer__cta {
-    padding-block: var(--section-space);
 }
 
 /* -------- Responsive -------- */
