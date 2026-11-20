@@ -178,8 +178,8 @@ button.paragraph {
     border-radius: var(--rad-m);
 }
 
-button.paragraph:hover {
-    text-decoration: underline;
+button .ver-mas:hover {
+    text-decoration: underline 2px;
     cursor: pointer;
 }
 
