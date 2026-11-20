@@ -154,10 +154,9 @@
     background-color: var(--line-color);
 }
 
-.ver-mas  {
-    color: var(--Verde-base, #02B502);
-    }
-
+.ver-mas {
+    color: var(--line-color);
+}
 
 /* -------- Team Cards Modal -------- */
 dialog {
