@@ -8,7 +8,7 @@
     gap: var(--gap-m);
     text-align: center;
     padding: 0 20%;
-    padding-bottom: var(--section-space);
+    padding-bottom: var(--gap-l);
     padding-top: var(--header-height);
     margin-top: calc(-1 * var(--header-height));
     background: var(--bg-gradient);
@@ -56,7 +56,7 @@
     flex-direction: column;
     align-items: center;
     gap: var(--gap-m);
-    padding: var(--section-space) 20%;
+    padding: var(--gap-l) 20%;
     text-align: center;
 }
 
@@ -80,7 +80,7 @@
     align-items: center;
     align-self: stretch;
     gap: var(--gap-m);
-    padding: var(--section-space) 10%;
+    padding: var(--gap-l) 10%;
     background-color: var(--bg-soft);
     
 }
@@ -236,7 +236,7 @@
     flex-direction: column;
     align-items: center;
     gap: var(--gap-m);
-    padding: var(--section-space) 0;
+    padding: var(--gap-l) 0;
     text-align: center;
     text-wrap: balance;
 }

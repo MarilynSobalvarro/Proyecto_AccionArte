@@ -212,7 +212,7 @@ dialog::backdrop {
 
     /* -------- Mision & Vision -------- */
     .mision-vision {
-        padding: var(--gap-m);
+        padding: var(--gap-l) var(--gap-m);
     }
 
     .mision, .vision {

@@ -15,9 +15,10 @@
     --bg-gradient: linear-gradient(90deg, hsl(207.3333deg 100% 85%) 0%, hsl(207.3333deg 0% 100%) 100%);
     --navbar-height: 100px;
     --header-height: calc(var(--gap-l) * 2 + var(--navbar-height));
-    --section-space: var(--gap-l);
     --impact-curve-width: 4.5rem;
     --impact-wave-height: clamp(2.125rem, 4vw, 3.5rem);
+    --bg-placeholder: #C4C4C4;
+    --faq-border: black;
 }
 
 /* -------- Universal fonts -------- */
