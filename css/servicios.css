@@ -74,7 +74,7 @@ main {
 
 .service__media {
     position: relative;
-    min-height: 15rem;
+    height: 18.5rem;
     overflow: hidden;
     background-color: var(--bg-placeholder);
 }
@@ -119,8 +119,7 @@ main {
     }
 
     .service__media {
-        aspect-ratio: 4 / 3;
-        min-height: 0;
+        height: 18.5rem;
     }
 
     .service__media--right {
