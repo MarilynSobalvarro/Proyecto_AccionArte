@@ -99,7 +99,13 @@
         <section class="map-form">
 
             <!-- Formulario -->
-            <form action="#" method="post">
+            <form id="contactForm" action="enviar.php" method="post">
+
+                <div style="position: absolute; left: -9999px; opacity: 0;">
+                    <label for="website_url">Website</label>
+                    <input type="url" id="website_url" name="website_url" tabindex="-1" autocomplete="off">
+                </div>
+
                 <h2 class="form__title headline-s">¡Cuéntanos tu idea!</h2>
 
                 <div class="form__sender">
@@ -153,6 +159,7 @@
     </footer>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
     <script src="/js/main.js"></script>
+    <script src="/js/contacto.js"></script>
 </body>
 
 </html>
