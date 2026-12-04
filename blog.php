@@ -4,15 +4,19 @@ if (isset($_GET['feed']) && $_GET['feed'] === '1') {
     header('Cache-Control: no-store');
 
     $id = $_GET['id'] ?? null;
+    
     if ($id !== null && (!is_string($id) || !preg_match('/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i', $id))) {
         http_response_code(400);
         echo json_encode(['error' => 'Identificador de publicación inválido.']);
         exit;
     }
 
+    $isCategories = isset($_GET['categories']) && $_GET['categories'] === 'true';
+
     $include = 'field_category,field_cover_picture.field_media_image,field_gallery.field_media_image,field_video';
     $url = 'https://accionarte.org/cms/jsonapi/node/blog' . ($id === null ? '' : '/' . $id)
         . '?include=' . rawurlencode($include);
+
     $request = curl_init($url);
     curl_setopt_array($request, [
         CURLOPT_RETURNTRANSFER => true,
@@ -34,12 +38,36 @@ if (isset($_GET['feed']) && $_GET['feed'] === '1') {
     }
 
     $payload = json_decode($body, true);
-    if (!is_array($payload) || !isset($payload['data']) ||
-        ($id === null && !is_array($payload['data'])) ||
-        ($id !== null && (!is_array($payload['data']) || !isset($payload['data']['id'])))) {
+    if (!is_array($payload) || !isset($payload['data'])) {
         error_log('Blog API returned invalid JSON-API data.');
         http_response_code(502);
         echo json_encode(['error' => 'El API del blog devolvió datos inválidos.']);
+        exit;
+    }
+
+    if ($isCategories) {
+        $included = $payload['included'] ?? [];
+        $categories = [];
+        $seen = [];
+
+        foreach ($included as $item) {
+            if (isset($item['type']) && strpos($item['type'], 'taxonomy_term--categories') !== false) {
+                $cid = $item['id'];
+                if (!isset($seen[$cid])) {
+                    $seen[$cid] = true;
+                    $categories[] = [
+                        'id' => $cid,
+                        'name' => $item['attributes']['name'] ?? 'Sin categoría',
+                        'slug' => $item['attributes']['field_category_slug'] ?? $item['attributes']['name'] ?? $cid
+                    ];
+                }
+            }
+        }
+
+        echo json_encode([
+            'data' => $categories,
+            'meta' => ['count' => count($categories)]
+        ], JSON_UNESCAPED_UNICODE);
         exit;
     }
 
@@ -52,7 +80,7 @@ if (isset($_GET['feed']) && $_GET['feed'] === '1') {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AccionArte - Blog-Post</title>
+    <title>AccionArte - Blog</title>
 
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="svg/AcionArteIcon.svg">
@@ -148,12 +176,7 @@ if (isset($_GET['feed']) && $_GET['feed'] === '1') {
                 <div class="horizontal-line"></div>
                 <p class="subheadline font-light">Categorias</p>
                 <div class="category-container">
-                    <a href="" class="paragraph font-light">Categoria 1</a>
-                    <a href="" class="paragraph font-light">Categoria 2</a>
-                    <a href="" class="paragraph font-light">Categoria 3</a>
-                    <a href="" class="paragraph font-light">Categoria 4</a>
-                    <a href="" class="paragraph font-light">Categoria 5</a>
-                    <a href="" class="paragraph font-light">Categoria 6</a>
+                    <!-- Categories will be injected here by JS -->
                 </div>
             </div>
             <img src="svg/SearchDecoration.svg" alt="">
@@ -183,10 +206,6 @@ if (isset($_GET['feed']) && $_GET['feed'] === '1') {
                     <img class="footer__icon" src="svg/InstagramLogo.svg" alt="Instagram de AcciónArte">
                 </a>
                 
-                <!-- <a class="footer__icon-bg" href="#" target="_blank">
-                    <img class="footer__icon" src="svg/XLogo.svg" alt="X de AcciónArte (antes Twitter)">
-                </a> -->
-                
                 <a class="footer__icon-bg" href="https://www.linkedin.com/company/asociacion-accionarte/home/" target="_blank">
                     <img class="footer__icon" src="svg/LinkedinLogo.svg" alt="Linkedin de AcciónArte">
                 </a>
@@ -200,7 +219,7 @@ if (isset($_GET['feed']) && $_GET['feed'] === '1') {
     </footer>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
     <script src="js/main.js"></script>
-    <script src="js/blog-api.js?v=2"></script>
-    <script src="js/blog.js?v=2"></script>
+    <script src="js/blog-api.js?v=6"></script>
+    <script src="js/blog.js?v=6"></script>
 </body>
 </html>
