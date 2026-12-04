@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AcciónArte - How to Help?</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/svg/AccionArteIcon.svg">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Merriweather -->
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+    <!-- Lato-->
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+
+    <!-------- Style -------->
+    <link rel="stylesheet" href="/css/modern-normalize.css">
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/como-ayudar.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="navbar">
+            <a class="navbar__logo" href="/en/index.html">
+                <img src="/svg/AccionArteLogo.svg" alt="AcciónArte Logo, go to home">
+            </a>
+
+            <nav class="navbar__menu">
+                <a href="/en/index.html" class="font-dark">Home</a>
+                <a href="/en/servicios.html" class="font-dark">Services</a>
+                <a href="/en/nosotros.html" class="font-dark">About Us</a>
+                <a href="/en/blog.html" class="font-dark">Blog</a>
+                <a href="/en/como-ayudar.html" class="font-dark">How to Help?</a>
+                <a href="/en/contacto.html" class="font-dark">Contact</a>
+            </nav>
+
+            <div class="navbar__controls">
+                <div class="navbar__language">
+                    <a href="/como-ayudar.html" class="button__language-es font-light">Esp</a>
+                    <a href="/en/como-ayudar.html" class="button__language-en font-dark selected">Eng</a>
+                </div>
+
+                <div class="navbar__actions">
+                    <a href="#donar" class="button__primary">Donate</a>
+                    <a href="#voluntariar" class="button__secondary">Volunteer</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="mobile-navbar">
+            <div class="mobile-navbar__bar bg-light">
+                <button class="mobile-navbar__toggle" id="menu-animacion" onclick="menuDropdown()"></button>
+                <a class="navbar__logo fade-element" href="/en/index.html" id="logo-mobile">
+                    <img src="/svg/AccionArteLogo.svg" alt="AcciónArte Logo, go to home">
+                </a>
+                <a href="#donar" class="mobile-navbar__action button__primary fade-element hidden" id="btn-donar">Donate</a>
+            </div>
+
+            <nav class="mobile-navbar__menu" id="menu-content">
+                <a href="/en/index.html" class="font-dark">Home</a>
+                <a href="/en/servicios.html" class="font-dark">Services</a>
+                <a href="/en/nosotros.html" class="font-dark">About Us</a>
+                <a href="/en/blog.html" class="font-dark">Blog</a>
+                <a href="/en/como-ayudar.html" class="font-dark">How to Help?</a>
+                <a href="/en/contacto.html" class="font-dark">Contact</a>
+
+                <div class="navbar__language">
+                    <a href="/como-ayudar.html" class="button__language-es font-light">Esp</a>
+                    <a href="/en/como-ayudar.html" class="button__language-en font-dark selected">Eng</a>
+                </div>
+            </nav>
+
+            <div class="mobile-navbar__overlay"></div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-------- Intro -------->
+        <section class="participate-intro">
+            <h1 class="headline-l">How to Help?</h1>
+            <p>
+                Your support can make a difference. Through donations or by volunteering your time, you help us strengthen educational and social processes through art and culture. Every contribution, big or small, builds a future with more opportunities.
+            </p>
+        </section>
+
+        <!-------- Donar / Voluntariar -------->
+        <div class="participate-options">
+
+            <!-------- Donar -------->
+            <section class="participate-option participate-option--donate">
+                <div class="participate-option__media">
+                    <img src="/img/como-ayudar__test01.png" alt="">
+                </div>
+                <div class="participate-option__content" id="donar">
+                    <h2 class="participate-option__title bg-mid headline-s font-light">Donate</h2>
+                    <p>
+                        Would you like to collaborate with our mission? Through your donation, you can strengthen our cultural and educational projects. Write to us at <a href="mailto:info@accionarte.org">info@accionarte.org</a> and we will guide you on how to make your contribution.
+                    </p>
+                    <!-- <h3 class="paragraph-bold">Lorem ipsum</h3> -->
+                    <ul class="participate-option__list">
+                        <li class="paragraph-bold">Thank you for adding your grain of sand!</li>
+                        <!-- <li>Métodos de donación TBD</li>
+                        <li>Métodos de donación TBD</li> -->
+                    </ul>
+                    <div class="participate-option__buttons">
+                        <a href="/en/contacto.html" class="button__primary">Contact Us</a>
+                        <!-- <a href="#" class="button__secondary">
+                            <img class="button__icon" src="/svg/WhatsAppLogo.svg" alt="">
+                            WhatsApp
+                        </a> -->
+                    </div>
+                </div>
+            </section>
+    
+            <!-------- Voluntariar -------->
+            <section class="participate-option participate-option--volunteer">
+                <div class="participate-option__content" id="voluntariar">
+                    <h2 class="participate-option__title bg-mid headline-s font-light">Volunteer</h2>
+                    <p>
+                        Would you like to be part of our team? At AcciónArte, we are always looking for committed people who want to contribute their talent and time. Write to us at <a href="mailto:info@accionarte.org">info@accionarte.org</a> and tell us how you would like to collaborate.
+                    </p>
+                    <!-- <h3 class="paragraph-bold">Lorem ipsum</h3> -->
+                    <ul class="participate-option__list">
+                        <li class="paragraph-bold">We look forward to seeing you!</li>
+                        <!-- <li>Métodos de Voluntariado TBD</li>
+                        <li>Métodos de Voluntariado TBD</li> -->
+                    </ul>
+                    <div class="participate-option__buttons">
+                        <a href="/en/contacto.html" class="button__primary">Contact Us</a>
+                        <!-- <a href="#" class="button__secondary">
+                            <img class="button__icon" src="/svg/WhatsAppLogo.svg" alt="">
+                            WhatsApp
+                        </a> -->
+                    </div>
+                </div>
+                <div class="participate-option__media">
+                    <img src="/img/como-ayudar__test02.png" alt="">
+                </div>
+            </section>
+
+        </div>
+
+        <!-------- FAQ -------->
+        <section class="faq">
+            <h2 class="faq__title headline-s">Frequently Asked Questions</h2>
+            <div class="faq__list">
+                <details class="faq__item">
+                    <summary class="faq__question paragraph">What are your main programs?</summary>
+                    <p class="faq__answer paragraph">
+                        The heart of our offering is Think in Art, an educational program that uses art directly in the classroom as a pedagogical tool to develop critical thinking, observation and analysis skills, and values such as respect and tolerance. We also offer workshops on exploration and visual thinking, and custom cultural projects.
+                    </p>
+                </details>
+                <details class="faq__item">
+                    <summary class="faq__question paragraph">Which institutions do you work with?</summary>
+                    <p class="faq__answer paragraph">
+                        Since April 2007, we have worked alongside the Ministry of Public Education, the Ministry of Culture and Youth, the Museum of Modern Art (MoMA) in New York, and the Cisneros Foundation, incorporating the program into the curriculum of public and private schools across the country.
+                    </p>
+                </details>
+                <details class="faq__item">
+                    <summary class="faq__question paragraph">How can I make a donation?</summary>
+                    <p class="faq__answer paragraph">
+                        Write to us at <a href="mailto:info@accionarte.org">info@accionarte.org</a> and we will gladly guide you through the available methods to make your contribution. Every donation, big or small, strengthens our cultural and educational projects.
+                    </p>
+                </details>
+                <details class="faq__item">
+                    <summary class="faq__question paragraph">Can I volunteer even if I have no art experience?</summary>
+                    <p class="faq__answer paragraph">
+                        Yes! We are looking for people committed to education and culture. Write to us at info@accionarte.org telling us about your skills, availability, and how you would like to collaborate; we will tell you where you can contribute the most.
+                    </p>
+                </details>
+                <details class="faq__item">
+                    <summary class="faq__question paragraph">How can I collaborate as a volunteer?</summary>
+                    <p class="faq__answer paragraph">
+                        You can support educational workshops and activities, event production, dissemination and communication, translation, photography documentation, administrative support, or classroom accompaniment, depending on your profile and interests.
+                    </p>
+                </details>
+                <details class="faq__item">
+                    <summary class="faq__question paragraph">Do you conduct workshops for companies or institutions?</summary>
+                    <p class="faq__answer paragraph">
+                        Yes. We design custom artistic experiences for local governments, companies, and communities, aimed at community cohesion, social responsibility, and collective well-being. Write to us to discuss your project.
+                    </p>
+                </details>
+            </div>
+        </section>
+
+        <!-------- Footer CTA -------->
+        <section class="footer__cta">
+            <h2 class="headline-s">Have another idea?</h2>
+            <a href="/en/contacto.html" class="button__primary">Contact Us</a>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark">
+        <div class="footer__content">
+            <div class="footer__social-media">
+                <a class="footer__icon-bg" href="https://www.facebook.com/AsociacionAccionArte/" target="_blank">
+                    <img class="footer__icon" src="/svg/FacebookLogo.svg" alt="AcciónArte Facebook">
+                </a>
+
+                <a class="footer__icon-bg" href="https://www.instagram.com/accionartecr/" target="_blank">
+                    <img class="footer__icon" src="/svg/InstagramLogo.svg" alt="AcciónArte Instagram">
+                </a>
+                
+                <!-- <a class="footer__icon-bg" href="#" target="_blank">
+                    <img class="footer__icon" src="/svg/XLogo.svg" alt="X de AcciónArte (antes Twitter)">
+                </a> -->
+                
+                <a class="footer__icon-bg" href="https://www.linkedin.com/company/asociacion-accionarte/home/" target="_blank">
+                    <img class="footer__icon" src="/svg/LinkedinLogo.svg" alt="AcciónArte Linkedin">
+                </a>
+            </div>
+
+            <div class="footer__copyright">
+                <p class="font-light">Copyright 2026</p>
+                <p class="font-light">Acción Arte. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+    <script src="/en/js/main.js"></script>
+    <script src="/en/js/como-ayudar.js"></script>
+</body>
+</html>

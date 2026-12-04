@@ -153,6 +153,13 @@ form button {
     border: 0;
 }
 
+/* -------- Responsive Nav -------- */
+@media only screen and (max-width: 1300px){
+    .contact__intro {
+        margin-top: calc(-1 * var(--header-height));
+    }
+}
+
 @media only screen and (max-width: 767px) {
     main {
         gap: var(--gap-m);
