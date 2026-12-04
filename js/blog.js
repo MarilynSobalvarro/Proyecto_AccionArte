@@ -55,7 +55,7 @@ function createBlogCard(item, included) {
     card.append(line);
 
 
-    const summary = plainText(attributes.field_short_description_en || attributes.body?.summary || attributes.body?.value || '');
+    const summary = plainText(attributes.field_short_description || attributes.body?.summary || attributes.body?.value || '');
     if (summary) addText(card, 'p', summary);
 
 
@@ -101,7 +101,7 @@ function filterPosts(posts, searchTerm) {
     return posts.filter(item => {
         const attributes = item.attributes || {};
         const title = (attributes.title || '').toLowerCase();
-        const summary = plainText(attributes.field_short_description_en || attributes.body?.summary || attributes.body?.value || '').toLowerCase();
+        const summary = plainText(attributes.field_short_description || attributes.body?.summary || attributes.body?.value || '').toLowerCase();
 
         return title.includes(term) || summary.includes(term);
     });
@@ -116,7 +116,6 @@ function renderPosts(posts) {
         return;
     }
 
-    // We need the included data for rendering, so we store it globally
     posts.forEach(item => {
         const card = createBlogCard(item, window.currentIncluded || []);
         blogCards.append(card);
@@ -146,11 +145,9 @@ async function loadBlogCards() {
             return;
         }
 
-        // Filter posts if there's a search term
         const filteredPosts = filterPosts(payload.data, searchTerm);
         renderPosts(filteredPosts);
 
-        // Set search input value if there's a search term
         if (searchInput && searchTerm) {
             searchInput.value = searchTerm;
         }
@@ -167,7 +164,6 @@ async function loadBlogCards() {
 }
 
 
-// Add search form event listener
 if (searchForm) {
     searchForm.addEventListener('submit', function(e) {
         e.preventDefault();
@@ -184,7 +180,6 @@ if (searchForm) {
 }
 
 
-// Handle browser back/forward buttons
 window.addEventListener('popstate', function() {
     loadBlogCards();
 });

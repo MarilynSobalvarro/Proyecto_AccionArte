@@ -1,4 +1,10 @@
 <?php
+// Detect language from URL path
+$lang = 'es';
+if (strpos($_SERVER['REQUEST_URI'], '/en/') !== false) {
+    $lang = 'en';
+}
+
 if (isset($_GET['feed']) && $_GET['feed'] === '1') {
     header('Content-Type: application/json; charset=utf-8');
     header('Cache-Control: no-store');
@@ -7,14 +13,15 @@ if (isset($_GET['feed']) && $_GET['feed'] === '1') {
     
     if ($id !== null && (!is_string($id) || !preg_match('/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i', $id))) {
         http_response_code(400);
-        echo json_encode(['error' => 'Identificador de publicación inválido.']);
+        $errorMsg = $lang === 'en' ? 'Invalid post identifier.' : 'Identificador de publicación inválido.';
+        echo json_encode(['error' => $errorMsg]);
         exit;
     }
 
     $isCategories = isset($_GET['categories']) && $_GET['categories'] === 'true';
 
     $include = 'field_category,field_cover_picture.field_media_image,field_gallery.field_media_image,field_video';
-    $url = 'https://accionarte.org/cms/jsonapi/node/blog' . ($id === null ? '' : '/' . $id)
+    $url = 'https://accionarte.org/cms/' . $lang . '/jsonapi/node/blog' . ($id === null ? '' : '/' . $id)
         . '?include=' . rawurlencode($include);
 
     $request = curl_init($url);
@@ -33,7 +40,10 @@ if (isset($_GET['feed']) && $_GET['feed'] === '1') {
     if ($body === false || $status !== 200) {
         error_log('Blog API request failed: HTTP ' . $status . ' ' . $error);
         http_response_code($status === 404 ? 404 : 502);
-        echo json_encode(['error' => $status === 404 ? 'La publicación no existe.' : 'No se pudo consultar el API del blog.']);
+        $errorMsg = $lang === 'en' 
+            ? ($status === 404 ? 'Post not found.' : 'Could not fetch blog data.') 
+            : ($status === 404 ? 'La publicación no existe.' : 'No se pudo consultar el API del blog.');
+        echo json_encode(['error' => $errorMsg]);
         exit;
     }
 
@@ -41,7 +51,8 @@ if (isset($_GET['feed']) && $_GET['feed'] === '1') {
     if (!is_array($payload) || !isset($payload['data'])) {
         error_log('Blog API returned invalid JSON-API data.');
         http_response_code(502);
-        echo json_encode(['error' => 'El API del blog devolvió datos inválidos.']);
+        $errorMsg = $lang === 'en' ? 'Invalid data from blog API.' : 'El API del blog devolvió datos inválidos.';
+        echo json_encode(['error' => $errorMsg]);
         exit;
     }
 
@@ -179,7 +190,7 @@ if (isset($_GET['feed']) && $_GET['feed'] === '1') {
                     <!-- Categories will be injected here by JS -->
                 </div>
             </div>
-            <img src="svg/SearchDecoration.svg" alt="">
+            <img src="/svg/SearchDecoration.svg">
         </aside>
 
         <!-- Card Container -->

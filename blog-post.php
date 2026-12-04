@@ -40,8 +40,8 @@
 
             <div class="navbar__controls">
                 <div class="navbar__language">
-                    <a href="" class="button__language-es font-light">Esp</a>
-                    <a href="" class="button__language-en font-dark">Eng</a>
+                    <a href="blog.php" class="button__language-es selected">Esp</a>
+                    <a href="/en/blog.php" class="button__language-en">Eng</a>
                 </div>
 
                 <div class="navbar__actions">
@@ -69,8 +69,8 @@
                 <a href="contacto.html" class="font-dark">Contacto</a>
 
                 <div class="navbar__language">
-                    <a href="" class="button__language-es font-light">Esp</a>
-                    <a href="" class="button__language-en font-dark">Eng</a>
+                    <a href="blog.php" class="button__language-es selected">Esp</a>
+                    <a href="/en/blog.php" class="button__language-en">Eng</a>
                 </div>
             </nav>
 

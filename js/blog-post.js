@@ -155,10 +155,10 @@ async function loadPost() {
         }
 
 
-        const description = attributes.field_long_description_en?.processed ||
-            attributes.field_long_description_en?.value || attributes.body?.processed || attributes.body?.value || '';
-        if (description) postBody.replaceChildren(safeArticleHtml(description));
-        else postBody.textContent = attributes.field_short_description_en || '';
+        // Drupal returns translated fields based on URL language
+        const longDescription = attributes.field_long_description?.processed || attributes.field_long_description?.value || '';
+        if (longDescription) postBody.replaceChildren(safeArticleHtml(longDescription));
+        else postBody.textContent = attributes.field_short_description || '';
 
 
         const video = relatedResource(item, 'field_video', included);
@@ -179,7 +179,6 @@ async function loadPost() {
     }
 }
 
-// Load categories on post page too
 async function loadCategories() {
     try {
         const categories = await fetchCategories();
