@@ -129,8 +129,8 @@ if (isset($_GET['feed']) && $_GET['feed'] === '1') {
 
             <div class="navbar__controls">
                 <div class="navbar__language">
-                    <a href="/nosotros.html" class="button__language-es">Esp</a>
-                    <a href="/en/nosotros.html" class="button__language-en selected">Eng</a>
+                    <a href="/blog.php" class="button__language-es">Esp</a>
+                    <a href="/en/blog.php" class="button__language-en selected">Eng</a>
                 </div>
 
                 <div class="navbar__actions">
