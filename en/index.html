@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AcciónArte - Home</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/svg/AccionArteIcon.svg">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Merriweather -->
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+    <!-- Lato-->
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    
+    <!-------- Style -------->
+    <link rel="stylesheet" href="/css/modern-normalize.css">
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/inicio.css">
+</head>
+
+<body>
+    
+    <!-- Header -->
+    <header class="header">
+        <div class="navbar">
+            <a class="navbar__logo" href="/en/index.html">
+                <img src="/svg/AccionArteLogo.svg" alt="AcciónArte Logo, go to home">
+            </a>
+
+            <nav class="navbar__menu">
+                <a href="/en/index.html" class="font-dark">Home</a>
+                <a href="/en/servicios.html" class="font-dark">Services</a>
+                <a href="/en/nosotros.html" class="font-dark">About Us</a>
+                <a href="/en/blog.php" class="font-dark">Blog</a>
+                <a href="/en/como-ayudar.html" class="font-dark">How to Help?</a>
+                <a href="/en/contacto.html" class="font-dark">Contact</a>
+            </nav>
+
+            <div class="navbar__controls">
+                <div class="navbar__language">
+                    <a href="/index.html" class="button__language-es">Esp</a>
+                    <a href="/en/index.html" class="button__language-en selected">Eng</a>
+                </div>
+
+                <div class="navbar__actions">
+                    <a href="/en/como-ayudar.html#donar" class="button__primary">Donate</a>
+                    <a href="/en/como-ayudar.html#voluntariar" class="button__secondary">Volunteer</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="mobile-navbar">
+            <div class="mobile-navbar__bar bg-light">
+                <button class="mobile-navbar__toggle" id="menu-animacion" onclick="menuDropdown()"></button>
+                <a class="navbar__logo fade-element" href="/en/index.html" id="logo-mobile">
+                    <img src="/svg/AccionArteLogo.svg" alt="AcciónArte Logo, go to home">
+                </a>
+                <a href="/en/como-ayudar.html#donar" class="mobile-navbar__action button__primary fade-element hidden" id="btn-donar">Donate</a>
+            </div>
+
+            <nav class="mobile-navbar__menu" id="menu-content">
+                <a href="/en/index.html" class="font-dark">Home</a>
+                <a href="/en/servicios.html" class="font-dark">Services</a>
+                <a href="/en/nosotros.html" class="font-dark">About Us</a>
+                <a href="/en/blog.php" class="font-dark">Blog</a>
+                <a href="/en/como-ayudar.html" class="font-dark">How to Help?</a>
+                <a href="/en/contacto.html" class="font-dark">Contact</a>
+
+                <div class="navbar__language">
+                    <a href="/index.html" class="button__language-es">Esp</a>
+                    <a href="/en/index.html" class="button__language-en selected">Eng</a>
+                </div>
+            </nav>
+
+            <div class="mobile-navbar__overlay"></div>
+        </div>
+    </header>
+
+    <!-- About -->
+    <section class="about">
+        <h1 class="headline-l">What is AcciónArte?</h1>
+        <div class="about__content">
+            <p>We are a Costa Rican organization that promotes human development and education through art and culture. Since 2007, we have driven programs and experiences that use art as a tool to stimulate critical thinking, creativity, communication, and values that foster coexistence.</p>
+            <p>We work with educational institutions, companies, and communities, convinced that art has the power to transform the way we learn, relate to each other, and understand the world.</p>
+        </div>
+    </section>
+
+    <!-- Hero Banner -->
+    <section class="hero-banner">
+        <img class="hero-banner__picture" src="/img/hero-picture.png" alt="Girls smiling during an AcciónArte activity">
+
+        <div class="hero-banner__content font-light">
+            <q class="paragraph-bold">I consider that art is a means of perception, a means of cognition. Perception allows us to structure reality and thus achieve knowledge. Art reveals the essence of things, the essence of our existence; that is its function.</q>
+            <p class="paragraph-bold">Rudolph Arnhein</p>
+            <div class="hero-banner__actions">
+                <a href="/en/como-ayudar.html#donar" class="button__primary">Donate</a>
+                <a href="/en/como-ayudar.html#voluntariar" class="button__secondary">Volunteer</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Stats -->
+    <section class="impact-stats">
+        <div class="impact-stats__content">
+            <h2 class="headline-s">Impact Numbers</h2>
+            <p>AcciónArte has transformed artistic education in Costa Rica, bringing art to thousands of students and strengthening the national creative sector.</p>
+        </div>
+        
+        <div class="impact-stats__cards">
+            <div class="impact-stats__card">
+                <img class="impact-stats__icon" src="/svg/students.svg" alt="Students">
+                <div class="impact-stats__details">
+                    <p class="subheadline">7,600</p>
+                    <p class="impact-stats__label">Students benefited</p>
+                </div>
+            </div>
+
+            <div class="impact-stats__card">
+                <img class="impact-stats__icon" src="/svg/teacher.svg" alt="Teachers">
+                <div class="impact-stats__details">
+                    <p class="subheadline">256</p>
+                    <p class="impact-stats__label">Teachers trained or involved</p>
+                </div>
+            </div>
+
+            <div class="impact-stats__card">
+                <img class="impact-stats__icon" src="/svg/region.svg" alt="Regions">
+                <div class="impact-stats__details">
+                    <p class="subheadline">6</p>
+                    <p class="impact-stats__label">Educational regions implemented</p>
+                </div>
+            </div>
+
+            <div class="impact-stats__card">
+                <img class="impact-stats__icon" src="/svg/school.svg" alt="Schools">
+                <div class="impact-stats__details">
+                    <p class="subheadline">45</p>
+                    <p class="impact-stats__label">Public and private schools reached</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+<!-- Metodologies -->
+    <section class="methodology">
+        <div class="methodology__content">
+            <div class="methodology__content-tittle">
+                <h2 class="headline-s">Our Methodology</h2>
+            </div>
+            <div class="methodology__content-body">
+                <p>At AcciónArte, we use art as a tool to stimulate learning, critical thinking, and life skills development. Our methodology starts with observation and dialogue about artistic works, through experiences that invite interpretation, questioning, listening, and sharing different points of view.</p>
+                <p>This approach strengthens capabilities such as observation, analysis, communication, and vocabulary, while promoting values such as respect, tolerance, and active listening.</p>
+            </div>
+        </div>
+
+        <div class="methodology__cards">
+
+            <!-- Methodology Card -->
+            <div class="methodology__card">
+                <div class="methodology__card-icon">
+                    <img src="../svg/MagGlass.svg" alt="Magnifying Glass">
+                </div>
+                <div class="methodology__card-details">
+                    <h3 class="headline-s font-mid">Observation</h3>
+                    <p class="font-mid">Learn to look closely and discover details.</p>
+                </div>
+            </div>
+
+            <!-- Methodology Card -->
+            <div class="methodology__card">
+                <div class="methodology__card-icon">
+                    <img src="../svg/Think.svg" alt="Brain">
+                </div>
+                <div class="methodology__card-details">
+                    <h3 class="headline-s font-mid">Critical Thinking</h3>
+                    <p class="font-mid">Analyze, interpret, and build your own ideas.</p>
+                </div>
+            </div>
+
+            <!-- Methodology Card -->
+            <div class="methodology__card">
+                <div class="methodology__card-icon">
+                    <img src="../svg/Communicate.svg" alt="Dialogue Bubble">
+                </div>
+                <div class="methodology__card-details">
+                    <h3 class="headline-s font-mid">Communication</h3>
+                    <p class="font-mid">Expand vocabulary and express ideas clearly.</p>
+                </div>
+            </div>
+
+            <!-- Methodology Card -->
+            <div class="methodology__card">
+                <div class="methodology__card-icon">
+                    <img src="../svg/Listen.svg" alt="Ear">
+                </div>
+                <div class="methodology__card-details">
+                    <h3 class="headline-s font-mid">Active Listening</h3>
+                    <p class="font-mid">Understand and respect different perspectives.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Partners -->
+    <section class="partners">
+        <div class="partners__tittle">
+            <h2 class="headline-s">Partners</h2>
+        </div>
+        <div class="partners__logos">
+            <div class="partners__logo"><img src="../img/partners/MCJ.webp" alt="Ministry of Culture and Youth" title="Ministry of Culture and Youth"></div>
+            <div class="partners__logo"><img src="../img/partners/MEP.webp" alt="Ministry of Public Education" title="Ministry of Public Education"></div>
+            <div class="partners__logo"><img src="../img/partners/TN.webp" alt="National Theatre" title="National Theatre"></div>
+            <div class="partners__logo"><img src="../img/partners/MADC.webp" alt="Museum of Contemporary Art and Design" title="Museum of Contemporary Art and Design"></div>
+            <div class="partners__logo"><img src="../img/partners/MAC.webp" alt="Costa Rican Art Museum" title="Costa Rican Art Museum"></div>
+            <div class="partners__logo"><img src="../img/partners/MI.webp" alt="Punta Islita Museum" title="Punta Islita Museum"></div>
+            <div class="partners__logo"><img src="../img/partners/MBC.webp" alt="Central Bank Museums" title="Central Bank Museums"></div>
+            <div class="partners__logo"><img src="../img/partners/GN.webp" alt="National Gallery" title="National Gallery"></div>
+            <div class="partners__logo"><img src="../img/partners/MN.webp" alt="National Museum" title="National Museum"></div>
+            <div class="partners__logo"><img src="../img/partners/MHCJS.webp" alt="Juan Santamaría Historical Museum" title="Juan Santamaría Historical Museum"></div>
+            <div class="partners__logo"><img src="../img/partners/CCHJFF.webp" alt="José Figueres Ferrer Cultural Historical Center" title="José Figueres Ferrer Cultural Historical Center"></div>
+            <div class="partners__logo"><img src="../img/partners/ULCIV.webp" alt="Veritas University" title="Veritas University"></div>
+            <div class="partners__logo"><img src="../img/partners/ACR.webp" alt="Friends of Costa Rica" title="Friends of Costa Rica"></div>
+        </div>
+    </section>
+
+    <!-- Learn More (CTA) -->
+    <section class="footer__cta">
+        <h2 class="headline-s">Want to learn more?</h2>
+        <a class="button__primary" href="/en/servicios.html">See more</a>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer bg-dark">
+        <div class="footer__content">
+            <div class="footer__social-media">
+                <a class="footer__icon-bg" href="https://www.facebook.com/AsociacionAccionArte/" target="_blank">
+                    <img class="footer__icon" src="/svg/FacebookLogo.svg" alt="AcciónArte Facebook">
+                </a>
+
+                <a class="footer__icon-bg" href="https://www.instagram.com/accionartecr/" target="_blank">
+                    <img class="footer__icon" src="/svg/InstagramLogo.svg" alt="AcciónArte Instagram">
+                </a>
+                
+                <!-- <a class="footer__icon-bg" href="#" target="_blank">
+                    <img class="footer__icon" src="/svg/XLogo.svg" alt="AcciónArte X (formerly Twitter)">
+                </a> -->
+                
+                <a class="footer__icon-bg" href="https://www.linkedin.com/company/asociacion-accionarte/home/" target="_blank">
+                    <img class="footer__icon" src="/svg/LinkedinLogo.svg" alt="AcciónArte Linkedin">
+                </a>
+            </div>
+
+            <div class="footer__copyright">
+                <p class="font-light">Copyright 2026</p>
+                <p class="font-light">Acción Arte. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+    <script src="/en/js/main.js"></script>
+</body>
+</html>

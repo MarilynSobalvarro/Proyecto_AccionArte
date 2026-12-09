@@ -244,7 +244,7 @@
 
 /* -------- Mobile -------- */
 
-@media only screen and (max-width: 1200px) {
+@media only screen and (max-width: 1300px) {
     .about {
         margin-top: 0;
         padding-top: var(--gap-l);

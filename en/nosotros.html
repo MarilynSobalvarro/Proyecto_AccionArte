@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AcciónArte - About Us</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/svg/AccionArteIcon.svg">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Merriweather -->
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+    <!-- Lato-->
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    
+    <!-- Style -->
+    <link rel="stylesheet" href="/css/modern-normalize.css">
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/nosotros.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="navbar">
+            <a class="navbar__logo" href="/en/index.html">
+                <img src="/svg/AccionArteLogo.svg" alt="AcciónArte Logo, go to home">
+            </a>
+
+            <nav class="navbar__menu">
+                <a href="/en/index.html" class="font-dark">Home</a>
+                <a href="/en/servicios.html" class="font-dark">Services</a>
+                <a href="/en/nosotros.html" class="font-dark">About Us</a>
+                <a href="/en/blog.php" class="font-dark">Blog</a>
+                <a href="/en/como-ayudar.html" class="font-dark">How to Help?</a>
+                <a href="/en/contacto.html" class="font-dark">Contact</a>
+            </nav>
+
+            <div class="navbar__controls">
+                <div class="navbar__language">
+                    <a href="/nosotros.html" class="button__language-es">Esp</a>
+                    <a href="/en/nosotros.html" class="button__language-en selected">Eng</a>
+                </div>
+
+                <div class="navbar__actions">
+                    <a href="/en/como-ayudar.html#donar" class="button__primary">Donate</a>
+                    <a href="/en/como-ayudar.html#voluntariar" class="button__secondary">Volunteer</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="mobile-navbar">
+            <div class="mobile-navbar__bar bg-light">
+                <button class="mobile-navbar__toggle" id="menu-animacion" onclick="menuDropdown()"></button>
+                <a class="navbar__logo fade-element" href="/en/index.html" id="logo-mobile">
+                    <img src="/svg/AccionArteLogo.svg" alt="AcciónArte Logo, go to home">
+                </a>
+                <a href="/en/como-ayudar.html#donar" class="mobile-navbar__action button__primary fade-element hidden" id="btn-donar">Donate</a>
+            </div>
+
+            <nav class="mobile-navbar__menu" id="menu-content">
+                <a href="/en/index.html" class="font-dark">Home</a>
+                <a href="/en/servicios.html" class="font-dark">Services</a>
+                <a href="/en/nosotros.html" class="font-dark">About Us</a>
+                <a href="/en/blog.php" class="font-dark">Blog</a>
+                <a href="/en/como-ayudar.html" class="font-dark">How to Help?</a>
+                <a href="/en/contacto.html" class="font-dark">Contact</a>
+
+                <div class="navbar__language">
+                    <a href="/nosotros.html" class="button__language-es">Esp</a>
+                    <a href="/en/nosotros.html" class="button__language-en selected">Eng</a>
+                </div>
+            </nav>
+
+            <div class="mobile-navbar__overlay"></div>
+        </div>
+    </header>
+
+    <!-- History -->
+    <section class="history">
+        <div class="history__title">
+            <h1 class="headline-l">History</h1>
+        </div>
+        <div class="history__content">
+            <p>AcciónArte was founded in 2007 by a group of Costa Ricans linked to art and education, with the purpose of promoting social development and well-being through culture.</p>
+            <div class="vertical-line"></div>
+            <p>Since then, we have expanded our reach beyond the classroom, developing projects with public and private, national and international organizations to generate a positive impact in educational centers, companies, and communities, as well as contributing to public policies linked to the topic.</p>
+        </div>
+    </section>
+
+    <!-- Mision & Vision -->
+    <section class="mision-vision">
+        <!-- Mision -->
+        <div class="mision">
+            <div class="mision-vision__tittle bg-mid drop-shadow">
+                <img src="/svg/Bullseye.svg" alt="Target">
+                <h2 class="headline-s font-light">Mission</h2>
+            </div>
+            <p class="mision-vision__content">Promote programs and activities that stimulate the development of cognitive abilities, critical thinking, values, and personal competencies through the analysis, interpretation, and appreciation of art and other cultural manifestations.</p>
+        </div>
+        <!-- Vision -->
+        <div class="vision">
+            <div class="mision-vision__tittle bg-mid drop-shadow">
+                <img src="/svg/Telescope.svg" alt="Telescope">
+                <h2 class="headline-s font-light">Vision</h2>
+            </div>
+            <p class="mision-vision__content">Be an established and recognized organization for its contribution to the personal, cultural, and educational development of society, through programs and activities that promote knowledge and appreciation of art and culture.</p>
+        </div>
+    </section>
+
+    <!-- Team -->
+    <section class="team bg-mid">
+        <div class="team__tittle">
+            <h2 class="headline-s font-light">Team</h2>
+        </div>
+
+        <!-- Cards -->
+        <div class="team__cards">
+
+            <!-- Card Arturo -->
+            <div class="team__card drop-shadow">
+                <div class="team__card-top">
+                    <div class="team__card-picture">
+                        <img src="../img/team/ArturoPardo.webp" alt="Arturo Pardo">
+                    </div>
+                    <div class="team__card-top-info">
+                        <a href="https://www.linkedin.com/in/arturopardovargas/" target="_blank" class="button__linkedin"><img src="/svg/Linkedin.svg" alt="LinkedIn"></a>
+                        <div class="team__card-top-info-details">
+                            <h3 class="paragraph-bold">Arturo Pardo</h3>
+                            <!-- <p>Rol en fundación</p> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="horizontal-line"></div>
+                <button commandFor="card-arturo" command="show-modal" class="paragraph">
+                    Costa Rican cultural journalist, music critic for La Nación, producer of the podcast La Buena Mesa, and solo musician.
+                    <span class="ver-mas paragraph-bold">...see more</span>
+                </button>
+            </div>
+            <!-- Card Arturo Modal -->
+            <dialog id="card-arturo" class="drop-shadow">
+                <div class="card-modal">
+                    <div class="team__card-top">
+                        <div class="team__card-picture">
+                            <img src="../img/team/ArturoPardo.webp" alt="Arturo Pardo">
+                        </div>
+                        <div class="team__card-top-info">
+                            <a href="https://www.linkedin.com/in/arturopardovargas/" target="_blank" class="button__linkedin"><img src="/svg/Linkedin.svg" alt="LinkedIn"></a>
+                            <div class="team__card-top-info-details">
+                                <h3 class="paragraph-bold">Arturo Pardo</h3>
+                                <!-- <p>Rol en fundación</p> -->
+                            </div>
+                        </div>
+                    </div>
+                    <div class="horizontal-line"></div>
+                    <div class="team__card-content-bottom-modal">
+                        <p>
+                            Journalist, project manager, and communicator with nearly two decades of experience. He writes concert reviews for the newspaper La Nación since 2013, after attending about 250 international shows. He produces and co-hosts the podcast La Buena Mesa with Sergio Leiva, interviews cultural figures on Medium, and writes sustainable development reports for the UNDP. Additionally, he is a solo musician with two own productions between rock, folk, and pop.
+                        </p>
+                    <button commandFor="card-arturo" command="close" class="button__primary">Close</button>
+                    </div>
+                </div>
+            </dialog>
+
+            <!-- Card Eunice -->
+            <div class="team__card drop-shadow">
+                <div class="team__card-top">
+                    <div class="team__card-picture">
+                        <img src="../img/team/EuniceBaez.webp" alt="Eunice Baez">
+                    </div>
+                    <div class="team__card-top-info">
+                        <a href="https://www.linkedin.com/in/eunicebaezsanchez/" target="_blank" class="button__linkedin"><img src="/svg/Linkedin.svg" alt="LinkedIn"></a>
+                        <div class="team__card-top-info-details">
+                            <h3 class="paragraph-bold">Eunice Baez</h3>
+                            <!-- <p>Rol en fundación</p> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="horizontal-line"></div>
+                <button commandFor="card-eunice" command="show-modal" class="paragraph">
+                    Writer and international consultant in communication strategy, heritage, museums, and project management. PhD Candidate (UCR).
+                <span class="ver-mas paragraph-bold">...see more</span>
+                </button>
+            </div>
+            <!-- Card Eunice Modal -->
+            <dialog id="card-eunice" class="drop-shadow">
+                <div class="card-modal">
+                    <div class="team__card-top">
+                        <div class="team__card-picture">
+                            <img src="../img/team/EuniceBaez.webp" alt="Eunice Baez">
+                        </div>
+                        <div class="team__card-top-info">
+                            <a href="https://www.linkedin.com/in/eunicebaezsanchez/" target="_blank" class="button__linkedin"><img src="/svg/Linkedin.svg" alt="LinkedIn"></a>
+                            <div class="team__card-top-info-details">
+                                <h3 class="paragraph-bold">Eunice Baez</h3>
+                                <!-- <p>Rol en fundación</p> -->
+                            </div>
+                        </div>
+                    </div>
+                    <div class="horizontal-line"></div>
+                    <div class="team__card-content-bottom-modal">
+                        <p>
+                            Writer and international consultant specializing in communication strategy, cultural heritage, museums, and development project management. PhD Candidate in Society and Culture at the University of Costa Rica, her work connects culture, memory, and identity with sustainable development agendas. She collaborates with international organizations and cultural sector networks, including UNESCO, and actively participates in global debates on the future of museums and heritage governance.
+                        </p>
+                    <button commandFor="card-eunice" command="close" class="button__primary">Close</button>
+                    </div>
+                </div>
+            </dialog>
+
+            <!-- Card Jody -->
+            <div class="team__card drop-shadow">
+                <div class="team__card-top">
+                    <div class="team__card-picture">
+                        <img src="../img/team/JodySteiger.webp" alt="Jody Steiger">
+                    </div>
+                    <div class="team__card-top-info">
+                        <a href="https://www.linkedin.com/in/jody-steiger-42070631/" target="_blank" class="button__linkedin"><img src="/svg/Linkedin.svg" alt="LinkedIn"></a>
+                        <div class="team__card-top-info-details">
+                            <h3 class="paragraph-bold">Jody Steiger</h3>
+                            <!-- <p>Rol en fundación</p> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="horizontal-line"></div>
+                <button commandFor="card-jody" command="show-modal" class="paragraph">
+                    Member of the ICOM Costa Rica Board of Directors. Addresses the social role of museums and their impact on well-being and dementia.
+                <span class="ver-mas paragraph-bold">...see more</span>
+                </button>
+            </div>
+            <!-- Card Jody Modal -->
+            <dialog id="card-jody" class="drop-shadow">
+                <div class="card-modal">
+                    <div class="team__card-top">
+                        <div class="team__card-picture">
+                            <img src="../img/team/JodySteiger.webp" alt="Jody Steiger">
+                        </div>
+                        <div class="team__card-top-info">
+                            <a href="https://www.linkedin.com/in/jody-steiger-42070631/" target="_blank" class="button__linkedin"><img src="/svg/Linkedin.svg" alt="LinkedIn"></a>
+                            <div class="team__card-top-info-details">
+                                <h3 class="paragraph-bold">Jody Steiger</h3>
+                                <!-- <p>Rol en fundación</p> -->
+                            </div>
+                        </div>
+                    </div>
+                    <div class="horizontal-line"></div>
+                    <div class="team__card-content-bottom-modal">
+                        <p>
+                            Member of the Board of Directors of the International Council of Museums (ICOM) in Costa Rica, where she contributes to leading the representation and interests of the national museum sector. Her professional focus highlights the social dimension of culture, promoting community participation and cultural engagement as tools for well-being and inclusion. She has shared research on the link between museum attendance and cognitive reserve, as well as the role of museums as spaces for refuge and mental health.
+                        </p>
+                    <button commandFor="card-jody" command="close" class="button__primary">Close</button>
+                    </div>
+                </div>
+            </dialog>
+
+            <!-- Card Karina -->
+            <div class="team__card drop-shadow">
+                <div class="team__card-top">
+                    <div class="team__card-picture">
+                        <img src="../img/team/KarinaSalguero.webp" alt="Karina Salguero">
+                    </div>
+                    <div class="team__card-top-info">
+                        <a href="https://www.linkedin.com/in/karina-salguero-moya-55aa0936/" target="_blank" class="button__linkedin"><img src="/svg/Linkedin.svg" alt="LinkedIn"></a>
+                        <div class="team__card-top-info-details">
+                            <h3 class="paragraph-bold">Karina Salguero</h3>
+                            <!-- <p>Rol en fundación</p> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="horizontal-line"></div>
+                <button commandFor="card-karina" command="show-modal" class="paragraph">
+                    Communicator, writer, and cultural innovation manager. Former Director of the National Theatre of Costa Rica and EMBA from INCAE.
+                <span class="ver-mas paragraph-bold">...see more</span>
+                </button>
+            </div>
+            <!-- Card Karina Modal -->
+            <dialog id="card-karina" class="drop-shadow">
+                <div class="card-modal">
+                    <div class="team__card-top">
+                        <div class="team__card-picture">
+                            <img src="../img/team/KarinaSalguero.webp" alt="Karina Salguero">
+                        </div>
+                        <div class="team__card-top-info">
+                            <a href="https://www.linkedin.com/in/karina-salguero-moya-55aa0936/" target="_blank" class="button__linkedin"><img src="/svg/Linkedin.svg" alt="LinkedIn"></a>
+                            <div class="team__card-top-info-details">
+                                <h3 class="paragraph-bold">Karina Salguero</h3>
+                                <!-- <p>Rol en fundación</p> -->
+                            </div>
+                        </div>
+                    </div>
+                    <div class="horizontal-line"></div>
+                    <div class="team__card-content-bottom-modal">
+                        <p>
+                            Communicator, director, writer, and manager specializing in innovation, creative economy, and cultural and artistic management. Currently leads strategy and innovation at the Central Bank of Costa Rica Museums. She was General Director of the National Theatre of Costa Rica (2019-2024) and advisor to SINART, as well as a consultant for the Organization of Ibero-American States (OEI). She holds an Executive MBA from INCAE Business School and combines her executive training with storytelling and international editing. Her work drives cultural change, territorial narrative, and the strengthening of Ibero-American creative industries.
+                        </p>
+                    <button commandFor="card-karina" command="close" class="button__primary">Close</button>
+                    </div>
+                </div>
+            </dialog>
+
+            <!-- Card Kattia -->
+            <div class="team__card drop-shadow">
+                <div class="team__card-top">
+                    <div class="team__card-picture">
+                        <img src="../img/team/KattiaRivera.webp" alt="Kattia Rivera">
+                    </div>
+                    <div class="team__card-top-info">
+                        <a href="https://www.linkedin.com/in/kattia-rivera-a7282411a/" target="_blank" class="button__linkedin"><img src="/svg/Linkedin.svg" alt="LinkedIn"></a>
+                        <div class="team__card-top-info-details">
+                            <h3 class="paragraph-bold">Kattia Rivera</h3>
+                            <!-- <p>Rol en fundación</p> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="horizontal-line"></div>
+                <button commandFor="card-kattia" command="show-modal" class="paragraph">
+                    Graphic designer and deputy for Heredia, stands out for her track record in culture, education, and public art in Costa Rica.
+                <span class="ver-mas paragraph-bold">...see more</span>
+                </button>
+            </div>
+            <!-- Card Kattia Modal -->
+            <dialog id="card-kattia" class="drop-shadow">
+                <div class="card-modal">
+                    <div class="team__card-top">
+                        <div class="team__card-picture">
+                            <img src="../img/team/KattiaRivera.webp" alt="Kattia Rivera">
+                        </div>
+                        <div class="team__card-top-info">
+                            <a href="https://www.linkedin.com/in/kattia-rivera-a7282411a/" target="_blank" class="button__linkedin"><img src="/svg/Linkedin.svg" alt="LinkedIn"></a>
+                            <div class="team__card-top-info-details">
+                                <h3 class="paragraph-bold">Kattia Rivera</h3>
+                                <!-- <p>Rol en fundación</p> -->
+                            </div>
+                        </div>
+                    </div>
+                    <div class="horizontal-line"></div>
+                    <div class="team__card-content-bottom-modal">
+                        <p>
+                            Graphic designer, Deputy of the Republic for Heredia (PLN, 2022-2026). With training in advertising art and art history at UCR, she has over two decades of experience in creative advisory and consulting at UNICEF and UNESCO. She served as Deputy Mayor of Santo Domingo (2016-2020) and at the CENAC Museum of the Ministry of Culture. Her career spans the intersection of art, education, and public policy.
+                        </p>
+                    <button commandFor="card-kattia" command="close" class="button__primary">Close</button>
+                    </div>
+                </div>
+            </dialog>
+
+            <!-- Card Lil -->
+            <div class="team__card drop-shadow">
+                <div class="team__card-top">
+                    <div class="team__card-picture">
+                        <img src="../img/team/LilApestegui.webp" alt="Lil Marie Apéstegui">
+                    </div>
+                    <div class="team__card-top-info">
+                        <a href="https://www.linkedin.com/in/lilapestegui/" target="_blank" class="button__linkedin"><img src="/svg/Linkedin.svg" alt="LinkedIn"></a>
+                        <div class="team__card-top-info-details">
+                            <h3 class="paragraph-bold">Lil Marie Apéstegui</h3>
+                            <!-- <p>Rol en fundación</p> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="horizontal-line"></div>
+                <button commandFor="card-lil" command="show-modal" class="paragraph">
+                    Specialist in educational programs and mediation. Certified English-Spanish Translator. Former UCR.
+                <span class="ver-mas paragraph-bold">...see more</span>
+                </button>
+            </div>
+            <!-- Card Lil Modal -->
+            <dialog id="card-lil" class="drop-shadow">
+                <div class="card-modal">
+                    <div class="team__card-top">
+                        <div class="team__card-picture">
+                            <img src="../img/team/LilApestegui.webp" alt="Lil Marie Apéstegui">
+                        </div>
+                        <div class="team__card-top-info">
+                            <a href="https://www.linkedin.com/in/lilapestegui/" target="_blank" class="button__linkedin"><img src="/svg/Linkedin.svg" alt="LinkedIn"></a>
+                            <div class="team__card-top-info-details">
+                                <h3 class="paragraph-bold">Lil Marie Apéstegui</h3>
+                                <!-- <p>Rol en fundación</p> -->
+                            </div>
+                        </div>
+                    </div>
+                    <div class="horizontal-line"></div>
+                    <div class="team__card-content-bottom-modal">
+                        <p>
+                            Specialist in educational program development and mediation strategies, in addition to being a certified translator from English to Spanish. With previous experience at the University of Costa Rica (UCR), her work focuses on designing training initiatives and communicative bridges that facilitate learning and cultural interaction. Her profile reflects a commitment to education and professional translation, supported by a strategic approach to mediation and educational program development.
+                        </p>
+                    <button commandFor="card-lil" command="close" class="button__primary">Close</button>
+                    </div>
+                </div>
+            </dialog>
+
+            <!-- Card Lingie -->
+            <div class="team__card drop-shadow">
+                <div class="team__card-top">
+                    <div class="team__card-picture">
+                        <img src="../img/team/LingieGranados.webp" alt="Lingie Granados Acon">
+                    </div>
+                    <div class="team__card-top-info">
+                        <a href="https://www.linkedin.com/in/lingie-granados-acon-27682a60/" target="_blank" class="button__linkedin"><img src="/svg/Linkedin.svg" alt="LinkedIn"></a>
+                        <div class="team__card-top-info-details">
+                            <h3 class="paragraph-bold">Lingie Granados Acon</h3>
+                            <!-- <p>Rol en fundación</p> -->
+                        </div>
+                    </div>
+                </div>
+                <div class="horizontal-line"></div>
+                <button commandFor="card-lingie" command="show-modal" class="paragraph">
+                    Cultural manager and academic coordinator at Parque La Libertad, Costa Rica. Specialist in project coordination and arts.
+                <span class="ver-mas paragraph-bold">...see more</span>
+                </button>
+            </div>
+            <!-- Card Lingie Modal -->
+            <dialog id="card-lingie" class="drop-shadow">
+                <div class="card-modal">
+                    <div class="team__card-top">
+                        <div class="team__card-picture">
+                            <img src="../img/team/LingieGranados.webp" alt="Lingie Granados Acon">
+                        </div>
+                        <div class="team__card-top-info">
+                            <a href="https://www.linkedin.com/in/lingie-granados-acon-27682a60/" target="_blank" class="button__linkedin"><img src="/svg/Linkedin.svg" alt="LinkedIn"></a>
+                            <div class="team__card-top-info-details">
+                                <h3 class="paragraph-bold">Lingie Granados Acon</h3>
+                                <!-- <p>Rol en fundación</p> -->
+                            </div>
+                        </div>
+                    </div>
+                    <div class="horizontal-line"></div>
+                    <div class="team__card-content-bottom-modal">
+                        <p>
+                            Professional in cultural management and academic coordination with over seven years of experience at F de Imagen and Parque La Libertad, in Costa Rica. Her experience covers arts administration, photography, and educational project coordination. She has promoted public space recovery initiatives and creative and technological talent training, including her involvement with programs like CETAV. Her work articulates culture, education, and community development from a strategic approach.
+                        </p>
+                    <button commandFor="card-lingie" command="close" class="button__primary">Close</button>
+                    </div>
+                </div>
+            </dialog>
+
+        </div>
+    </section>
+
+    <!-- Partners -->
+    <section class="partners">
+        <div class="partners__tittle">
+            <h2 class="headline-s">Partners</h2>
+        </div>
+        <div class="partners__logos">
+            <div class="partners__logo"><img src="../img/partners/MCJ.webp" alt="Ministry of Culture and Youth" title="Ministry of Culture and Youth"></div>
+            <div class="partners__logo"><img src="../img/partners/MEP.webp" alt="Ministry of Public Education" title="Ministry of Public Education"></div>
+            <div class="partners__logo"><img src="../img/partners/TN.webp" alt="National Theatre" title="National Theatre"></div>
+            <div class="partners__logo"><img src="../img/partners/MADC.webp" alt="Museum of Contemporary Art and Design" title="Museum of Contemporary Art and Design"></div>
+            <div class="partners__logo"><img src="../img/partners/MAC.webp" alt="Costa Rican Art Museum" title="Costa Rican Art Museum"></div>
+            <div class="partners__logo"><img src="../img/partners/MI.webp" alt="Punta Islita Museum" title="Punta Islita Museum"></div>
+            <div class="partners__logo"><img src="../img/partners/MBC.webp" alt="Central Bank Museums" title="Central Bank Museums"></div>
+            <div class="partners__logo"><img src="../img/partners/GN.webp" alt="National Gallery" title="National Gallery"></div>
+            <div class="partners__logo"><img src="../img/partners/MN.webp" alt="National Museum" title="National Museum"></div>
+            <div class="partners__logo"><img src="../img/partners/MHCJS.webp" alt="Juan Santamaría Historical Museum" title="Juan Santamaría Historical Museum"></div>
+            <div class="partners__logo"><img src="../img/partners/CCHJFF.webp" alt="José Figueres Ferrer Cultural Historical Center" title="José Figueres Ferrer Cultural Historical Center"></div>
+            <div class="partners__logo"><img src="../img/partners/ULCIV.webp" alt="Veritas University" title="Veritas University"></div>
+            <div class="partners__logo"><img src="../img/partners/ACR.webp" alt="Friends of Costa Rica" title="Friends of Costa Rica"></div>
+        </div>
+    </section>
+
+    <!-- Footer CTA -->
+    <section class="footer__cta">
+        <h2 class="headline-s">Want to participate?</h2>
+        <a href="/en/como-ayudar.html" class="button__primary">See more...</a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark">
+        <div class="footer__content">
+            <div class="footer__social-media">
+                <a class="footer__icon-bg" href="https://www.facebook.com/AsociacionAccionArte/" target="_blank">
+                    <img class="footer__icon" src="/svg/FacebookLogo.svg" alt="AcciónArte Facebook">
+                </a>
+
+                <a class="footer__icon-bg" href="https://www.instagram.com/accionartecr/" target="_blank">
+                    <img class="footer__icon" src="/svg/InstagramLogo.svg" alt="AcciónArte Instagram">
+                </a>
+                
+                <!-- <a class="footer__icon-bg" href="#" target="_blank">
+                    <img class="footer__icon" src="/svg/XLogo.svg" alt="AcciónArte X (formerly Twitter)">
+                </a> -->
+                
+                <a class="footer__icon-bg" href="https://www.linkedin.com/company/asociacion-accionarte/home/" target="_blank">
+                    <img class="footer__icon" src="/svg/LinkedinLogo.svg" alt="AcciónArte Linkedin">
+                </a>
+            </div>
+
+            <div class="footer__copyright">
+                <p class="font-light">Copyright 2026</p>
+                <p class="font-light">Acción Arte. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+    <script src="/en/js/main.js"></script>
+</body>
+</html>

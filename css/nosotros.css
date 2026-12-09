@@ -198,7 +198,7 @@ dialog::backdrop {
 
 
 /* -------- Responsive Nav -------- */
-@media only screen and (max-width: 1200px){
+@media only screen and (max-width: 1300px){
     .history {
         margin-top: calc(-1 * var(--header-height));
     }

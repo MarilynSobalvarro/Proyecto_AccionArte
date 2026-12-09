@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AcciónArte - Contact</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/svg/AcionArteIcon.svg">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Merriweather -->
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+    <!-- Lato-->
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    
+    <!-- Style -->
+    <link rel="stylesheet" href="/css/modern-normalize.css">
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/contacto.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="navbar">
+            <a class="navbar__logo" href="/en/index.html">
+                <img src="/svg/AccionArteLogo.svg" alt="AcciónArte Logo, go to home">
+            </a>
+
+            <nav class="navbar__menu">
+                <a href="/en/index.html" class="font-dark">Home</a>
+                <a href="/en/servicios.html" class="font-dark">Services</a>
+                <a href="/en/nosotros.html" class="font-dark">About Us</a>
+                <a href="/en/blog.php" class="font-dark">Blog</a>
+                <a href="/en/como-ayudar.html" class="font-dark">How to Help?</a>
+                <a href="/en/contacto.html" class="font-dark">Contact</a>
+            </nav>
+
+            <div class="navbar__controls">
+                <div class="navbar__language">
+                    <a href="/contacto.html" class="button__language-es font-light">Esp</a>
+                    <a href="/en/contacto.html" class="button__language-en font-dark selected">Eng</a>
+                </div>
+
+                <div class="navbar__actions">
+                    <a href="/en/como-ayudar.html#donar" class="button__primary">Donate</a>
+                    <a href="/en/como-ayudar.html#voluntariar" class="button__secondary">Volunteer</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="mobile-navbar">
+            <div class="mobile-navbar__bar bg-light">
+                <button class="mobile-navbar__toggle" id="menu-animacion" onclick="menuDropdown()"></button>
+                <a class="navbar__logo fade-element" href="/en/index.html" id="logo-mobile">
+                    <img src="/svg/AccionArteLogo.svg" alt="AcciónArte Logo, go to home">
+                </a>
+                <a href="/en/como-ayudar.html#donar" class="mobile-navbar__action button__primary fade-element hidden" id="btn-donar">Donate</a>
+            </div>
+
+            <nav class="mobile-navbar__menu" id="menu-content">
+                <a href="/en/index.html" class="font-dark">Home</a>
+                <a href="/en/servicios.html" class="font-dark">Services</a>
+                <a href="/en/nosotros.html" class="font-dark">About Us</a>
+                <a href="/en/blog.php" class="font-dark">Blog</a>
+                <a href="/en/como-ayudar.html" class="font-dark">How to Help?</a>
+                <a href="/en/contacto.html" class="font-dark">Contact</a>
+
+                <div class="navbar__language">
+                    <a href="/contacto.html" class="button__language-es font-light">Esp</a>
+                    <a href="/en/contacto.html" class="button__language-en font-dark selected">Eng</a>
+                </div>
+            </nav>
+
+            <div class="mobile-navbar__overlay"></div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Intro -->
+        <section class="contact__intro">
+            <div class="contact__intro-container">
+                <h1 class="headline-l contact__tittle">Let's Talk</h1>
+                <p>
+                    Do you have an idea, a project, or simply want to learn more about what we do? We are here to listen to you. Write to us at <a href="mailto:info@accionarte.org">info@accionarte.org</a> or fill out the form below. Each message is an open door to new ways of collaborating with art, education, and culture.
+                </p>
+                <!-- <div class="contact__cta">
+                    <a href="#" class="button__secondary"><img src="/svg/WhatsAppLogo.svg" alt="">WhatsApp</a>
+                </div> -->
+            </div>
+        </section>
+
+        <!-- Form -->
+        <section class="map-form">
+
+            <!-- Formulario -->
+            <form id="contactForm" action="enviar.php" method="post">
+
+                <div style="position: absolute; left: -9999px; opacity: 0;">
+                    <label for="website_url">Website</label>
+                    <input type="url" id="website_url" name="website_url" tabindex="-1" autocomplete="off">
+                </div>
+
+                <h2 class="form__title headline-s">Tell us your idea!</h2>
+
+                <div class="form__sender">
+                    <label class="sr-only" for="nombre">Name</label>
+                    <input class="form__text" type="text" id="nombre" name="nombre" placeholder="Name" autocomplete="given-name" required>
+                    <label class="sr-only" for="apellidos">Last Name</label>
+                    <input class="form__text" type="text" id="apellidos" name="apellidos" placeholder="Last Name" autocomplete="family-name" required>
+                </div>
+
+                <div class="form__email">
+                    <label class="sr-only" for="email">Email</label>
+                    <input class="form__text" type="email" id="email" name="email" placeholder="Email" autocomplete="email" required>
+                </div>
+
+                <div class="form__comment">
+                    <label class="sr-only" for="comentario">Message</label>
+                    <textarea class="form__text" id="comentario" name="comentario" rows="4" placeholder="Message" required></textarea>
+                </div>
+                
+                <button type="submit" class="button__primary contact__submit">Send</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark">
+        <div class="footer__content">
+            <div class="footer__social-media">
+                <a class="footer__icon-bg" href="https://www.facebook.com/AsociacionAccionArte/" target="_blank">
+                    <img class="footer__icon" src="/svg/FacebookLogo.svg" alt="AcciónArte Facebook">
+                </a>
+
+                <a class="footer__icon-bg" href="https://www.instagram.com/accionartecr/" target="_blank">
+                    <img class="footer__icon" src="/svg/InstagramLogo.svg" alt="AcciónArte Instagram">
+                </a>
+                
+                <!-- <a class="footer__icon-bg" href="#" target="_blank">
+                    <img class="footer__icon" src="/svg/XLogo.svg" alt="X de AcciónArte (antes Twitter)">
+                </a> -->
+                
+                <a class="footer__icon-bg" href="https://www.linkedin.com/company/asociacion-accionarte/home/" target="_blank">
+                    <img class="footer__icon" src="/svg/LinkedinLogo.svg" alt="AcciónArte Linkedin">
+                </a>
+            </div>
+
+            <div class="footer__copyright">
+                <p class="font-light">Copyright 2026</p>
+                <p class="font-light">Acción Arte. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+    <script src="/en/js/main.js"></script>
+    <script src="/en/js/contacto.js"></script>
+</body>
+
+</html>

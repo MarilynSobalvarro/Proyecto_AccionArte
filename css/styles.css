@@ -398,7 +398,8 @@ a:focus-visible, button:focus-visible {
     border: 1px solid black;
     border-radius: 8px 0 0 8px;
     border-right: none;
-    background-color: var(--bg-mid);
+    background-color: var(--bg-light);
+    color: black;
 }
 
 .button__language-en {
@@ -409,6 +410,12 @@ a:focus-visible, button:focus-visible {
     border-radius: 0 8px 8px 0;
     border-left: none;
     background-color: var(--bg-light);
+    color: black;
+}
+
+.selected {
+    background-color: var(--bg-mid);
+    color: white;
 }
 
 .mobile-navbar {

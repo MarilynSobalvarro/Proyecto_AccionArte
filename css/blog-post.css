@@ -166,7 +166,7 @@ iframe {
 }
 
 /* -------- Responsive Nav -------- */
-@media only screen and (max-width: 1200px){
+@media only screen and (max-width: 1300px){
     .cover {
         margin-top: calc(-0.1 * var(--header-height));
     }
